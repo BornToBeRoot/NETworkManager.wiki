@@ -1,1 +1,1 @@
-# NETworkManager - Wiki
+# Wiki
