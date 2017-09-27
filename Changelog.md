@@ -9,6 +9,9 @@
 - Traceroute - statistics/informations added #46
 - Settings/Import - application restart is only required when application settiings have beeen overwritten
 - Settings/Import - added option to `override` or `add` #49
+- Libary - MahApps.Metro updated to v1.6.0-aplha016
+- Libary - MahApps.Metro.IconPacks updated to v1.9.1
+- Libary - ControlzEx v3.0.2.4 added
 
 ### Bugfixes / improvements
 - Resources - data format changed from txt to xml #50
