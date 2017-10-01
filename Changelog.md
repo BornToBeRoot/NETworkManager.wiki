@@ -1,3 +1,13 @@
+# Version 1.2.1.0 (BETA)
+**01.10.2017**
+
+[NETworkManager_v1.2.1.0_BETA.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.2.1.0_BETA/NETworkManager_v1.2.1.0_BETA.zip)
+
+SHA256: `A67F0DE6ED4CCEA0D966A878B69DEA9C8DB12F2F3498DFA261464F076332DF9F`
+
+### Bugfix
+- Fixed icon path
+
 # Version 1.2.0.0 (BETA)
 **01.10.2017**
 
