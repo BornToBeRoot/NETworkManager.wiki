@@ -1,3 +1,11 @@
+# Next version
+
+### What's new?
+
+### Bugifxes / improvements
+
+---
+
 # Version 1.2.1.0 (BETA)
 **01.10.2017**
 
@@ -7,6 +15,8 @@ SHA256: `A67F0DE6ED4CCEA0D966A878B69DEA9C8DB12F2F3498DFA261464F076332DF9F`
 
 ### Bugfix
 - Fixed icon path
+
+---
 
 # Version 1.2.0.0 (BETA)
 **01.10.2017**
@@ -40,6 +50,8 @@ SHA256: `823D49F2EE0FD0C41AEE887E48729D724F722253D9EFBC7DB8AF19A4420D99B8`
 - Project slogan added
 - UI improved / strings & translation improved / code cleanup 
 
+---
+
 # Version 1.1.0.0 (BETA)
 **24 Aug 2017**
 
@@ -64,6 +76,8 @@ SHA256: `26E42E49198F96E8385411B75A0040D3EA0171B93666905E860284B8E8B4A9AB`
 - WakeOnLAN - default port added to settings #35
 - Minor improvements...
 - Code cleanup
+
+---
 
 # Version 1.0.0.0 (BETA)
 **24 Jul 2017**
