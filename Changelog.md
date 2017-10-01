@@ -11,7 +11,7 @@ SHA256: `823D49F2EE0FD0C41AEE887E48729D724F722253D9EFBC7DB8AF19A4420D99B8`
 - Traceroute - statistics/informations added #46
 - Settings/Import - application restart is only required when application settiings have beeen overwritten
 - Settings/Import - added option to `override` or `add` #49
-- SubnetCalculator - IPv4-Splitter added
+- SubnetCalculator - IPv4-Splitter added #21
 - Libary - MahApps.Metro updated to v1.6.0-aplha016
 - Libary - MahApps.Metro.IconPacks updated to v1.9.1
 - Libary - ControlzEx v3.0.2.4 added
