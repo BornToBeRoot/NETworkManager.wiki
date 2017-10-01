@@ -33,7 +33,7 @@ SHA256: `823D49F2EE0FD0C41AEE887E48729D724F722253D9EFBC7DB8AF19A4420D99B8`
 # Version 1.1.0.0 (BETA)
 **24 Aug 2017**
 
-[NETworkManager_1.1.0.0_BETA.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.1.0.0_BETA/NETworkManager_v1.1.0.0_BETA.zip)
+[NETworkManager_v1.1.0.0_BETA.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.1.0.0_BETA/NETworkManager_v1.1.0.0_BETA.zip)
 
 SHA256: `26E42E49198F96E8385411B75A0040D3EA0171B93666905E860284B8E8B4A9AB`
 
@@ -58,6 +58,6 @@ SHA256: `26E42E49198F96E8385411B75A0040D3EA0171B93666905E860284B8E8B4A9AB`
 # Version 1.0.0.0 (BETA)
 **24 Jul 2017**
 
-[NETworkManager_1.0.0.0_BETA1.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.0.0.0_BETA/NETworkManager_v1.0.0.0_BETA.zip)
+[NETworkManager_v1.0.0.0_BETA.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.0.0.0_BETA/NETworkManager_v1.0.0.0_BETA.zip)
 
 SHA256: `0A6AF2CE7C43E4AE9AC0221F9E01F0738C388F16043B9D71DD443BC31840ECF6`
