@@ -1,8 +1,13 @@
 # Next version
+**coming soon**
 
 ### What's new?
 
+PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver)
+
 ### Bugifxes / improvements
+
+Networkinterface/PortScanner - profiles are now sorted in ascending order
 
 ---
 
