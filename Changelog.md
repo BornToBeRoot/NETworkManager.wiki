@@ -3,7 +3,7 @@
 
 ### What's new?
 
-PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver)
+PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
 
 ### Bugifxes / improvements
 
