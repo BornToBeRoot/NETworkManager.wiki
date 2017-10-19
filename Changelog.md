@@ -9,6 +9,7 @@
 ### Bugifxes / improvements
 
 - Networkinterface/PortScanner - profiles are now sorted in ascending order
+- IPScanner - IP-Addresses can now be sorted (ascending/descending) #16
 - General - ToolTip for applications (TranslatedName) added (only visible if not expanded) #19
 
 ---
