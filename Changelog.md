@@ -6,7 +6,7 @@
 - PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
 - NetworkInterfaces - Enable network interfaces (open "NCPA.cpl" with a button), when no active interfaces found #52
 
-### Bugifxes / improvements
+### Bugfixes / improvements
 
 - Networkinterface/PortScanner - profiles are now sorted in ascending order
 - IPScanner - IP-Addresses can now be sorted (ascending/descending) #16
