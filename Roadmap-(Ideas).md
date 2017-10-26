@@ -13,5 +13,7 @@
 * SNMP
 
 # Improvements
+* SubnetCalculator - IPv4-Split
+  * Sort ip addresses
 * IPScanner
   * Let user add IPs like 192.168.[1-100].[100-102] --> Scan the following IPs: 192.168.1.100, 192.168.1.101, 192.168.1.102, 192.168.2.100 etc.
