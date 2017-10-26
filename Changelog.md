@@ -13,6 +13,7 @@
 - General - ToolTip for applications (TranslatedName) added (only visible if not expanded) #19
 - SubnetCalculator - Caluclation was wrong for CIDR /31 and /32
 - SubnetCalculator - Fix app crash, change Int32 to Int64 for CIDR /0 and /1
+- SubnetCalculator - IPv4Split is now async
 
 ---
 
