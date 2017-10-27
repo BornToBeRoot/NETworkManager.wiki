@@ -14,6 +14,7 @@
 - SubnetCalculator - Caluclation was wrong for CIDR /31 and /32
 - SubnetCalculator - Fix app crash, change Int32 to Int64 for CIDR /0 and /1
 - SubnetCalculator - IPv4Split is now async
+- SubnetCalculator - IPv4Split ip addresses can now be sort
 
 ---
 
