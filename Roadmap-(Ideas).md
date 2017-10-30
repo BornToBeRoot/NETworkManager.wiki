@@ -20,4 +20,5 @@
 * DNS Lookup
   * Move "Type" to view (currently in settings)
 * Remote Desktop
-  * Tags für Sessions
+  * Filter/Search
+  * Tags for filter/search
