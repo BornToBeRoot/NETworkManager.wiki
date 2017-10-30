@@ -3,7 +3,7 @@
 
 ### What's new?
 - Remote Desktop manager added
-- IPScanner - profiles added
+- IPScanner - profiles added (add/edit/copy as/delete)
 - PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
 - NetworkInterfaces - Enable network interfaces (open "NCPA.cpl" with a button), when no active interfaces found #52
 
