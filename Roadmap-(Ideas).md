@@ -22,3 +22,4 @@
 * Remote Desktop
   * Filter/Search
   * Tags for filter/search
+* Key F2 to edit profiles/clients...
