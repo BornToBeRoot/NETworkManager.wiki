@@ -20,3 +20,5 @@
   * Expander "Clients", with Add/Edit dialogs...
 * DNS Lookup
   * Move "Type" to view (currently in settings)
+* Remote Desktop
+  * Tags für Sessions
