@@ -14,8 +14,6 @@
 # Improvements
 * IPScanner
   * Let user add IPs like 192.168.[1-100].[100-102] --> Scan the following IPs: 192.168.1.100, 192.168.1.101, 192.168.1.102, 192.168.2.100 etc.
-* WakeOnLAN
-  * Expander "Clients", with Add/Edit dialogs...
 * DNS Lookup
   * Move "Type" to view (currently in settings)
 * Remote Desktop
