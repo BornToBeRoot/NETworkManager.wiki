@@ -3,8 +3,10 @@
 
 ### What's new?
 - Remote Desktop manager added
+- Rmote Desktop manager - sessions added (add/edit/copy as /delete)
 - IPScanner - profiles added (add/edit/copy as/delete)
-- PortScanner - profiles added (default: 1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
+- PortScanner - profiles added (add/edit/copy as/delete) with default profiles (1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
+- WakeOnLAN - clients view changed, added dialog (add/delete/copy as/delete)
 - NetworkInterfaces - Enable network interfaces (open "NCPA.cpl" with a button), when no active interfaces found #52
 
 ### Bugfixes / improvements
@@ -16,7 +18,8 @@
 - SubnetCalculator - Fix app crash, change Int32 to Int64 for CIDR /0 and /1
 - SubnetCalculator - IPv4Split is now async
 - SubnetCalculator - IPv4Split ip addresses can now be sort
-
+- Key F2 to Edit (session/profile/client)
+- Code cleanup, bugfixes
 ---
 
 # Version 1.2.1.0 (BETA)
