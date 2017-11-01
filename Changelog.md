@@ -18,6 +18,7 @@
 - SubnetCalculator - Fix app crash, change Int32 to Int64 for CIDR /0 and /1
 - SubnetCalculator - IPv4Split is now async
 - SubnetCalculator - IPv4Split ip addresses can now be sort
+- Search added for sessions/profiles/clients
 - Key F2 to Edit (session/profile/client)
 - Code cleanup, bugfixes
 ---
