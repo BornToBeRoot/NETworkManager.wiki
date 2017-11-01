@@ -19,6 +19,7 @@
 - SubnetCalculator - IPv4Split is now async
 - SubnetCalculator - IPv4Split ip addresses can now be sort
 - Search added for sessions/profiles/clients
+- Bugfix - sessions/profiles/clients where not reset if view wasn't loaded
 - Key F2 to Edit (session/profile/client)
 - Code cleanup, bugfixes
 ---
