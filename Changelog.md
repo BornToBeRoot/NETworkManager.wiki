@@ -12,6 +12,7 @@
 ### Bugfixes / improvements
 
 - Networkinterface/PortScanner - profiles are now sorted in ascending order
+- Networkinterface - IPv4Gateway NullReferenceException during launch fixed. #58
 - IPScanner - IP-Addresses can now be sorted (ascending/descending) #16
 - General - ToolTip for applications (TranslatedName) added (only visible if not expanded) #19
 - SubnetCalculator - Caluclation was wrong for CIDR /31 and /32
