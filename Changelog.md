@@ -1,5 +1,5 @@
 # Version 1.3.0.0
-04.11.2017
+**04.11.2017**
 
 ### What's new?
 - Remote Desktop manager added
@@ -21,9 +21,12 @@
 - SubnetCalculator - IPv4Split ip addresses can now be sort
 - Search added for sessions/profiles/clients
 - Bugfix - sessions/profiles/clients where not reset if view wasn't loaded
-- Key F2 to Edit (session/profile/client)
+- Key F2 to edit (session/profile/client)
+- Update MahApps.Metro - Window position will be saved again
 - Code cleanup, bugfixes
 ---
+
+SHA256: `978FEDA24B66488D2CDC6BEC733E0BE6BD30EB1F77D18506680DE8E1B74F249A`
 
 # Version 1.2.1.0 (BETA)
 **01.10.2017**
