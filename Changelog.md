@@ -1,17 +1,24 @@
+# Next Version
+**coming soon**
+
+### What's new?
+
+### Bugfixes / improvements
+
 # Version 1.3.0.0
 **04.11.2017**
 
 ### What's new?
 - Remote Desktop manager added
-- Rmote Desktop manager - sessions added (add/edit/copy as /delete)
-- IPScanner - profiles added (add/edit/copy as/delete)
-- PortScanner - profiles added (add/edit/copy as/delete) with default profiles (1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
-- WakeOnLAN - clients view changed, added dialog (add/delete/copy as/delete)
+- Rmote Desktop manager - Sessions added (add/edit/copy as /delete)
+- IPScanner - Profiles added (add/edit/copy as/delete)
+- PortScanner - Profiles added (add/edit/copy as/delete) with default profiles (1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
+- WakeOnLAN - Clients view changed, added dialog (add/delete/copy as/delete)
 - NetworkInterfaces - Enable network interfaces (open "NCPA.cpl" with a button), when no active interfaces found #52
 
 ### Bugfixes / improvements
 
-- Networkinterface/PortScanner - profiles are now sorted in ascending order
+- Networkinterface/PortScanner - Profiles are now sorted in ascending order
 - Networkinterface - IPv4Gateway NullReferenceException during launch fixed. #58
 - IPScanner - IP-Addresses can now be sorted (ascending/descending) #16
 - General - ToolTip for applications (TranslatedName) added (only visible if not expanded) #19
@@ -25,6 +32,8 @@
 - Update MahApps.Metro - Window position will be saved again
 - Code cleanup, bugfixes
 ---
+
+[NETworkMananger_v.1.3.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.3.0.0/NETworkManager_v1.3.0.0.zip)
 
 SHA256: `978FEDA24B66488D2CDC6BEC733E0BE6BD30EB1F77D18506680DE8E1B74F249A`
 
