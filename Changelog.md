@@ -1,5 +1,5 @@
-# Next version
-**coming soon**
+# Version 1.3.0.0
+04.11.2017
 
 ### What's new?
 - Remote Desktop manager added
