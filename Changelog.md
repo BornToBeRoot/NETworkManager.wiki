@@ -7,6 +7,7 @@
 
 ### Bugfixes / improvements
 * IP-Scanner - Added default sorting (IP address, ascending)
+* ComboBox scrollviewer scrollbar adjusted
 
 # Version 1.3.0.0
 **04.11.2017**
