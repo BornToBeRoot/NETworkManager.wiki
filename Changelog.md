@@ -2,7 +2,8 @@
 **coming soon**
 
 ### What's new?
-* IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, ...
+* IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ...
+
 ### Bugfixes / improvements
 
 # Version 1.3.0.0
@@ -11,7 +12,7 @@
 ### What's new?
 - Remote Desktop manager added
 - Rmote Desktop manager - Sessions added (add/edit/copy as /delete)
-- IPScanner - Profiles added (add/edit/copy as/delete)
+- IP-Scanner - Profiles added (add/edit/copy as/delete)
 - PortScanner - Profiles added (add/edit/copy as/delete) with default profiles (1-1023, ftp, ldap(s), rdp, ssh, webserver) #27
 - WakeOnLAN - Clients view changed, added dialog (add/delete/copy as/delete)
 - NetworkInterfaces - Enable network interfaces (open "NCPA.cpl" with a button), when no active interfaces found #52
@@ -20,7 +21,7 @@
 
 - Networkinterface/PortScanner - Profiles are now sorted in ascending order
 - Networkinterface - IPv4Gateway NullReferenceException during launch fixed. #58
-- IPScanner - IP-Addresses can now be sorted (ascending/descending) #16
+- IP-Scanner - IP-Addresses can now be sorted (ascending/descending) #16
 - General - ToolTip for applications (TranslatedName) added (only visible if not expanded) #19
 - SubnetCalculator - Caluclation was wrong for CIDR /31 and /32
 - SubnetCalculator - Fix app crash, change Int32 to Int64 for CIDR /0 and /1
@@ -92,7 +93,7 @@ SHA256: `26E42E49198F96E8385411B75A0040D3EA0171B93666905E860284B8E8B4A9AB`
 
 ### Whats new?
 - DNS lookup / resolver added (A, AAAA, CNAME, PTR & more) - based on Heijden.DNS (DNS.NET Resolver) #37
-- IPScanner - statistics/informations added #30
+- IP-Scanner - statistics/informations added #30
 - PortScanner - statistics/informations added #31
 - PortScanner - now several hosts can be scanned
 - CommandLine - help added (--help) #39 #40
