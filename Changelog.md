@@ -3,6 +3,7 @@
 
 ### What's new?
 * IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ...
+* DNS Lookup - Type/Class moved from settings to main view
 
 ### Bugfixes / improvements
 * IP-Scanner - Added default sorting (IP address, ascending)
