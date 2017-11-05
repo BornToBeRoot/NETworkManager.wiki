@@ -2,7 +2,7 @@
 **coming soon**
 
 ### What's new?
-
+* IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, ...
 ### Bugfixes / improvements
 
 # Version 1.3.0.0
