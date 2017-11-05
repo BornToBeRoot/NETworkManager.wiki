@@ -5,6 +5,7 @@
 * IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ...
 
 ### Bugfixes / improvements
+* IP-Scanner - Added default sorting (IP address, ascending)
 
 # Version 1.3.0.0
 **04.11.2017**
