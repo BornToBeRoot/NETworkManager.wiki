@@ -10,11 +10,3 @@
 * PowerShell mit Tabs
 * TFTP
 * SNMP
-
-# Improvements
-* DNS Lookup
-  * Move "Type" to view (currently in settings)
-* Remote Desktop
-  * Tags for filter/search
-* IPScanner/PortScanner
-  * ContextMenu copy fields from selected item...
