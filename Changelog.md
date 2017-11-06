@@ -3,7 +3,7 @@
 
 ### What's new?
 * IPScanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ...
-* DNS Lookup - Type/Class moved from settings to main view
+* DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
 
 ### Bugfixes / improvements
