@@ -13,5 +13,6 @@
 
 # Improvements
 * ContextMenu arrow right --> change color to gray
+* Only show context menu when a single row is selected in datagrid
 * Add help message to some settings (Icon with ContextMenu?!)
 * Networkinterface profiles - Add custom dialog, with groups etc.
