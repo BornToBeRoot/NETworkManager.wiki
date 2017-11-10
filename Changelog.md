@@ -11,6 +11,7 @@
 
 ### Bugfixes / improvements
 * IP-Scanner - Added default sorting (IP address, ascending)
+* WakeOnLAN, OUI-Lookup - Added MAC-Address notation 0000.0000.0000
 * ContextMenu design improved
 * ComboBox scrollviewer scrollbar adjusted
 * Small UI improvements
