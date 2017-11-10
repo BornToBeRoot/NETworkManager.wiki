@@ -4,6 +4,7 @@
 ### What's new?
 * ARP-Table - Show and Delete 
 * IP-Scanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ... (This can be useful to scan gateways)
+* Wiki renamed to Lookup
 * DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
 * Context menu to selected data grid row added (copy single values)
