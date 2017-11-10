@@ -10,6 +10,7 @@
 
 ### Bugfixes / improvements
 * IP-Scanner - Added default sorting (IP address, ascending)
+* ContextMenu design improved
 * ComboBox scrollviewer scrollbar adjusted
 * Small UI improvements
 * Code improved/cleanup
