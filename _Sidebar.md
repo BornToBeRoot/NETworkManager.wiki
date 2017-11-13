@@ -3,5 +3,9 @@
 - [[Roadmap|Roadmap]]
 
 # Application
-- [[IP-Scanner|IP-Scanner]]
-- [[Port-Scanner|Port-Scanner]]
+- [[Network Interface|NetworkInterface]]
+- [[IP-Scanner|IPScanner]]
+- [[Port-Scanner|PortScanner]]
+- [[Ping|Ping]]
+- [[Traceroute|Traceroute]]
+- [[DNS Lookup|DNSLookup]]
