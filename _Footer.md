@@ -1,1 +1,1 @@
-(c) 2017 | NETworkManager | powered by BornToBeRoot
+NETworkManager by BornToBeRoot
