@@ -1,7 +1,7 @@
 # General
-[[Changelog|Changelog]]
-[[Roadmap|Roadmap]]
+- [[Changelog|Changelog]]
+- [[Roadmap|Roadmap]]
 
-# Documentation
-[[IP-Scanner|IP-Scanner]]
-[[Port-Scanner|Port-Scanner]]
+# Application
+- [[IP-Scanner|IP-Scanner]]
+- [[Port-Scanner|Port-Scanner]]
