@@ -2,7 +2,7 @@
 - [[Changelog|Changelog]]
 - [[Roadmap|Roadmap]]
 
-# Application
+# Documentation
 - [[Network Interface|NetworkInterface]]
 - [[IP-Scanner|IPScanner]]
 - [[Port-Scanner|PortScanner]]
