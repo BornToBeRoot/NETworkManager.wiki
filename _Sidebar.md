@@ -1,5 +1,5 @@
 # General
-Changelog
+[[Changelog|Changelog]]
 Roadmap
 
 # Documentation
