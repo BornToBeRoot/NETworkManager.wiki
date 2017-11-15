@@ -10,6 +10,7 @@
 
 # Improvements
 * Add help message to some settings (Icon with ContextMenu?!)
+* Add documentation/help
 
 # Code improvements (no bugs/features)
 
