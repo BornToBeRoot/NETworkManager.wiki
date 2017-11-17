@@ -11,6 +11,7 @@
 * Networkinterface profiles - Custom dialog, with groups etc.
 
 ## Bugfixes / improvements
+* Remote Desktop - Reconnect button added
 * IP-Scanner - Added default sorting (IP address, ascending)
 * WakeOnLAN, OUI-Lookup - Added MAC-Address notation 0000.0000.0000
 * ContextMenu design improved
