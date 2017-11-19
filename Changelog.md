@@ -3,7 +3,7 @@
 
 ## What's new?
 * ARP-Table - Show and Delete 
-* IP-Scanner - IP range can be specified as follows: 192.168.[0-100].1 --> 192.168.0.1, 192.168.1.1, 192.168.2.1, ... (This can be useful to scan gateways)
+* IP-Scanner - IP range can be specified as follows: 192.168.[1-100,200].1 --> 192.168.1.1, 192.168.2.1, {..}, 192.168.100.1, 192.168.200.1 (This can be useful to scan gateways)
 * Wiki renamed to Lookup
 * DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
