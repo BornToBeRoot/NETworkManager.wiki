@@ -7,6 +7,7 @@
 * Wiki renamed to Lookup
 * DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
+* Remote Desktop - Adjusted screen automatically
 * Context menu to selected data grid row added (copy single values)
 * Networkinterface profiles - Custom dialog, with groups etc.
 
