@@ -9,6 +9,8 @@
 * SNMP
 
 # Improvements
+* Remote Desktop - Diconnect on usercontrol close
+* Remote Desktop - Fix disconnect message on first load
 * Add help message to some settings (Icon with ContextMenu?!)
 * Add documentation/help
 
