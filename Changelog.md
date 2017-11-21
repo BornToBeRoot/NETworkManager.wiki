@@ -7,12 +7,13 @@
 * Wiki renamed to Lookup
 * DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
-* Remote Desktop - Adjusted screen automatically
 * Context menu to selected data grid row added (copy single values)
 * Networkinterface profiles - Custom dialog, with groups etc.
 
 ## Bugfixes / improvements
+* Remote Desktop - Diconnect on tab close
 * Remote Desktop - Reconnect button added
+* Remote Desktop - Adjusted screen automatically
 * IP-Scanner - Added default sorting (IP address, ascending)
 * WakeOnLAN, OUI-Lookup - Added MAC-Address notation 0000.0000.0000
 * ContextMenu design improved
