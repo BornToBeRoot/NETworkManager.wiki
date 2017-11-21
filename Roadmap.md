@@ -10,6 +10,7 @@
 
 # Improvements
 * Traceroute - Ping error won't cancel traceroute 
+* Traceroute - Improve performance
 * Add help message to some settings (Icon with ContextMenu?!)
 * Add documentation/help
 
