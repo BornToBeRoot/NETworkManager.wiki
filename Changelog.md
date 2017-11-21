@@ -11,7 +11,7 @@
 * Networkinterface profiles - Custom dialog, with groups etc.
 
 ## Bugfixes / improvements
-* Remote Desktop - Diconnect on tab close
+* Remote Desktop - Disconnect on tab close
 * Remote Desktop - Reconnect button added
 * Remote Desktop - Adjusted screen automatically
 * IP-Scanner - Added default sorting (IP address, ascending)
