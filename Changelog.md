@@ -1,4 +1,4 @@
-# Next version
+# Version 1.*.*.*
 **coming soon**
 
 ## What's new?
