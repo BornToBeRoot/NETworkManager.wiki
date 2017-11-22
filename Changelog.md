@@ -1,3 +1,12 @@
+# Next version
+**coming soon**
+
+## What's new?
+
+## Bugfixes / improvements
+
+---
+
 # Version 1.4.0.0
 **22.11.2017**
 
@@ -25,6 +34,7 @@ SHA256: `3E79772EA13D32EE702864BD38787CDC9FAA464F6E34462532FE89CC01913068`
 * ComboBox scrollviewer scrollbar adjusted
 * Small UI improvements
 * Code improved/cleanup
+---
 
 # Version 1.3.0.0
 **04.11.2017**
