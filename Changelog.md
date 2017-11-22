@@ -1,9 +1,13 @@
 # Version 1.4.0.0
 **22.11.2017**
 
+[NETworkMananger_v.1.4.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.0.0/NETworkManager_v1.4.0.0.zip)
+
+SHA256: `3E79772EA13D32EE702864BD38787CDC9FAA464F6E34462532FE89CC01913068`
+
 ## What's new?
-* ARP-Table - Show and Delete 
-* IP-Scanner - IP range can be specified as follows: 192.168.[1-100,200].1 --> 192.168.1.1, 192.168.2.1, {..}, 192.168.100.1, 192.168.200.1 (This can be useful to scan gateways)
+* ARP Table - Show and delete 
+* IP Scanner - IP range can be specified as follows: 192.168.[1-100,200].1 --> 192.168.1.1, 192.168.2.1, {..}, 192.168.100.1, 192.168.200.1 (This can be useful to scan gateways)
 * Wiki renamed to Lookup
 * DNS Lookup - Type (A, AAAA, PTR) moved from settings to main view
 * Remote Desktop - Tags for session added (Search "tag=xxx")
@@ -15,7 +19,7 @@
 * Remote Desktop - Reconnect button added
 * Remote Desktop - Adjusted screen automatically
 * IP-Scanner - Added default sorting (IP address, ascending)
-* WakeOnLAN, OUI-Lookup - Added MAC-Address notation 0000.0000.0000
+* Wake on LAN, OUI-Lookup - Added MAC-Address notation 0000.0000.0000
 * ContextMenu design improved
 * Custom confirm delete/remove dialog
 * ComboBox scrollviewer scrollbar adjusted
