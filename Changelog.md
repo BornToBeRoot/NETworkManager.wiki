@@ -1,5 +1,5 @@
-# Next Version
-**coming soon**
+# Version 1.4.0.0
+**22.11.2017**
 
 ## What's new?
 * ARP-Table - Show and Delete 
