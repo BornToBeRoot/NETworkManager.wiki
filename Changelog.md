@@ -4,6 +4,7 @@
 ## What's new?
 
 ## Bugfixes / improvements
+* Crash when open second instance fixed (mutex)
 
 ---
 
