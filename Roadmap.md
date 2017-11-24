@@ -10,7 +10,6 @@
 
 # Improvements
 * Traceroute - Ping error won't cancel traceroute 
-* Traceroute - Improve performance
 * ARP Table - Add reload animation
 * Add help message to some settings (Icon with ContextMenu?!)
 * Add documentation/help
