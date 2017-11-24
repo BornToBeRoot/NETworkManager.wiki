@@ -5,7 +5,7 @@
 
 ## Bugfixes / improvements
 * Crash when open second instance fixed (mutex)
-
+* Traceroute - Improve performance
 ---
 
 # Version 1.4.0.0
