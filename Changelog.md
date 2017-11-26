@@ -2,10 +2,12 @@
 **coming soon**
 
 ## What's new?
+* HTTP Headers added - read http headers from websites
 
 ## Bugfixes / improvements
 * Crash when open second instance fixed (mutex)
 * Traceroute - Improve performance
+* Settings/Appearance/Transparency warning added
 ---
 
 # Version 1.4.0.0
