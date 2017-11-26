@@ -18,5 +18,4 @@
 * Add documentation/help
 
 # Code improvements (no bugs/features)
-* Cleanup Lookup code (cancel button)
 
