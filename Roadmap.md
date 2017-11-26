@@ -12,8 +12,6 @@
 * Traceroute - Ping error won't cancel traceroute 
 * ARP Table - Add reload animation
 * HTTP Header - Add proxy
-* Add help message to some settings (Icon with ContextMenu?!)
-* Add documentation/help
 
 # Code improvements (no bugs/features)
 
