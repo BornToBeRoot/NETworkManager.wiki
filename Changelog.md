@@ -7,6 +7,8 @@
 ## Bugfixes / improvements
 * Crash when open second instance fixed (mutex)
 * Remote Desktop - Disconnect when tab is pulled out #65
+* Network Interface - Fixed a bug where the interace cannot be configured if the name contains a space
+* Network Interface - Gateway was not automatically published in the configure view
 * Traceroute - Improve performance
 * Settings/Appearance/Transparency warning added
 ---
