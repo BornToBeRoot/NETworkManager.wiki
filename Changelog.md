@@ -6,6 +6,7 @@
 
 ## Bugfixes / improvements
 * Crash when open second instance fixed (mutex)
+* Remote Desktop - Disconnect when tab is pulled out #65
 * Traceroute - Improve performance
 * Settings/Appearance/Transparency warning added
 ---
