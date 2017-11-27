@@ -9,7 +9,6 @@
 * SNMP
 
 # Improvements
-* Traceroute - Ping error won't cancel traceroute 
 * ARP Table - Add reload animation
 * HTTP Header - Add proxy
 
