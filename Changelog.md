@@ -13,6 +13,7 @@ SHA256: `F90A24DA927A9FEA5EC55A3A25B2926D11B3B46ABD398FD868C8304984EC8AB5`
 * Remote Desktop - Disconnect when tab is pulled out #65
 * Network Interface - Fixed a bug where the interace cannot be configured if the name contains a space
 * Network Interface - Gateway was not automatically published in the configure view
+* Traceroute - Cancel-button won't cancel traceroute #66
 * Traceroute - Improve performance
 * Settings/Appearance/Transparency warning added
 ---
