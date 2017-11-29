@@ -12,6 +12,7 @@
 * ARP Table - Add reload animation
 * HTTP Header - Add proxy
 * Network Interface - DropDown not readable if selected when using dark theme
+* Rename "Resolve Hostname" to "Reverse DNS lookup"
 
 # Code improvements (no bugs/features)
 
