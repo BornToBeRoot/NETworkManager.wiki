@@ -1,7 +1,7 @@
 # Version 1.4.2.0
 **coming soon**
 
-# What's new?
+## What's new?
 
 ## Bugfixes / improvements
 * Traceroute - Async removed due to too many bugs
