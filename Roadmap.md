@@ -9,6 +9,7 @@
 * SNMP
 
 # Improvements
+* IPScanner - Don't show cancel message if already finished
 * ARP Table - Add reload animation
 * HTTP Header - Add proxy
 * Network Interface - DropDown not readable if selected when using dark theme
@@ -16,3 +17,6 @@
 
 # Code improvements (no bugs/features)
 
+# Ideas
+
+Add/Delete IP-Addresses for a network interface...
