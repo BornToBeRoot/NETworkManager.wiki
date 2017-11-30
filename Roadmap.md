@@ -14,6 +14,7 @@
 * HTTP Header - Add proxy
 * Network Interface - DropDown not readable if selected when using dark theme
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
+* Ping add tabs
 
 # Code improvements (no bugs/features)
 
