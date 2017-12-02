@@ -6,6 +6,7 @@
 ## Bugfixes / improvements
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
+* ComboBox design improved
  
 # Version 1.4.1.0
 **28.11.2017**
