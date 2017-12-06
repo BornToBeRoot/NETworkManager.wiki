@@ -16,7 +16,7 @@
 * Ping add tabs
 
 # Code improvements (no bugs/features)
+* "Start PowerShell" --> own/reusable class
 
 # Ideas
-
-Add/Delete IP-Addresses for a network interface...
+* Add/Delete IP-Addresses for a network interface...
