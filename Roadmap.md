@@ -9,7 +9,7 @@
 * SNMP
 
 # Improvements
-* ARP Table - Add reload animation
+* ARP Table - Add reload animation (async)
 * ARP Table - Delete single entry
 * HTTP Header - Add proxy
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
