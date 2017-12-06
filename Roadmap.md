@@ -14,6 +14,7 @@
 * ARP Table - Flag for special ips?!
 * HTTP Header - Add proxy
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
+* Add watermark/hints in dialogs
 * Ping add tabs
 * IPScanner - Show offline clients?!
 
