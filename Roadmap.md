@@ -14,6 +14,7 @@
 * HTTP Header - Add proxy
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
 * Ping add tabs
+* IPScanner - Show offline clients?!
 
 # Code improvements (no bugs/features)
 * "Start PowerShell" --> own/reusable class
