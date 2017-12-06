@@ -7,6 +7,7 @@
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
 * IPScanner - Don't show cancel message if already finished
+* ARP Table - Add/delete entry
 * ComboBox design improved
  
 # Version 1.4.1.0
