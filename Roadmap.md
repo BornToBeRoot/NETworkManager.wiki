@@ -11,6 +11,7 @@
 # Improvements
 * ARP Table - Add reload animation (async)
 * ARP Table - Delete single entry
+* ARP Table - Flag for special ips?!
 * HTTP Header - Add proxy
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
 * Ping add tabs
