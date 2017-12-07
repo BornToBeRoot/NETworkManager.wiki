@@ -19,6 +19,7 @@
 * IPScanner - Show offline clients?!
 
 # Code improvements (no bugs/features)
+* SettingsManager.Load() to constructor?!
 * "Start PowerShell" --> own/reusable class
 
 # Ideas
