@@ -12,6 +12,7 @@
 * ARP Table - Add reload animation (async)
 * ARP Table - Flag for special ips?!
 * HTTP Header - Add proxy
+* Add context menu to apply/wake up
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
 * Add watermark/hints in dialogs
 * Ping add tabs
