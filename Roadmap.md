@@ -19,6 +19,7 @@
 * IPScanner - Show offline clients?!
 
 # Code improvements (no bugs/features)
+* Profiles/Clients Deserialize() cleanup (return list unnecessary)
 * SettingsManager.Load() to constructor?!
 * "Start PowerShell" --> own/reusable class
 
