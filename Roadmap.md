@@ -17,6 +17,7 @@
 * Add watermark/hints in dialogs
 * Ping add tabs
 * IPScanner - Show offline clients?!
+* Hotkey "Show window" won't work on autostart and hide window
 
 # Code improvements (no bugs/features)
 * Profiles/Clients Deserialize() cleanup (return list unnecessary)
