@@ -18,6 +18,7 @@
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Hotkey "Show window" won't work on autostart and hide window
+* Check Buttons/ContextMenuItem if they need dots "..."
 
 # Code improvements (no bugs/features)
 * Profiles/Clients Deserialize() cleanup (return list unnecessary)
