@@ -19,6 +19,7 @@
 * IPScanner - Show offline clients?!
 * Hotkey "Show window" won't work on autostart and hide window
 * Check Buttons/ContextMenuItem if they need dots "..." (open dialog/new window)
+* CredentialsManager/View - Add inactivity timer to enable edit/delete button.
 
 # Code improvements (no bugs/features)
 * Profiles/Clients Deserialize() cleanup (return list unnecessary)
