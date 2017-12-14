@@ -2,6 +2,7 @@
 **coming soon**
 
 ## What's new?
+* CredentialManager added
 
 ## Bugfixes / improvements
 * Traceroute - Async removed due to too many bugs
