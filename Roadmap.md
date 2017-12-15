@@ -21,6 +21,7 @@
 * Hotkey "Show window" won't work on autostart and hide window
 * Check Buttons/ContextMenuItem if they need dots "..." (open dialog/new window)
 * CredentialsManager/View - Add inactivity timer to enable edit/delete button.
+* Remote Desktop - Connect with custom username/password (contextMenu)
 
 # Code improvements (no bugs/features)
 * Profiles/Clients Deserialize() cleanup (return list unnecessary)
