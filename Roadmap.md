@@ -11,6 +11,7 @@
 # Improvements
 * ARP Table - Add reload animation (async)
 * ARP Table - Flag for special ips?!
+* NETworkManager - Refresh F5
 * HTTP Header - Add proxy
 * Add context menu to apply/wake up
 * Rename "Resolve Hostname" to "Reverse DNS lookup"
