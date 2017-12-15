@@ -23,8 +23,10 @@
 
 # Code improvements (no bugs/features)
 * Profiles/Clients Deserialize() cleanup (return list unnecessary)
+* RemoteDesktop manager 
 * SettingsManager.Load() to constructor?!
 * "Start PowerShell" --> own/reusable class
+
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
