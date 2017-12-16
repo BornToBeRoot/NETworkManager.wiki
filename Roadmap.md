@@ -8,6 +8,9 @@
 * TFTP
 * SNMP
 
+# Bugs
+* App crash on "Set Master Password" when Settings folder does not exists
+
 # Improvements
 * ARP Table - Add reload animation (async)
 * ARP Table - Flag for special ips?!
