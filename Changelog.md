@@ -5,6 +5,9 @@
 * CredentialManager added
 
 ## Bugfixes / improvements
+* Network Interface - "Apply" added to profile context menu
+* IP Scanner - "Scan" added to profile context menu
+* Wake on LAN - "Wake Up" added to client context menu
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
 * Network Interface - Reload network interfaces with F5
