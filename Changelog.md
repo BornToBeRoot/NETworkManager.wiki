@@ -9,6 +9,7 @@
 * Network Interface - Reload network interfaces with F5
 * IP Scanner - "Scan" added to profile context menu
 * IPScanner - Don't show cancel message if already finished
+* Port Scanner - "Scan" added to profile context menu
 * Remote Desktop - Select credential in add/edit profile dialog
 * Wake on LAN - "Wake Up" added to client context menu
 * Traceroute - Async removed due to too many bugs
