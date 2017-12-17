@@ -15,7 +15,6 @@
 * ARP Table - Add reload animation (async)
 * ARP Table - Flag for special ips?!
 * HTTP Header - Add proxy
-* Port Scanner - Add context menu entry "Scan"
 * Add watermark/hints in dialogs
 * Ping add tabs
 * IPScanner - Show offline clients?!
