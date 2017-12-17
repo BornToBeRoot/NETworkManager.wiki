@@ -6,12 +6,13 @@
 
 ## Bugfixes / improvements
 * Network Interface - "Apply" added to profile context menu
+* Network Interface - Reload network interfaces with F5
 * IP Scanner - "Scan" added to profile context menu
+* IPScanner - Don't show cancel message if already finished
+* Remote Desktop - Select credential in add/edit profile dialog
 * Wake on LAN - "Wake Up" added to client context menu
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
-* Network Interface - Reload network interfaces with F5
-* IPScanner - Don't show cancel message if already finished
 * ARP Table - Add/delete entry
 * ComboBox design improved
  
