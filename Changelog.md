@@ -7,6 +7,7 @@
 ## Bugfixes / improvements
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
+* Network Interface - Reload network interfaces with F5
 * IPScanner - Don't show cancel message if already finished
 * ARP Table - Add/delete entry
 * ComboBox design improved
