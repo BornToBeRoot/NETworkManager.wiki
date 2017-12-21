@@ -13,7 +13,6 @@
 
 # Improvements
 * ARP Table - Add reload animation (async)
-* ARP Table - Flag for special ips?!
 * HTTP Header - Add proxy
 * Add watermark/hints in dialogs
 * Ping add tabs
