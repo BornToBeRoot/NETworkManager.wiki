@@ -24,7 +24,6 @@
 * CredentialDialog - OnEdit --> Show hint that password is empty
 
 # Code improvements (no bugs/features)
-* SettingsManager.Load() to constructor?!
 * "Start PowerShell" --> own/reusable class
 
 # Ideas
