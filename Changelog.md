@@ -11,11 +11,12 @@
 * IPScanner - Don't show cancel message if already finished
 * Port Scanner - "Scan" added to profile context menu
 * Remote Desktop - Select credential in add/edit profile dialog
+* Remote Desktop - Color depth was not saved
 * Wake on LAN - "Wake Up" added to client context menu
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
 * ARP Table - Add/delete entry
-* ARP Table - muticast indicator added
+* ARP Table - Muticast indicator added
 * Hotkeys on autostart fixed
 * ComboBox design improved
  
