@@ -19,7 +19,6 @@
 * IPScanner - Show offline clients?!
 * CredentialsManager/View - Add inactivity timer to enable edit/delete button.
 * Remote Desktop - Connect with custom username/password (contextMenu)
-* Remote Desktop - Settings for --> rdpClient.AdvancedSettings9.AuthenticationLevel = 2;           rdpClient.AdvancedSettings9.EnableCredSspSupport = true;
 
 # Code improvements (no bugs/features)
 
