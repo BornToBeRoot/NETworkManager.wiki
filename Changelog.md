@@ -12,6 +12,7 @@
 * Port Scanner - "Scan" added to profile context menu
 * Remote Desktop - Select credential in add/edit profile dialog
 * Remote Desktop - Color depth was not saved
+* Remote Desktop - Settings "EnableCredSspSupport" and "AuthenticationLevel" added
 * Wake on LAN - "Wake Up" added to client context menu
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
