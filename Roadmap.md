@@ -18,7 +18,6 @@
 * Add watermark/hints in dialogs
 * Ping add tabs
 * IPScanner - Show offline clients?!
-* Hotkey "Show window" won't work on autostart and hide window
 * CredentialsManager/View - Add inactivity timer to enable edit/delete button.
 * Remote Desktop - Connect with custom username/password (contextMenu)
 * Remote Desktop - Settings for --> rdpClient.AdvancedSettings9.AuthenticationLevel = 2;           rdpClient.AdvancedSettings9.EnableCredSspSupport = true;
