@@ -19,18 +19,14 @@
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Hotkey "Show window" won't work on autostart and hide window
-* Check Buttons/ContextMenuItem if they need dots "..." (open dialog/new window)
 * CredentialsManager/View - Add inactivity timer to enable edit/delete button.
 * Remote Desktop - Connect with custom username/password (contextMenu)
 * Remote Desktop - Settings for --> rdpClient.AdvancedSettings9.AuthenticationLevel = 2;           rdpClient.AdvancedSettings9.EnableCredSspSupport = true;
 * CredentialDialog - OnEdit --> Show hint that password is empty
 
 # Code improvements (no bugs/features)
-* Profiles/Clients Deserialize() cleanup (return list unnecessary)
-* RemoteDesktop manager 
 * SettingsManager.Load() to constructor?!
 * "Start PowerShell" --> own/reusable class
-
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
