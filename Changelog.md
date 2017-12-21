@@ -15,6 +15,7 @@
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
 * ARP Table - Add/delete entry
+* Hotkeys on autostart fixed
 * ComboBox design improved
  
 # Version 1.4.1.0
