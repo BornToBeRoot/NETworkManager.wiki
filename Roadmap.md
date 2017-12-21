@@ -22,7 +22,6 @@
 * Remote Desktop - Settings for --> rdpClient.AdvancedSettings9.AuthenticationLevel = 2;           rdpClient.AdvancedSettings9.EnableCredSspSupport = true;
 
 # Code improvements (no bugs/features)
-* "Start PowerShell" --> own/reusable class
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
