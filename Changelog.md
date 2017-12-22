@@ -19,6 +19,7 @@
 * ARP Table - Add/delete entry
 * ARP Table - Muticast indicator added
 * Hotkeys on autostart fixed
+* Tooltip removed from settings button when application list is expanded
 * ComboBox design improved
  
 # Version 1.4.1.0
