@@ -18,6 +18,7 @@
 * Traceroute - Enable/disable reverse dns lookup
 * ARP Table - Add/delete entry
 * ARP Table - Muticast indicator added
+* ARP Table - View improved
 * Hotkeys on autostart fixed
 * Tooltip removed from settings button when application list is expanded
 * ComboBox design improved
