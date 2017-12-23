@@ -14,7 +14,6 @@
 # Improvements
 * ARP Table - Add reload animation (async)
 * HTTP Header - Add proxy
-* Add watermark/hints in dialogs
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * CredentialsManager/View - Add inactivity timer to enable edit/delete button.
