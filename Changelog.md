@@ -21,6 +21,7 @@
 * ARP Table - View improved
 * Hotkeys on autostart fixed
 * Tooltip removed from settings button when application list is expanded
+* All dialogs improved (help message, watermarks)
 * ComboBox design improved
  
 # Version 1.4.1.0
