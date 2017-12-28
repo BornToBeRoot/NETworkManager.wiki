@@ -9,7 +9,6 @@
 * SNMP
 
 # Bugs
-* RemoteDesktop - Check if credential is null
 
 # Improvements
 * ARP Table - Add reload animation (async)
