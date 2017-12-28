@@ -18,6 +18,7 @@
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Remote Desktop - Connect with custom username/password (contextMenu)
+* Remote Desktop - Show logon errors...
 
 
 # Code improvements (no bugs/features)
