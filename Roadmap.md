@@ -14,9 +14,11 @@
 # Improvements
 * ARP Table - Add reload animation (async)
 * HTTP Header - Add proxy
+* HTTP-Header - Add settings for timeout
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Remote Desktop - Connect with custom username/password (contextMenu)
+
 
 # Code improvements (no bugs/features)
 
