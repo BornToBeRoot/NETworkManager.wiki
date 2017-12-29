@@ -24,6 +24,7 @@
 * Tooltip removed from settings button when application list is expanded
 * All dialogs improved (help message, watermarks)
 * Application list / settings - Scroll into view
+* Groups (Remote Desktop, Wake on Lan, etc.) are now sorted ascending
 * ComboBox design improved
  
 # Version 1.4.1.0
