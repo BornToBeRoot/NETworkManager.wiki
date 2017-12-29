@@ -19,7 +19,7 @@
 * IPScanner - Show offline clients?!
 * Remote Desktop - Connect with custom username/password (contextMenu)
 * Remote Desktop - Show logon errors...
-
+* Remote Desktop - Custom desktop size
 
 # Code improvements (no bugs/features)
 
