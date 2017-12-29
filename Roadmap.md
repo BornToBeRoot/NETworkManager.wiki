@@ -13,8 +13,9 @@
 
 # Improvements
 * ARP Table - Add reload animation (async)
-* HTTP Header - Add proxy
-* HTTP-Header - Add settings for timeout
+* HTTP-Headers - Add proxy
+* HTTP-Headers - Add settings for timeout
+* HTTP-Headers - Some urls like "https://test.example.com/" are invalid because of the "/" at the end...
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Remote Desktop - Connect with custom username/password (contextMenu)
