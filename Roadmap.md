@@ -9,6 +9,7 @@
 * SNMP
 
 # Bugs
+* Remote Desktop - Session - Groups not sorted ascending
 
 # Improvements
 * ARP Table - Add reload animation (async)
