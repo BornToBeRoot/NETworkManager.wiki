@@ -15,7 +15,6 @@
 * ARP Table - Add reload animation (async)
 * HTTP-Headers - Add proxy
 * HTTP-Headers - Add settings for timeout
-* HTTP-Headers - Some urls like "https://test.example.com/" are invalid because of the "/" at the end...
 * Ping add tabs
 * IPScanner - Show offline clients?!
 * Remote Desktop - Show logon errors...
