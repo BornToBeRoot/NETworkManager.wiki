@@ -18,7 +18,7 @@
 * Traceroute - Async removed due to too many bugs
 * Traceroute - Enable/disable reverse dns lookup
 * ARP Table - Add/delete entry
-* ARP Table - Muticast indicator added
+* ARP Table - Multicast indicator added
 * ARP Table - View improved
 * HTTP-Headers - URI validation changed
 * Hotkeys on autostart fixed
