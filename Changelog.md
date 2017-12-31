@@ -20,6 +20,7 @@
 * ARP Table - Add/delete entry
 * ARP Table - Multicast indicator added
 * ARP Table - View improved
+* ARP Table - Reload animation added
 * HTTP-Headers - URI validation changed
 * Hotkeys on autostart fixed
 * Tooltip removed from settings button when application list is expanded
