@@ -12,7 +12,6 @@
 * Remote Desktop - Session - Groups not sorted ascending
 
 # Improvements
-* ARP Table - Add reload animation (async)
 * HTTP-Headers - Add proxy
 * HTTP-Headers - Add settings for timeout
 * Ping add tabs
