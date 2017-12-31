@@ -9,7 +9,6 @@
 * SNMP
 
 # Bugs
-* Remote Desktop - Session - Groups not sorted ascending
 
 # Improvements
 * HTTP-Headers - Add proxy
