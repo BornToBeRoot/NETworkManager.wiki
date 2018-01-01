@@ -1,5 +1,9 @@
-# Version x.x.x.x
-**coming soon**
+# Version 1.4.2.0
+**01.01.2018**
+
+[NETworkMananger_v.1.4.2.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.2.0/NETworkManager_v1.4.2.0.zip)
+
+SHA256: `F90A24DA927A9FEA5EC55A3A25B2926D11B3B46ABD398FD868C8304984EC8AB5`
 
 ## What's new?
 * CredentialManager added
