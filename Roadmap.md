@@ -12,6 +12,7 @@
 * IP Scanner/Port Scanner reset threadpool (current threads - options.threads...)
 
 # Improvements
+* Settings - Add search functionality
 * HTTP-Headers - Add proxy
 * HTTP-Headers - Add settings for timeout
 * Ping add tabs
