@@ -9,6 +9,7 @@
 * SNMP
 
 # Bugs
+* IP Scanner/Port Scanner reset threadpool (current threads - options.threads...)
 
 # Improvements
 * HTTP-Headers - Add proxy
