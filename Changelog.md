@@ -5,7 +5,7 @@
 ## What's new?
 
 ## Bugfixes / improvements
-IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
+* IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 
 # Version 1.4.2.0
 **01.01.2018**
