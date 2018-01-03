@@ -20,6 +20,7 @@
 * Remote Desktop - Show logon errors...
 * Remote Desktop - Custom desktop size
 * Credentials - Add/Edit credential add repeat password
+* Credentials - Add "Not changed" Watermark
 
 # Code improvements (no bugs/features)
 
