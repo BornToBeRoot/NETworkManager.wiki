@@ -21,6 +21,7 @@
 * Remote Desktop - Custom desktop size
 * Credentials - Add/Edit credential add repeat password
 * Credentials - Add "Not changed" Watermark
+* open from tray, no settings are selected...
 
 # Code improvements (no bugs/features)
 
