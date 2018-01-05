@@ -10,6 +10,8 @@
 
 # Bugs
 * IP Scanner/Port Scanner reset threadpool (current threads - options.threads...)
+* Open settings from tray, no view is selected...
+* Confirm close, bring window to front (from tray)...
 
 # Improvements
 * Settings - Add search functionality
@@ -21,7 +23,6 @@
 * Remote Desktop - Custom desktop size
 * Credentials - Add/Edit credential add repeat password
 * Credentials - Add "Not changed" Watermark
-* open from tray, no settings are selected...
 
 # Code improvements (no bugs/features)
 
