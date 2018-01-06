@@ -10,8 +10,6 @@
 
 # Bugs
 * IP Scanner/Port Scanner reset threadpool (current threads - options.threads...)
-* Open settings from tray, no view is selected...
-* Confirm close, bring window to front (from tray)...
 
 # Improvements
 * Settings - Add search functionality
