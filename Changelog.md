@@ -7,6 +7,7 @@
 ## Bugfixes / improvements
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Bring window to front if minimized and the option "Confirm close" is enabled
+* Open settings from tray fixed
 
 # Version 1.4.2.0
 **01.01.2018**
