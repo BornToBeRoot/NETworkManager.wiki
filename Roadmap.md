@@ -9,7 +9,6 @@
 * SNMP
 
 # Bugs
-* IP Scanner/Port Scanner reset threadpool (current threads - options.threads...)
 
 # Improvements
 * Settings - Add search functionality
