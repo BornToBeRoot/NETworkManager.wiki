@@ -6,6 +6,7 @@
 
 ## Bugfixes / improvements
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
+* Port Scanner - Check if scan is finished, when user has canceled
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
 
@@ -23,7 +24,7 @@ SHA256: `10FF4C0DF4812CC3B661ACC1614B3B3496298F98A9AC2F8696DCF9D2AB5C3A19`
 * Network Interface - "Apply" added to profile context menu
 * Network Interface - Reload network interfaces with F5
 * IP Scanner - "Scan" added to profile context menu
-* IPScanner - Don't show cancel message if already finished
+* IP Scanner - Don't show cancel message if already finished
 * Port Scanner - "Scan" added to profile context menu
 * Remote Desktop - Select credential in add/edit profile dialog
 * Remote Desktop - Color depth was not saved
