@@ -5,6 +5,7 @@
 ## What's new?
 
 ## Bugfixes / improvements
+* Settings - Search added
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Bring window to front if minimized and the option "Confirm close" is enabled
