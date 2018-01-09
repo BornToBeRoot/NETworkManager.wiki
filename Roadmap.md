@@ -12,7 +12,6 @@
 * Port Scanner - Don't allow a semicolon at the end of the input like "192.168.1.1;192.168.1.2;"
 
 # Improvements
-* Settings - Add search functionality
 * HTTP-Headers - Add proxy
 * HTTP-Headers - Add settings for timeout
 * Ping add tabs
