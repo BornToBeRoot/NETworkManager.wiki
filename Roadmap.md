@@ -20,6 +20,7 @@
 * Credentials - Add/Edit credential add repeat password
 * Credentials - Add "Not changed" Watermark
 * DNS Lookup - Allow multiple hosts...
+* Wake on LAN - Wake up multiple clients...
 
 # Code improvements (no bugs/features)
 
