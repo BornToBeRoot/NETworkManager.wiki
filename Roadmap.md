@@ -7,6 +7,7 @@
 * PowerShell mit Tabs
 * TFTP
 * SNMP
+* WLAN Profiles
 
 # Bugs
 
