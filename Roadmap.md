@@ -19,6 +19,7 @@
 * Remote Desktop - Custom desktop size
 * Credentials - Add/Edit credential add repeat password
 * Credentials - Add "Not changed" Watermark
+* DNS Lookup - Allow multiple hosts...
 
 # Code improvements (no bugs/features)
 
