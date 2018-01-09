@@ -8,6 +8,7 @@
 * Settings - Search added
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
+* Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
 
