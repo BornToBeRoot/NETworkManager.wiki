@@ -9,7 +9,6 @@
 * SNMP
 
 # Bugs
-* Port Scanner - Don't allow a semicolon at the end of the input like "192.168.1.1;192.168.1.2;"
 
 # Improvements
 * HTTP-Headers - Add proxy
