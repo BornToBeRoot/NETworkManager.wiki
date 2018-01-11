@@ -11,6 +11,7 @@
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
+* PasswordBox improved - reveal password added, caps lock icon improved, watermark added
 
 # Version 1.4.2.0
 **01.01.2018**
