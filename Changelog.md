@@ -3,6 +3,7 @@
 **coming soon**
 
 ## What's new?
+* SNMP - Get/Walk v1, v2c, v3 added
 
 ## Bugfixes / improvements
 * Settings - Search added
