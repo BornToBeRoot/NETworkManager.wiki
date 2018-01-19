@@ -6,12 +6,13 @@
 * SNMP - Get/Walk v1, v2c, v3 added
 
 ## Bugfixes / improvements
-* Settings - Search added
+* Remote Desktop  More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
+* Settings - Search added
 * PasswordBox improved - Reveal password added, caps lock icon improved, watermark added
 
 # Version 1.4.2.0
