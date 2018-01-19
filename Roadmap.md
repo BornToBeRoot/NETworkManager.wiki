@@ -1,5 +1,4 @@
 # Tools
-* SNMP (branch: https://github.com/BornToBeRoot/NETworkManager/tree/snmp) - v1, v2c, v3
 * WLAN/WiFi networks
 * SSH Console / like (Super-)Putty 
 * Routing table
@@ -7,7 +6,6 @@
   * Add/Delete?!
 * PowerShell mit Tabs
 * TFTP
-
 * WLAN Profiles
 
 # Bugs
