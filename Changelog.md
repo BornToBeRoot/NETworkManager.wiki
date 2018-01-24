@@ -4,6 +4,7 @@
 
 ## What's new?
 * SNMP - Get/Walk v1, v2c, v3 added
+* Update check - Check the latest release on github and notify the user about the update
 
 ## Bugfixes / improvements
 * Remote Desktop  More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
