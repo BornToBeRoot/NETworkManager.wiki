@@ -9,6 +9,7 @@
 * WLAN Profiles
 
 # Bugs
+* Subnet calculator - disable combobox while calculating
 
 # Improvements
 * HTTP-Headers - Add proxy
