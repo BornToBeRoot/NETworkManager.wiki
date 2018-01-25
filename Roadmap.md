@@ -9,7 +9,7 @@
 * WLAN Profiles
 
 # Bugs
-* Subnet calculator - disable combobox while calculating
+* Subnet Calculator - IPv4 Splitter - No result with 192.168.0.0/0 and /1
 
 # Improvements
 * DNS Lookup - Multiple DNS servers
