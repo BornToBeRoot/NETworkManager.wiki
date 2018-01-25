@@ -13,6 +13,7 @@
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
 * Subnet Calculator - IPv4 Splitter - Disable combobox while calculating
+* HTTP Headers - Timeout can be configured in settings
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
 * Settings - Search added
