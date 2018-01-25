@@ -7,7 +7,8 @@
 * Update check - Check the latest release on github and notify the user about the update #34
 
 ## Bugfixes / improvements
-* Remote Desktop  More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
+* Remote Desktop - Check if RDP 8.1 is installed (Documentation: https://github.com/BornToBeRoot/NETworkManager/wiki/Install_RDP8.1_on_Windows6.1) 
+* Remote Desktop - More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
@@ -15,6 +16,8 @@
 * Open settings from tray fixed
 * Settings - Search added
 * PasswordBox improved - Reveal password added, caps lock icon improved, watermark added
+
+## 
 
 # Version 1.4.2.0
 **01.01.2018**
