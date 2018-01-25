@@ -12,6 +12,7 @@
 * Subnet calculator - disable combobox while calculating
 
 # Improvements
+* DNS Lookup - Multiple DNS servers
 * HTTP-Headers - Add proxy
 * HTTP-Headers - Add settings for timeout
 * Ping add tabs
