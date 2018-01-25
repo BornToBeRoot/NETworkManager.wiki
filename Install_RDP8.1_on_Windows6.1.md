@@ -17,7 +17,7 @@ https://support.microsoft.com/en-us/help/2923545/update-for-rdp-8-1-is-available
 
 - KB2923545
 
-**2) Apply all securtity updates**
+**2) Apply all security updates**
 
 Open Windows Update and search for available updates.
 
