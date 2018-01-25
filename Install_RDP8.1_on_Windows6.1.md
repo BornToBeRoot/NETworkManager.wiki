@@ -1,4 +1,4 @@
-# Install RDP 8.1 on Windows 7/Server 2008 R2
+# How to install RDP 8.1 on Windows 7/Server 2008 R2?
 
 By default, Windows 7 and Server 2008 R2 only supports the remote desktop protocol in version 7.1. To Upgrade to Version 8.1 follow these steps.
 
