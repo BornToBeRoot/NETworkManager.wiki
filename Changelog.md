@@ -18,8 +18,7 @@
 * Open settings from tray fixed
 * Settings - Search added
 * PasswordBox improved - Reveal password added, caps lock icon improved, watermark added
-
-Documentation url changed to: https://github.com/BornToBeRoot/NETworkManager/wiki
+* Documentation can be opened out of the application
 
 ## 
 
