@@ -4,6 +4,7 @@
 
 ## What's new?
 * SNMP - Get/Walk v1, v2c, v3 added
+* PING - Tabs added
 * Update check - Check the latest release on github and notify the user about the update #34
 
 ## Bugfixes / improvements
