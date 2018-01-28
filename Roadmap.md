@@ -10,6 +10,7 @@
 
 # Bugs
 * Subnet Calculator - IPv4 Splitter - No result with 192.168.0.0/0 and /1
+* Ping & Remote Desktop - Tabs dragged between views cause exceptions...
 
 # Improvements
 * DNS Lookup - Multiple DNS servers
