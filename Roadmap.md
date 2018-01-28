@@ -15,7 +15,6 @@
 # Improvements
 * DNS Lookup - Multiple DNS servers
 * HTTP-Headers - Add proxy
-* Ping add tabs
 * IPScanner - Show offline clients?!
 * Remote Desktop - Show logon errors...
 * DNS Lookup - Allow multiple hosts...
