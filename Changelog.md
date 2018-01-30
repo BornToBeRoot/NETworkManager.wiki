@@ -6,6 +6,7 @@
 * SNMP - Get/Walk v1, v2c, v3 added
 * PING - Tabs added
 * Update check - Check the latest release on github and notify the user about the update #34
+* Custom Themes/Accent added - Self-created theme/accent-files can be stored in the "Themes" folder
 
 ## Bugfixes / improvements
 * Remote Desktop - Check if RDP 8.1 is installed (Documentation: https://github.com/BornToBeRoot/NETworkManager/wiki/Install_RDP8.1_on_Windows6.1) 
