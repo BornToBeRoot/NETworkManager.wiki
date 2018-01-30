@@ -1,4 +1,5 @@
 # Tools
+* SNMP Set / Trap
 * WLAN/WiFi networks
 * SSH Console / like (Super-)Putty 
 * Routing table
@@ -20,6 +21,10 @@
 * Remote Desktop - Show logon errors...
 * DNS Lookup - Allow multiple hosts...
 * Wake on LAN - Wake up multiple clients...
+
+# Documentation
+- Custom themes/accents
+- Screenshot windows 7 / rdp 8.1
 
 # Code improvements (no bugs/features)
 
