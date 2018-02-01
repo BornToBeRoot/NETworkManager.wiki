@@ -9,7 +9,7 @@
 * Custom Themes/Accent added - Self-created theme/accent-files can be stored in the "Themes" folder
 
 ## Bugfixes / improvements
-* Remote Desktop - Check if RDP 8.1 is installed (Documentation: https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/Help/Install_RDP_8dot1_on_Windows6dot1.md) 
+* Remote Desktop - Check if RDP 8.1 is installed (Documentation: [How to install RDP 8.1 on Windows 7/Server 2008 R2?](https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/Help/Install_RDP_8dot1_on_Windows6dot1.md)) 
 * Remote Desktop - More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
 * IP Scanner - Clients are now displayed if no MAC address was found
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
