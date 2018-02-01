@@ -15,6 +15,8 @@
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
+* Subnet Calculator - Displays a warning when calculating a large number of subnets #56
+* Subnet Calculator - IPv4 Splitter - Removed /0 and 0.0.0.0 as subnetmask input, because it is not a valid subnetmask
 * Subnet Calculator - IPv4 Splitter - Disable combobox while calculating
 * HTTP Headers - Timeout can be configured in settings
 * Bring window to front if minimized and the option "Confirm close" is enabled
