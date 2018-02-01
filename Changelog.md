@@ -11,6 +11,7 @@
 ## Bugfixes / improvements
 * Remote Desktop - Check if RDP 8.1 is installed (Documentation: https://github.com/BornToBeRoot/NETworkManager/wiki/Install_RDP8.1_on_Windows6.1) 
 * Remote Desktop - More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
+* IP Scanner - Clients are now displayed if no MAC address was found
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
