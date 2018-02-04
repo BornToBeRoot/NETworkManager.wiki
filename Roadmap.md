@@ -10,13 +10,13 @@
 * WLAN Profiles
 
 # Bugs
-* Ping & Remote Desktop - Tabs dragged between views cause exceptions...
+* Ping & Remote Desktop - Tabs dragged between views cause an exception...
 
 # Improvements
 * DNS Lookup - Multiple DNS servers
-* HTTP-Headers - Add proxy
-* Remote Desktop - Show logon errors...
 * DNS Lookup - Allow multiple hosts...
+* HTTP-Headers - Add proxy
+* Remote Desktop - Add history for hosts
 * Wake on LAN - Wake up multiple clients...
 
 # Documentation
