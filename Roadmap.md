@@ -10,14 +10,12 @@
 * WLAN Profiles
 
 # Bugs
-* Subnet Calculator - IPv4 Splitter - No result with 192.168.0.0/0 and /1
 * Ping & Remote Desktop - Tabs dragged between views cause exceptions...
 * Ping with tabs, history not saved correctly
 
 # Improvements
 * DNS Lookup - Multiple DNS servers
 * HTTP-Headers - Add proxy
-* IPScanner - Show offline clients?!
 * Remote Desktop - Show logon errors...
 * DNS Lookup - Allow multiple hosts...
 * Wake on LAN - Wake up multiple clients...
