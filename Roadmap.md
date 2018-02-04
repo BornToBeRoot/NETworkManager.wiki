@@ -11,7 +11,6 @@
 
 # Bugs
 * Ping & Remote Desktop - Tabs dragged between views cause exceptions...
-* Ping with tabs, history not saved correctly
 
 # Improvements
 * DNS Lookup - Multiple DNS servers
