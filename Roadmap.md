@@ -15,6 +15,7 @@
 # Improvements
 * DNS Lookup - Multiple DNS servers
 * DNS Lookup - Allow multiple hosts...
+* DNS Lookup - Custom port
 * HTTP-Headers - Add proxy
 * Remote Desktop - Add history for hosts
 * Wake on LAN - Wake up multiple clients...
