@@ -16,6 +16,10 @@
 * DNS Lookup - Multiple DNS servers
 * DNS Lookup - Allow multiple hosts...
 * DNS Lookup - Custom port
+* DNS Lookup - Cancellationsource... [1.5.0.0]
+* DNS Lookup - Fix error messages [1.5.0.0]
+* DNS Lookup - Fix statistic in [1.5.0.0]
+* DNS Lookup - Fix result/datagrid copy context menu [1.5.0.0]
 * HTTP-Headers - Add proxy
 * Remote Desktop - Add history for hosts
 * Wake on LAN - Wake up multiple clients...
