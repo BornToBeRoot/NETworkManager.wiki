@@ -22,6 +22,7 @@
 * DNS Lookup - Fix result/datagrid copy context menu [1.5.0.0]
 * HTTP-Headers - Add proxy
 * Remote Desktop - Add history for hosts
+* Remote Desktop - Custom port
 * Wake on LAN - Wake up multiple clients...
 
 # Documentation
