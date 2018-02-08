@@ -13,21 +13,14 @@
 * Ping & Remote Desktop - Tabs dragged between views cause an exception...
 
 # Improvements
-* DNS Lookup - Multiple DNS servers
-* DNS Lookup - Allow multiple hosts...
-* DNS Lookup - Custom port
-* DNS Lookup - Cancellationsource... [1.5.0.0]
-* DNS Lookup - Fix error messages [1.5.0.0]
-* DNS Lookup - Fix statistic in [1.5.0.0]
-* DNS Lookup - Fix result/datagrid copy context menu [1.5.0.0]
+* DNS Lookup - Improve statistics/Additional informations like message size
 * HTTP-Headers - Add proxy
 * Remote Desktop - Add history for hosts
 * Remote Desktop - Custom port
 * Wake on LAN - Wake up multiple clients...
 
 # Documentation
-- Custom themes/accents
-- Screenshot windows 7 / rdp 8.1
+* Custom themes/accents
 
 # Code improvements (no bugs/features)
 
