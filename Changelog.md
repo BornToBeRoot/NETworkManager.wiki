@@ -14,7 +14,7 @@
 * IP Scanner - Clients are now displayed if no MAC address was found
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
-* Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
+* Port Scanner - Validation fixed (multiple hosts can not end with `;`)
 * DNS Lookup - Query multiple dns servers (Add them in settings and separate them with `;`)
 * DNS Lookup - Make several requests at the same time (separate them with `;`)
 * DNS Lookup - Custom port can be set in the settings
