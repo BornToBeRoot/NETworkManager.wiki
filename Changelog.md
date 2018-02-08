@@ -15,14 +15,19 @@
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
 * Port Scanner - Validate multiple hosts (multiple hosts can not end with `;`)
+* DNS Lookup - Query multiple dns servers (Add them in settings and separate them with `;`)
+* DNS Lookup - Make several requests at the same time (separate them with `;`)
+* DNS Lookup - Custom port can be set in the settings
+* DNS Lookup - Resolve CNAME only on ANY requests
 * Subnet Calculator - Displays a warning when calculating a large number of subnets #56
 * Subnet Calculator - IPv4 Splitter - Removed /0 and 0.0.0.0 as subnetmask input, because it is not a valid subnetmask
 * Subnet Calculator - IPv4 Splitter - Disable combobox while calculating
 * HTTP Headers - Timeout can be configured in settings
 * Bring window to front if minimized and the option "Confirm close" is enabled
 * Open settings from tray fixed
-* Settings - Search added
-* PasswordBox improved - Reveal password added, caps lock icon improved, watermark added
+* Added search for settings
+* PasswordBox - Reveal password added, caps lock icon improved, watermark added
+* UI improved
 * Documentation can be opened out of the application
 
 ## 
