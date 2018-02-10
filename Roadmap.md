@@ -14,6 +14,8 @@
 
 # Improvements
 * DNS Lookup - Improve statistics/Additional informations like message size
+* DNS Lookup - Cancel
+* SNMP - Cancel
 * HTTP-Headers - Add proxy
 * Remote Desktop - Add history for hosts
 * Remote Desktop - Custom port
