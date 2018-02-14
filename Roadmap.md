@@ -17,7 +17,6 @@
 * DNS Lookup - Cancel
 * SNMP - Cancel
 * HTTP-Headers - Add proxy
-* Remote Desktop - Custom port
 * Wake on LAN - Wake up multiple clients...
 * About - Improve Libary view (and add Octokit)
 
