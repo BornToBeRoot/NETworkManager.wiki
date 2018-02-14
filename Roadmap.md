@@ -10,7 +10,7 @@
 * WLAN Profiles
 
 # Bugs
-* Ping & Remote Desktop - Tabs dragged between views cause an exception...
+* Ping - Header cannot be renamed when tab is dragged out
 
 # Improvements
 * DNS Lookup - Improve statistics/Additional informations like message size
