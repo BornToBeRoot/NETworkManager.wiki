@@ -12,6 +12,7 @@
 * Remote Desktop - Check if RDP 8.1 is installed (Documentation: [How to install RDP 8.1 on Windows 7/Server 2008 R2?](https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/HowTo/Install_RDP_8dot1_on_Windows6dot1.md)) 
 * Remote Desktop - More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
 * Remote Desktop - History for hosts added
+* Remote Desktop - Custom port can be configured
 * IP Scanner - Clients are now displayed if no MAC address was found
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
