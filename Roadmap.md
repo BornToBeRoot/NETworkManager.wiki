@@ -19,6 +19,7 @@
 * HTTP-Headers - Add proxy
 * Wake on LAN - Wake up multiple clients...
 * About - Improve Libary view (and add Octokit)
+* Add PasswordBox watermarks
 
 # Documentation
 * Custom themes/accents
