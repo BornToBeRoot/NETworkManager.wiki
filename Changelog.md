@@ -6,7 +6,7 @@
 * SNMP - Get/Walk v1, v2c, v3 added
 * PING - Tabs added
 * Update check - Check the latest release on github and notify the user about the update #34
-* Custom Themes/Accent added - Self-created theme/accent-files can be stored in the "Themes" folder (Documentation:[How to create a custom theme and accent?](https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/HowTo/Create_custom_theme_and_accent.md))
+* Custom Themes/Accent added - Self-created theme/accent-files can be stored in the "Themes" folder (Documentation: [How to create a custom theme and accent?](https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/HowTo/Create_custom_theme_and_accent.md))
 
 ## Bugfixes / improvements
 * Remote Desktop - Check if RDP 8.1 is installed (Documentation: [How to install RDP 8.1 on Windows 7/Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/blob/master/Documentation/en-US/HowTo/Install_RDP_8dot1_on_Windows6dot1.md)) 
