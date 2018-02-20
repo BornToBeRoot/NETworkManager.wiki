@@ -10,18 +10,17 @@
 * WLAN Profiles
 
 # Bugs
-* Ping - Header cannot be renamed when tab is dragged out
 
 # Improvements
+* Remote Desktop - Full screen
 * DNS Lookup - Improve statistics/Additional informations like message size
 * DNS Lookup - Cancel
 * SNMP - Cancel
 * HTTP-Headers - Add proxy
 * Wake on LAN - Wake up multiple clients...
-* About - Improve Libary view (and add Octokit)
+* Remote Desktop / Ping - Tabs - close with middle mouse button...
 
 # Documentation
-* Custom themes/accents
 
 # Code improvements (no bugs/features)
 
