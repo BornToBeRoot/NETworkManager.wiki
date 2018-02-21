@@ -13,7 +13,6 @@
 
 # Improvements
 * Remote Desktop - Full screen
-* Remote Desktop - Connect external (mstsc.exe -V:$host)
 * DNS Lookup - Improve statistics/Additional informations like message size
 * DNS Lookup - Cancel
 * SNMP - Cancel
