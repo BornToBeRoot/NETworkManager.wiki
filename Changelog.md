@@ -13,6 +13,7 @@
 * Remote Desktop - More options for screen size added (size of the current view, auto adjust screen, custom size, drop down with common values)
 * Remote Desktop - History for hosts added
 * Remote Desktop - Custom port can be configured
+* Remote Desktop - Connect via mstsc.exe from session context menu
 * IP Scanner - Clients are now displayed if no MAC address was found
 * IP Scanner/Port Scanner - Profile view (fold/unfold) are now saved correctly
 * Port Scanner - Check if scan is finished, when user has canceled
