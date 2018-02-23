@@ -1,5 +1,4 @@
 # Tools
-* SNMP Set / Trap
 * WLAN/WiFi networks
 * SSH Console / like (Super-)Putty 
 * Routing table
@@ -12,6 +11,7 @@
 # Bugs
 
 # Improvements
+* SNMP Add Trap/Inform
 * Remote Desktop - Full screen
 * DNS Lookup - Improve statistics/Additional informations like message size
 * DNS Lookup - Cancel
