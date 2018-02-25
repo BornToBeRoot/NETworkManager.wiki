@@ -38,7 +38,7 @@
 # Version 1.4.2.0
 **01.01.2018**
 
-[NETworkMananger_v.1.4.2.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.2.0/NETworkManager_v1.4.2.0.zip)
+[NETworkMananger_v1.4.2.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.2.0/NETworkManager_v1.4.2.0.zip)
 
 SHA256: `10FF4C0DF4812CC3B661ACC1614B3B3496298F98A9AC2F8696DCF9D2AB5C3A19`
 
@@ -73,7 +73,7 @@ SHA256: `10FF4C0DF4812CC3B661ACC1614B3B3496298F98A9AC2F8696DCF9D2AB5C3A19`
 # Version 1.4.1.0
 **28.11.2017**
 
-[NETworkMananger_v.1.4.1.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.1.0/NETworkManager_v1.4.1.0.zip)
+[NETworkMananger_v1.4.1.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.1.0/NETworkManager_v1.4.1.0.zip)
 
 SHA256: `F90A24DA927A9FEA5EC55A3A25B2926D11B3B46ABD398FD868C8304984EC8AB5`
 
@@ -93,7 +93,7 @@ SHA256: `F90A24DA927A9FEA5EC55A3A25B2926D11B3B46ABD398FD868C8304984EC8AB5`
 # Version 1.4.0.0
 **22.11.2017**
 
-[NETworkMananger_v.1.4.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.0.0/NETworkManager_v1.4.0.0.zip)
+[NETworkMananger_v1.4.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.4.0.0/NETworkManager_v1.4.0.0.zip)
 
 SHA256: `3E79772EA13D32EE702864BD38787CDC9FAA464F6E34462532FE89CC01913068`
 
@@ -122,7 +122,7 @@ SHA256: `3E79772EA13D32EE702864BD38787CDC9FAA464F6E34462532FE89CC01913068`
 # Version 1.3.0.0
 **04.11.2017**
 
-[NETworkMananger_v.1.3.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.3.0.0/NETworkManager_v1.3.0.0.zip)
+[NETworkMananger_v1.3.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.3.0.0/NETworkManager_v1.3.0.0.zip)
 
 SHA256: `978FEDA24B66488D2CDC6BEC733E0BE6BD30EB1F77D18506680DE8E1B74F249A`
 
