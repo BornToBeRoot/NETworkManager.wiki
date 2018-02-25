@@ -1,6 +1,6 @@
-# Version x.x.x.x
+# Version 1.5.0.0
 
-**coming soon**
+**25.02.2018**
 
 ## What's new?
 * SNMP - Get/Walk/Set v1, v2c, v3 added
