@@ -12,10 +12,10 @@
 
 # Improvements
 * SNMP Add Trap/Inform
-* SNMP Improve error message  "error in response" when using set (permissions)
+* SNMP Improve error message  "error in response" (logon error/write access)
 * SNMP - Cancel
 * Remote Desktop - Full screen
-* DNS Lookup - Improve statistics/Additional informations like message size
+* DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
 * IP Scanner - Show all IPs...
 * HTTP-Headers - Add proxy
