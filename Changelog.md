@@ -2,7 +2,7 @@
 
 **25.02.2018**
 
-[NETworkMananger_v1.4.2.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.5.0.0/NETworkManager_v1.5.0.0.zip)
+[NETworkMananger_v1.5.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.5.0.0/NETworkManager_v1.5.0.0.zip)
 
 SHA256: `B70D60EF1DCF285F6DB190C7034E2228F6ABC6B2AF3BAE52B832082FB46681D1`
 
