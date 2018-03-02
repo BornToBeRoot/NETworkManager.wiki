@@ -1,3 +1,11 @@
+# Version x.x.x.x
+**coming soon**
+
+## What's new?
+
+## Bugfixes / improvements
+* IP Scanner - Show scan result for all ip addresses
+
 # Version 1.5.0.0
 
 **25.02.2018**
