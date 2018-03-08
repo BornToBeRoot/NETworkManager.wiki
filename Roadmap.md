@@ -9,6 +9,7 @@
 * WLAN Profiles
 
 # Bugs
+* Close app when right click taskbar if setting  "Minimize main window instead of terminating the application"
 
 # Improvements
 * SNMP Add Trap/Inform
