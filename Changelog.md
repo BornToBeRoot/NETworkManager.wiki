@@ -9,6 +9,7 @@
 * Ping - NullReferenceException fixed when user aborts a DNS query for a host that does not exist
 * Ping - Close tabs with middle mouse button
 * Remote Desktop - Close tabs with middle mouse button
+* Remote Desktop - Search by host (hostname)
 
 # Version 1.5.0.0
 
