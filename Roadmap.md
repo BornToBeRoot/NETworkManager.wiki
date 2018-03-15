@@ -14,7 +14,6 @@
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
-* Remote Desktop - Filter by hostname
 * Remote Desktop - Full screen
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
