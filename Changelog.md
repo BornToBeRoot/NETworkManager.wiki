@@ -4,7 +4,9 @@
 ## What's new?
 
 ## Bugfixes / improvements
+* General - Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
 * IP Scanner - Show scan result for all ip addresses
+
 
 # Version 1.5.0.0
 
