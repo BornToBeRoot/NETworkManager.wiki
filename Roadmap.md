@@ -12,7 +12,7 @@
 
 # Improvements
 * SNMP Add Trap/Inform
-* SNMP Improve error message  "error in response" (logon error/write access)
+* SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
 * Remote Desktop - Filter by hostname
 * Remote Desktop - Full screen
@@ -20,7 +20,6 @@
 * DNS Lookup - Cancel
 * HTTP-Headers - Add proxy
 * Wake on LAN - Wake up multiple clients...
-* Remote Desktop / Ping - Tabs - close with middle mouse button...
 
 # Documentation
 
