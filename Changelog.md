@@ -6,7 +6,7 @@
 ## Bugfixes / improvements
 * General - Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
 * IP Scanner - Show scan result for all ip addresses
-
+* Ping - NullReferenceException fixed when user aborts a DNS query for a host that does not exist
 
 # Version 1.5.0.0
 
