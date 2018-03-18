@@ -17,6 +17,8 @@
 * Remote Desktop - Full screen
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
+* Remote Desktop - Remove margin
+* Remote Desktop - Disconnect when tab is closing
 * HTTP-Headers - Add proxy
 * Wake on LAN - Wake up multiple clients...
 
