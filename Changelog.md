@@ -7,6 +7,7 @@
 ## Improvements
 * IP Scanner - Show scan result for all ip addresses
 * Ping - Close tabs with middle mouse button
+* Remote Desktop - Disconnect when tab is closed
 * Remote Desktop - Close tabs with middle mouse button
 * Remote Desktop - Search sessions by host (hostname)
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
