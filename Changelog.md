@@ -1,9 +1,8 @@
 # Version x.x.x.x
 **coming soon**
 
-Develop: https://github.com/BornToBeRoot/NETworkManager/tree/develop
-
 ## What's new?
+* PuTTY with tabs added
 
 ## Improvements
 * IP Scanner - Show scan result for all ip addresses
@@ -11,6 +10,7 @@ Develop: https://github.com/BornToBeRoot/NETworkManager/tree/develop
 * Remote Desktop - Close tabs with middle mouse button
 * Remote Desktop - Search sessions by host (hostname)
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
+* Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz, )
 
 ## Bugfixes
 * Ping - NullReferenceException fixed when user aborts a DNS query for a host that does not exist
