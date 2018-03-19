@@ -1,6 +1,5 @@
 # Tools
 * WLAN/WiFi networks
-* SSH Console / like (Super-)Putty 
 * Routing table
   * Show
   * Add/Delete?!
