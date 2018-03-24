@@ -10,6 +10,7 @@
 * Remote Desktop - Disconnect when tab is closed
 * Remote Desktop - Close tabs with middle mouse button
 * Remote Desktop - Search sessions by host (hostname)
+* Rename groups #78
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
 * Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz, )
 
