@@ -12,13 +12,15 @@
 * Don't change input while scanning (IP scanner, port scanner) via profile
 
 # Improvements
+* PuTTY - Baud validator
+* PuTTY - Dont allow spaces as input in dialog (username, etc.)
+* PuTTY - Add settings to profile (like connect dialog)
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
 * Remote Desktop - Full screen
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
-* Remote Desktop - Remove margin
 * HTTP-Headers - Add proxy
 * Wake on LAN - Wake up multiple clients...
 
