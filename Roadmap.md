@@ -8,6 +8,8 @@
 * WLAN Profiles
 
 # Bugs
+* Custom settings path not working correct (Ask before override files)
+* Don't change input while scanning (IP scanner, port scanner) via profile
 
 # Improvements
 * SNMP Add Trap/Inform
