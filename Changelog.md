@@ -7,6 +7,7 @@
 ## Improvements
 * IP Scanner - Show scan result for all ip addresses
 * Ping - Close tabs with middle mouse button
+* Ping - Cancel ping when tab is closed
 * Remote Desktop - Disconnect when tab is closed
 * Remote Desktop - Close tabs with middle mouse button
 * Remote Desktop - Search sessions by host (hostname)
