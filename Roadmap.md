@@ -12,7 +12,6 @@
 * Don't change input while scanning (IP scanner, port scanner) via profile
 
 # Improvements
-* Ping - CloseItemCallback
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
