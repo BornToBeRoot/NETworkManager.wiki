@@ -10,6 +10,7 @@
 # Bugs
 * Custom settings path not working correct (Ask before override files)
 * Don't change input while scanning (IP scanner, port scanner) via profile
+* If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
 * Network Interface - add button to flush dns --> ipconfig /flushdns?!
