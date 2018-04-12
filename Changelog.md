@@ -5,6 +5,7 @@
 * PuTTY with tabs added
 
 ## Improvements
+* Network Interface / Config - Button to flush DNS cache added
 * IP Scanner - Show scan result for all ip addresses
 * Ping - Close tabs with middle mouse button
 * Ping - Cancel ping when tab is closed
