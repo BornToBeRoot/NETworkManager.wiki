@@ -13,6 +13,7 @@
 * Remote Desktop - Search sessions by host (hostname)
 * Rename groups #78
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
+* Sessions/Clients - Fade out scroll bar added
 * Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz, )
 
 ## Bugfixes
