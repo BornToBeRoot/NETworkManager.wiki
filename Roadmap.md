@@ -16,7 +16,6 @@
 * Ping - Add profiles...
 * Network Interface - add button to flush dns --> ipconfig /flushdns?!
 * PuTTY - Context menu (reconnect, etc)
-* PuTTY - Add reconnect button
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
