@@ -18,7 +18,6 @@
 * PuTTY - Context menu (reconnect, etc)
 * PuTTY - Add reconnect button
 * Sessions/Clients - Save and restore if a group is expanded
-* Sessions/Clients - Fade out scroll bar
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
