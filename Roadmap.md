@@ -13,6 +13,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
+* Ping - Add profiles...
 * Network Interface - add button to flush dns --> ipconfig /flushdns?!
 * PuTTY - Context menu (reconnect, etc)
 * PuTTY - Add reconnect button
