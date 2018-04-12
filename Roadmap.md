@@ -12,6 +12,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
+* Add links to about view social icons
 * Ping - Add profiles...
 * Network Interface - Improve design (when applying profile, flush dns)
 * PuTTY - Context menu (reconnect, etc)
