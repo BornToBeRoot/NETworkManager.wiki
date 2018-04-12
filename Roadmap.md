@@ -13,8 +13,7 @@
 
 # Improvements
 * Ping - Add profiles...
-* Network Interface - add button to flush dns --> ipconfig /flushdns?!
-* Network Interface - Improve design (when applying profile)
+* Network Interface - Improve design (when applying profile, flush dns)
 * PuTTY - Context menu (reconnect, etc)
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
