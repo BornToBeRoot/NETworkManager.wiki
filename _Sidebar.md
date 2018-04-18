@@ -2,5 +2,5 @@
 - [[Changelog|Changelog]]
 - [[Roadmap|Roadmap]]
 ---
-# Build
-- [[PowerShell Commands|PSCommands]]
+# Others
+- [[PowerShell Commands|PowerShell-Commands]]
