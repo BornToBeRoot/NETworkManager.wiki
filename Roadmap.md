@@ -13,13 +13,15 @@
 
 # Improvements
 * Ping - Add profiles...
-* PuTTY - Context menu (reconnect, etc)
+* Traceroute - Add profiles
+* Port Scanner - Don't overwrite hostname when selecting a profile where the hostname is empty
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
 * Remote Desktop - Full screen
+* PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
 * HTTP-Headers - Add proxy
