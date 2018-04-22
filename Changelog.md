@@ -14,11 +14,13 @@
 * Remote Desktop - Search sessions by host (hostname)
 * Rename groups #78
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
-* Sessions/Clients - Fade out scroll bar added
+* Settings - When moving settings... Ask to overwrite existing settings in destination folder.
+* Profile/Sessions/Clients - Fade out scroll bar added
 * Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz, )
 
 ## Bugfixes
 * Ping - NullReferenceException fixed when user aborts a DNS query for a host that does not exist
+* Inputs like hostname, ports, ip range could be overwritten by profiles during the scan
 
 # Version 1.5.0.0
 
