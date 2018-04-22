@@ -16,7 +16,7 @@
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
 * Settings - When moving settings... Ask to overwrite existing settings in destination folder.
 * Profile/Sessions/Clients - Fade out scroll bar added
-* Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz, )
+* Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz)
 
 ## Bugfixes
 * Ping - NullReferenceException fixed when user aborts a DNS query for a host that does not exist
