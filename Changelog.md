@@ -1,13 +1,3 @@
-# Version x.x.x.x
-**coming soon**
-
-## What's new?
-* PuTTY with tabs added
-
-## Improvements
-
-## Bugfixes
-
 # Version 1.6.0.0
 **04.22.2018**
 
