@@ -5,6 +5,16 @@
 * PuTTY with tabs added
 
 ## Improvements
+
+## Bugfixes
+
+# Version 1.6.0.0
+**04.22.2018**
+
+## What's new?
+* PuTTY with tabs added
+
+## Improvements
 * Network Interface / Config - Button to flush DNS cache added
 * IP Scanner - Show scan result for all ip addresses
 * Ping - Close tabs with middle mouse button
