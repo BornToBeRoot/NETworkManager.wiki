@@ -30,9 +30,6 @@
 * Wake on LAN - Add indicator that magic packet is sending...
 * Wake on LAN - Wake up multiple clients...
 
-# Documentation
-* Add documentation for each tool (IP-Scanner, Port-Scanner)
-
 # Code improvements (no bugs/features)
 
 # Ideas
