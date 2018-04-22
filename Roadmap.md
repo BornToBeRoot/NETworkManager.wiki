@@ -8,7 +8,6 @@
 * WLAN Profiles
 
 # Bugs
-* Custom settings path not working correct (Ask before override files)
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
