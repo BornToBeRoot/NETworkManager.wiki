@@ -20,7 +20,7 @@ SHA256: `5C8036D49ED268144C058581EC6A5B2E0101D41A1705BE38F35153656A93C759`
 * Rename groups #78
 * Close application via windows taskbar "X Close window", if it is minimized and the setting "Minimize main windows instead of terminating the application" is enabled.
 * Settings - When moving settings... Ask to overwrite existing settings in destination folder.
-* Profile/Sessions/Clients - Fade out scroll bar added
+* Profiles/Sessions/Clients - Fade out scroll bar added
 * Nuget packages updated (Lextm.SharpSnmpLib, MahApps.Metro, MahApps.Metro.IconPacks, Dragablz)
 
 ## Bugfixes
