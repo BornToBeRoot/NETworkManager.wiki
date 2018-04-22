@@ -14,6 +14,7 @@
 # Improvements
 * Ping - Add profiles...
 * Traceroute - Add profiles
+* Right-click on an IP from the IP Scanner and perform a port scan right from there. [reddit/u/amlamarra]
 * Port Scanner - Don't overwrite hostname when selecting a profile where the hostname is empty
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
