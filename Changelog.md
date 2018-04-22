@@ -1,8 +1,13 @@
 # Version 1.6.0.0
 **04.22.2018**
 
+[NETworkMananger_v1.6.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.0.0/NETworkManager_v1.6.0.0.zip)
+
+SHA256: `5C8036D49ED268144C058581EC6A5B2E0101D41A1705BE38F35153656A93C759`
+
 ## What's new?
 * PuTTY with tabs added
+* Documentation added (can be opened from within the application)
 
 ## Improvements
 * Network Interface / Config - Button to flush DNS cache added
