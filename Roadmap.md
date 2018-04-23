@@ -1,15 +1,17 @@
 # Tools
 * WLAN/WiFi networks
+* WLAN Profiles
 * Routing table
   * Show
   * Add/Delete?!
 * PowerShell mit Tabs
 * TFTP
-* WLAN Profiles
+* VPN
 
 # Bugs
 * If dialog is open, don't accept enter key in the view behind...
 * Settings filter is set, re open settings, view has changed...
+* Some button styles not change (rpelace StaticResource with DynamicResource)
 
 # Improvements
 * Ping - Add profiles...
