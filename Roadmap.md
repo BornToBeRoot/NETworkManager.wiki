@@ -7,6 +7,7 @@
 * PowerShell mit Tabs
 * TFTP
 * VPN
+* WHOIS/Lookup
 
 # Bugs
 * If dialog is open, don't accept enter key in the view behind...
@@ -23,6 +24,7 @@
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
+* SNMP - MIB Browser?!
 * Remote Desktop - Full screen
 * PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
