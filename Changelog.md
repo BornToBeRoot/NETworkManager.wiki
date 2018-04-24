@@ -1,3 +1,15 @@
+# Version 1.6.1.0
+**24.04.2018**
+
+[NETworkMananger_v1.6.1.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.1.0/NETworkManager_v1.6.1.0.zip)
+
+SHA256: `E911F59EB8137FC88CDCFCC5741FBD1FB7C87FF4CC403C1BE0C506F57C3465FA`
+
+## Bugfixes
+* Remote Desktop / PuTTY not shown, when edit a group and click cancel
+* Network Interface - NullReferenceException fixed (IPv4Gateway is a collection which can be empty) #83
+* Design of disabled buttons fixed
+
 # Version 1.6.0.0
 **04.22.2018**
 
