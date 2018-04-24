@@ -6,5 +6,6 @@
 ## Improvements
 
 ## Bugfixes
+* Remote Desktop / PuTTY not shown, when edit a group and click cancel
 
 
