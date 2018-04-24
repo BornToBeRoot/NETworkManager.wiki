@@ -7,5 +7,4 @@
 
 ## Bugfixes
 * Remote Desktop / PuTTY not shown, when edit a group and click cancel
-
-
+* Network Interface - NullReferenceException fixed (IPv4Gateway is a collection which can be empty) #83
