@@ -11,7 +11,7 @@ SHA256: `E911F59EB8137FC88CDCFCC5741FBD1FB7C87FF4CC403C1BE0C506F57C3465FA`
 * Design of disabled buttons fixed
 
 # Version 1.6.0.0
-**04.22.2018**
+**22.04.2018**
 
 [NETworkMananger_v1.6.0.0.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.0.0/NETworkManager_v1.6.0.0.zip)
 
