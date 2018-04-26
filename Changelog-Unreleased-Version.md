@@ -4,5 +4,7 @@
 ## What's new?
 
 ## Improvements
+* Ping - Profiles added
+
 
 ## Bugfixes
