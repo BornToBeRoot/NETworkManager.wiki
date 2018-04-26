@@ -11,7 +11,6 @@
 
 # Bugs
 * If dialog is open, don't accept enter key in the view behind...
-* Settings filter is set, re open settings, view has changed...
 
 # Improvements
 * Traceroute - Add tabs
