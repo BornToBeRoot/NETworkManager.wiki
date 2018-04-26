@@ -14,7 +14,6 @@
 * Settings filter is set, re open settings, view has changed...
 
 # Improvements
-* Ping - Add profiles
 * Traceroute - Add tabs
 * Traceroute - Add profiles
 * Right-click on an IP from the IP Scanner and perform a port scan right from there. [reddit/u/amlamarra]
