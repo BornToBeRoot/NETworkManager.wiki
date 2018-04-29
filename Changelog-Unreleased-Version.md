@@ -5,7 +5,8 @@
 
 ## Improvements
 * Ping - Profiles added
-
+* Traceroute - Tabs added
+* Traceroute - Profiles added
 
 ## Bugfixes
 * Do not change the settings view if the user has searched and reopen the settings
