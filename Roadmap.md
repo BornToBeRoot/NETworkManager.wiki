@@ -13,8 +13,6 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
-* Traceroute - Add tabs
-* Traceroute - Add profiles
 * Right-click on an IP from the IP Scanner and perform a port scan right from there. [reddit/u/amlamarra]
 * Port Scanner - Don't overwrite hostname when selecting a profile where the hostname is empty
 * Sessions/Clients - Save and restore if a group is expanded
