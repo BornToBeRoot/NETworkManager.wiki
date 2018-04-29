@@ -4,6 +4,7 @@
 ## What's new?
 
 ## Improvements
+* IP Scanner - Tabs added
 * Ping - Profiles added
 * Traceroute - Tabs added
 * Traceroute - Profiles added
