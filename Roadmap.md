@@ -25,8 +25,6 @@
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
 * HTTP-Headers - Add proxy
-* Wake on LAN - Disable button while sending magic packet
-* Wake on LAN - Add indicator that magic packet is sending...
 
 # Code improvements (no bugs/features)
 
