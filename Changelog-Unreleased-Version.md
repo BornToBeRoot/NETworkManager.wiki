@@ -9,6 +9,7 @@
 * Ping - Profiles added
 * Traceroute - Tabs added
 * Traceroute - Profiles added
+* Wake on LAN - Disable button while sending / indicator added
 
 ## Bugfixes
 * Do not change the settings view if the user has searched and reopen the settings
