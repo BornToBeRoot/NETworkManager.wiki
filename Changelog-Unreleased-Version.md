@@ -5,6 +5,7 @@
 
 ## Improvements
 * IP Scanner - Tabs added
+* Port Scanner - Tabs added
 * Ping - Profiles added
 * Traceroute - Tabs added
 * Traceroute - Profiles added
