@@ -9,6 +9,7 @@
 * Ping - Profiles added
 * Traceroute - Tabs added
 * Traceroute - Profiles added
+* SNMP - Tabs added
 * Wake on LAN - Disable button while sending / indicator added
 
 ## Bugfixes
