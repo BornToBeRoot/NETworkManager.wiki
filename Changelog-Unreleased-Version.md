@@ -12,6 +12,7 @@
 * DNS Lookup - Tabs added
 * SNMP - Tabs added
 * Wake on LAN - Disable button while sending / indicator added
+* Header to the window added (if a tab is dragged out of the default view)
 
 ## Bugfixes
 * Do not change the settings view if the user has searched and reopen the settings
