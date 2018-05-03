@@ -13,7 +13,6 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
-* Add header to tab windows
 * Add note if there is no tab...
 * Right-click on an IP from the IP Scanner and perform a port scan right from there. [reddit/u/amlamarra]
 * Sessions/Clients - Save and restore if a group is expanded
