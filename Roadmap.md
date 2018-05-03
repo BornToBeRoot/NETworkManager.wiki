@@ -27,7 +27,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
-
+* Rename AddXXTab to AddTab
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
 * Export Reports (IP-Scanner, Port-Scanner etc.)
