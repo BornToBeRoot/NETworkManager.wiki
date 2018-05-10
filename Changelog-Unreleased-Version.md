@@ -5,6 +5,7 @@
 
 ## Improvements
 * IP Scanner - Tabs added
+* IP Scanner - Open other tools via context menu (Port Scanner, Ping, Traceroute, DNS Lookup, Remote Desktop, PuTTY, SNMP)
 * Port Scanner - Tabs added
 * Ping - Profiles added
 * Traceroute - Tabs added
