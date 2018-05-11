@@ -11,6 +11,7 @@
 
 # Bugs
 * If dialog is open, don't accept enter key in the view behind...
+* Settings are not moved to a new location, they are just deleted... 
 
 # Improvements
 * Sessions/Clients - Save and restore if a group is expanded
