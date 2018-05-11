@@ -11,7 +11,6 @@
 
 # Bugs
 * If dialog is open, don't accept enter key in the view behind...
-* Settings are not moved to a new location, they are just deleted... 
 
 # Improvements
 * Settings - Button to open explorer on the current settings location
