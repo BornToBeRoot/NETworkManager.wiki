@@ -19,4 +19,5 @@
 
 ## Bugfixes
 * Do not change the settings view if the user has searched and reopen the settings
+* Settings now moved correctly if the user don't want to overwrite files
 * Settings/Appearance - View was not displayed correctly
