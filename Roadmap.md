@@ -13,8 +13,6 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
-* Add note if there is no tab...
-* Right-click on an IP from the IP Scanner and perform a port scan right from there. [reddit/u/amlamarra]
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
@@ -28,7 +26,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
-* Rename AddXXTab to AddTab
+
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
 * Export Reports (IP-Scanner, Port-Scanner etc.)
