@@ -14,6 +14,7 @@
 * Settings are not moved to a new location, they are just deleted... 
 
 # Improvements
+* Settings - Button to open explorer on the current settings location
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
