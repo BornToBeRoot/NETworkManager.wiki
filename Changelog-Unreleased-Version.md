@@ -15,6 +15,8 @@
 * HTTP Headers - Tabs added
 * Wake on LAN - Disable button while sending / indicator added
 * Header to the window added (if a tab is dragged out of the default view)
+* Settings - Settings location (folder) can be set via drag & drop
+* Import / Export - Import filepath can be set via drag & drop
 * Interface improved
 
 ## Bugfixes
