@@ -1,3 +1,37 @@
+# Version 1.6.2.0
+**13.05.2018**
+
+[NETworkMananger_v1.6.2.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Portable.zip)
+
+[NETworkMananger_v1.6.2.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Setup.msi)
+
+SHA256 (Portable): `2DB129E28227CC83F3D7B92EBBE1CCBAB9C4B805D281CBD46C7D341E721505F7`
+SHA256 (MSI): `9DBED1062CCC8B99E682227C31B7E272CBA126B700CE5A0095D1AAD9ABE4CDDB`
+
+## What's new?
+* MSI package added
+
+## Improvements
+* IP Scanner - Tabs added
+* IP Scanner - Open other tools via context menu (Port Scanner, Ping, Traceroute, DNS Lookup, Remote Desktop, PuTTY, SNMP)
+* Port Scanner - Tabs added
+* Ping - Profiles added
+* Traceroute - Tabs added
+* Traceroute - Profiles added
+* DNS Lookup - Tabs added
+* SNMP - Tabs added
+* HTTP Headers - Tabs added
+* Wake on LAN - Disable button while sending / indicator added
+* Header to the window added (if a tab is dragged out of the default view)
+* Settings - Settings location (folder) can be set via drag & drop
+* Import / Export - Import filepath can be set via drag & drop
+* Interface improved
+
+## Bugfixes
+* Do not change the settings view if the user has searched and reopen the settings
+* Settings now moved correctly if the user don't want to overwrite files
+* Settings/Appearance - View was not displayed correctly
+
 # Version 1.6.1.0
 **24.04.2018**
 
