@@ -13,6 +13,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
+* Typo in "IPScanner/Settings/ARP Table"
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
