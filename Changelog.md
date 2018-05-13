@@ -3,9 +3,10 @@
 
 [NETworkMananger_v1.6.2.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Portable.zip)
 
+SHA256 (Portable): `2DB129E28227CC83F3D7B92EBBE1CCBAB9C4B805D281CBD46C7D341E721505F7`
+
 [NETworkMananger_v1.6.2.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Setup.msi)
 
-SHA256 (Portable): `2DB129E28227CC83F3D7B92EBBE1CCBAB9C4B805D281CBD46C7D341E721505F7`
 SHA256 (MSI): `9DBED1062CCC8B99E682227C31B7E272CBA126B700CE5A0095D1AAD9ABE4CDDB`
 
 ## What's new?
