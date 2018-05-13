@@ -2,6 +2,7 @@
 **coming soon**
 
 ## What's new?
+* MSI package added
 
 ## Improvements
 * IP Scanner - Tabs added
