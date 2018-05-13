@@ -20,6 +20,7 @@
 * SNMP - Cancel
 * SNMP - MIB Browser?!
 * Remote Desktop - Full screen
+* PuTTY - If not configured, add button to settings
 * PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
