@@ -4,6 +4,6 @@
 ## What's new?
 
 ## Improvements
-* IP Scanner - Allow hostname.example.com/24 as input #93
+* IP Scanner - Allow hostname.example.com/24 or hostname/255.255.255.128 as input #93
 
 ## Bugfixes
