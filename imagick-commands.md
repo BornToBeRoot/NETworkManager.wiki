@@ -14,6 +14,7 @@
 
 `.\magick.exe convert -density 256 -background transparent -resize 16x16 .\NETworkManager.svg .\NETworkManager_16.png`
 
-# Convert svg to png - country flags from https://github.com/lipis/flag-icon-css
+# Convert svg to png (country flags)
+flags from https://github.com/lipis/flag-icon-css
 
 `.\magick.exe convert -antialias -density 600 -background transparent -resize x48 en-US.svg en-US.png`
