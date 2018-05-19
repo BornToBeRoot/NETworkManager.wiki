@@ -14,8 +14,6 @@
 
 # Improvements
 * Fixed tabs size, add context menu!
-
-* Typo in "IPScanner/Settings/ARP Table"
 * Sessions/Clients - Save and restore if a group is expanded
 * Sessions/Clients - Let user resize `width` and save/restore it
 * SNMP Add Trap/Inform
