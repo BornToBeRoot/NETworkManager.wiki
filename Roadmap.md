@@ -13,9 +13,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
-* Fixed tabs size, add context menu!
-* Sessions/Clients - Save and restore if a group is expanded
-* Sessions/Clients - Let user resize `width` and save/restore it
+* ProfileSessions/Clients - Save and restore if a group is expanded
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - Cancel
@@ -28,6 +26,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
+* Cleanup dragablz code... 
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
