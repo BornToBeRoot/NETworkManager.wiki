@@ -27,7 +27,6 @@
 
 # Code improvements (no bugs/features)
 * Cleanup dragablz code... 
-* Cleanup SettingsInfo
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
