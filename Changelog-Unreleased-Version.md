@@ -7,6 +7,7 @@
 * IP Scanner - Allow hostname.example.com/24 or hostname/255.255.255.128 as input #93
 * Traceroute - Open other tools via context menu (IP Scanner, Port Scanner, Ping, DNS Lookup, Remote Desktop, PuTTY, SNMP)
 * Window - Hide current application title (settings > window > show current application title) #96
+* Resize profiles/sessions/clients #95
 * Tabs now have a fixed size and a ToolTip with the title
 * Interface improved (ToolTip added, more...)
 
