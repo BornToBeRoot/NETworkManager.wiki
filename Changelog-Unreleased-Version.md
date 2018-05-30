@@ -2,6 +2,8 @@
 **coming soon**
 
 ## What's new?
+* Connections - Show all active tcp connections (similar to `netstat`)
+* Listeners - Show all active tcp/udp listeners (similar to `netstat`)
 * Language ru-RU (Russian) added
 
 ## Improvements
