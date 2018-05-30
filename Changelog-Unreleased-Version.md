@@ -2,6 +2,7 @@
 **coming soon**
 
 ## What's new?
+* Language ru-RU (Russian) added
 
 ## Improvements
 * IP Scanner - Custom DNS server can be added in the settings to resolve ip addresses #90
