@@ -27,6 +27,11 @@
 
 # Code improvements (no bugs/features)
 
+# Documentation
+* Update ARP Table screenshot
+* Add Connections
+* Add Listeners
+
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
 * Export Reports (IP-Scanner, Port-Scanner etc.)
