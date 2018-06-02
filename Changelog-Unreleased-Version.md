@@ -2,7 +2,7 @@
 **coming soon**
 
 ## What's new?
-* Subnet Calculator - Calculator - IPv6 added
+* Subnet Calculator/Calculator - IPv6 added #85
 * Connections - Show all active tcp connections (similar to `netstat`)
 * Listeners - Show all active tcp/udp listeners (similar to `netstat`)
 * Language ru-RU (Russian) added
@@ -13,9 +13,10 @@
 * Traceroute - Open other tools via context menu (IP Scanner, Port Scanner, Ping, DNS Lookup, Remote Desktop, PuTTY, SNMP)
 * ARP Table - Auto refresh added
 * ARP Table - Search improved, filter by Multicast
+* Settings/About - Button to open folder with licenses added
 * Window - Hide current application title (settings > window > show current application title) #96
 * Resize profiles/sessions/clients #95
 * Tabs now have a fixed size and a ToolTip with the title
-* Interface improved (ToolTip added, open license folder button added, more...)
+* Interface improved (ToolTip added, more...)
 
 ## Bugfixes
