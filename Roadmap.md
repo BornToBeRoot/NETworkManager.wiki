@@ -10,6 +10,7 @@
 * WHOIS/Lookup
 
 # Bugs
+* Port Scanner - New tab from profile (if no host is set), tab header is empty...
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
