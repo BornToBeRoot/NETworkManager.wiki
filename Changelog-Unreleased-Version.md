@@ -16,6 +16,7 @@
 * Settings/About - Button to open folder with licenses added
 * Window - Hide current application title (settings > window > show current application title) #96
 * Resize profiles/sessions/clients #95
+* Hide statstics #98
 * Tabs now have a fixed size and a ToolTip with the title
 * Interface improved (ToolTip added, more...)
 
