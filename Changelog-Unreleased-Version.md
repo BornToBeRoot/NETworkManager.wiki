@@ -10,6 +10,7 @@
 ## Improvements
 * IP Scanner - Custom DNS server can be added in the settings to resolve ip addresses #90
 * IP Scanner - Allow hostname.example.com/24 or hostname/255.255.255.128 as input #93
+* Port Scanner - Empty tab header fixed (when the host is empty in the profile)
 * Traceroute - Open other tools via context menu (IP Scanner, Port Scanner, Ping, DNS Lookup, Remote Desktop, PuTTY, SNMP)
 * ARP Table - Auto refresh added
 * ARP Table - Search improved, filter by Multicast
