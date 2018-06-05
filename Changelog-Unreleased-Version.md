@@ -19,7 +19,8 @@
 * Resize profiles/sessions/clients #95
 * Hide statstics #98
 * Tabs now have a fixed size and a ToolTip with the title
-* Update OUI / Port list
+* OUI list updated
+* Port list updated
 * Interface improved (ToolTip added, more...)
 
 ## Bugfixes
