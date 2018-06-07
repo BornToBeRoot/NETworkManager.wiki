@@ -2,7 +2,9 @@
 **coming soon**
 
 ## What's new?
-* Subnet Calculator/Calculator - IPv6 added #85
+* Subnet Calculator - IPv6 support added to Calculator #85
+* Subnet Calculator - Splitter renamed to Subnetting, IPv6 support added #85
+* Subnet Calculator - Supernetting IPv4/IPv6 added #85
 * Connections - Show all active tcp connections (similar to `netstat`)
 * Listeners - Show all active tcp/udp listeners (similar to `netstat`)
 * Language ru-RU (Russian) added
