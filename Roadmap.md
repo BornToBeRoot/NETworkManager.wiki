@@ -10,7 +10,6 @@
 * WHOIS/Lookup
 
 # Bugs
-* Port Scanner - New tab from profile (if no host is set), tab header is empty...
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
@@ -18,13 +17,14 @@
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
-* SNMP - Cancel
+* SNMP - Cancel (Not supported by libary)
 * SNMP - MIB Browser?!
 * Remote Desktop - Full screen
 * PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
 * HTTP-Headers - Add proxy
+* Subnet calculator - Subnetting, add statistics...
 
 # Code improvements (no bugs/features)
 
