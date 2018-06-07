@@ -17,16 +17,15 @@
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
-* SNMP - Cancel (Not supported by libary)
 * SNMP - MIB Browser?!
-* Remote Desktop - Full screen
 * PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
-* HTTP-Headers - Add proxy
 * Subnet calculator - Subnetting, add statistics...
+* HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
+* Remove deprecated code for subnet calculation... use IPNetwork libary...
 
 # Documentation
 
