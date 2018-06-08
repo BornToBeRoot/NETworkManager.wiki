@@ -1,3 +1,41 @@
+# Version 1.6.3.0
+**08.06.2018**
+
+[NETworkMananger_v1.6.3.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.3.0/NETworkManager_v1.6.3.0_Portable.zip)
+
+SHA256 (Portable): `EAE9BAA6B360C5BDF22C6BB928404467D10150A0407BFDBE8DFAF292F47991C5`
+
+[NETworkMananger_v1.6.3.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.3.0/NETworkManager_v1.6.3.0_Setup.msi)
+
+SHA256 (MSI): `B0F837C819AF15A0CAEF01405472B6EBE5972470F23F86437D321322A89C1352`
+
+## What's new?
+* Subnet Calculator - IPv6 support added to Calculator #85
+* Subnet Calculator - Splitter renamed to Subnetting, IPv6 support added #85
+* Subnet Calculator - Supernetting for IPv4/IPv6 added #85
+* Connections - Show all active tcp connections (similar to `netstat`)
+* Listeners - Show all active tcp/udp listeners (similar to `netstat`)
+* Language file ru-RU (Russian) added
+
+## Improvements
+* IP Scanner - Custom DNS server can be configured in the settings to resolve ip addresses #90
+* IP Scanner - Allow hostname.example.com/24 or hostname/255.255.255.128 as input #93
+* Traceroute - Open other tools via context menu (IP Scanner, Port Scanner, Ping, DNS Lookup, Remote Desktop, PuTTY, SNMP)
+* ARP Table - Auto refresh added
+* ARP Table - Search improved, filter by Multicast
+* Settings/About - Button to open folder with licenses added
+* Window - Hide current application title (settings > window > show current application title) #96
+* Resize profiles/sessions/clients #95
+* Hide statstics #98
+* Tabs now have a fixed size and a ToolTip with the title
+* OUI list updated
+* Port list updated
+* Interface improved (ToolTip added, more...)
+
+## Bugfixes
+* Port Scanner - Empty tab header fixed (when the host is empty in the profile)
+* Traceroute - Value cannot be null #87
+
 # Version 1.6.2.0
 **13.05.2018**
 
