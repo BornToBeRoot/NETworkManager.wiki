@@ -15,6 +15,7 @@
 # Improvements
 * ProfileSessions/Clients - Save and restore if a group is expanded
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
+* PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - MIB Browser?!
