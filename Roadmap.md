@@ -26,7 +26,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
-* Remove deprecated code for subnet calculation... use IPNetwork libary...
+
 
 # Documentation
 
