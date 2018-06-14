@@ -17,6 +17,7 @@
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
 * Tabs - Header = Profile name
+* Ping - Context menu ping...
 * DNS Lookup - Most common types (checkbox settings)
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
