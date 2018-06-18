@@ -13,6 +13,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
+* IPScanner profiles - search by iprange...
 * ProfileSessions/Clients - Save and restore if a group is expanded
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
