@@ -2,6 +2,9 @@
 **date**
 
 ## What's new?
+* Profile Manager completely rewritten - You can now create one profil and select where it should appear. #92
+
+ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager can be expanded as required._
 
 ## Improvements
 * PuTTY - Border of the PuTTY window removed
