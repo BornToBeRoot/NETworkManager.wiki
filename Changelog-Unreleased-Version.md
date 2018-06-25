@@ -7,6 +7,7 @@
 ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager can be expanded as required._
 
 ## Improvements
+* DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT)
 * PuTTY - Border of the PuTTY window removed
 * First tab can now be dragged out 
 
