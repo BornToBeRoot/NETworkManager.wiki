@@ -6,10 +6,19 @@
 
 ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager can be expanded as required._
 
+* Ping - Hostname is now resolved when an IP address is entered #105
+
 ## Improvements
 * DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT)
+* Remote Desktop - AirSpace fixer added, interface improved when dialog is open
 * PuTTY - Border of the PuTTY window removed
+* PuTTY - AirSpace fixer added, interface improved when dialog is open
+* Settings/Profiles - Double click or F2 to edit, DEL to delete
+* Settings/Credentials - Double click or F2 to edit, DEL to delete
+* Settings/Appearance - Minimum transparency set to 25
 * First tab can now be dragged out 
+* Dragged out tabs now supports transparency (if enabled in Settings/Appearance)
+* Nuget packages updated - MahApps.Metro 1.6.5, MahApps.Metro.IconPacks 2.3.0, Octokit 0.30.0, SourceLink.Create.GitHub 2.8.3 (dependency Octokit), AirspaceFixer 1.0.5
 
 ## Bugfixes
 * App crash fixed - When two or more tabs are dragged out into a new window and from this window a tab is dragged out, the application crashes, because the `InterTabController.Partition` (dragablz/TabablzControl) was not set.
