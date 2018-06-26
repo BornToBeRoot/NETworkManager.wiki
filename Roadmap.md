@@ -13,14 +13,11 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
-* Double click on profile to edit... (Settings/Profiles)
-* Delete multiple profiles...
+* Search by tags
 * IPScanner profiles - search by iprange...
 * ProfileSessions/Clients - Save and restore if a group is expanded
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
-* Tabs - Header = Profile name
-* Ping - Context menu ping...
 * DNS Lookup - Most common types (checkbox settings)
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
