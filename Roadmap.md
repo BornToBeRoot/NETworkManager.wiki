@@ -29,7 +29,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
-
+* May rewrite the ping function...
 
 # Documentation
 
