@@ -4,8 +4,8 @@
 ## What's new?
 * Profile Manager completely rewritten - You can now create one profil and select where it should appear. #92
 
-ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager can be expanded as required._
-
+**ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager is more comfortable and hosts can be shared among the different tools!_**
+* Language file es-ES (Spanish) added. Thanks to @MS-PC for the PR!
 * Ping - Hostname is now resolved when an IP address is entered #105
 
 ## Improvements
