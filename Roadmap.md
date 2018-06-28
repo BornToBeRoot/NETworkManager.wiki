@@ -13,6 +13,7 @@
 * If dialog is open, don't accept enter key in the view behind...
 
 # Improvements
+* Profiles/Credentials note, at hint to Settings/Credentials
 * Search by tags
 * IPScanner profiles - search by iprange...
 * ProfileSessions/Clients - Save and restore if a group is expanded
