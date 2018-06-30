@@ -15,8 +15,6 @@
 # Improvements
 * Profiles/Credentials note, at hint to Settings/Credentials
 * Profile - If user types a Name -> copy it to hostname
-* Search by tags
-* IPScanner profiles - search by iprange...
 * ProfileSessions/Clients - Save and restore if a group is expanded
 * PuTTY / Remote Desktop - Close tab on clean exit/disconnect
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
