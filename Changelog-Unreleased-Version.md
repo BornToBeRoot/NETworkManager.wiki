@@ -11,8 +11,10 @@
 ## Improvements
 * DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT)
 * Remote Desktop - AirSpace fixer added, interface improved when dialog is open
+* Remote Desktop - Show hint if transparency is enabled
 * PuTTY - Border of the PuTTY window removed
 * PuTTY - AirSpace fixer added, interface improved when dialog is open
+* PuTTY - Show hint if transparency is enabled
 * Settings/Profiles - Double click or F2 to edit, DEL to delete
 * Settings/Credentials - Double click or F2 to edit, DEL to delete
 * Settings/Appearance - Minimum transparency set to 25
