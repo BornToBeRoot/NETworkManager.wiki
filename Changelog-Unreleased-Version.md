@@ -18,6 +18,8 @@
 * Settings/Profiles - Double click or F2 to edit, DEL to delete
 * Settings/Credentials - Double click or F2 to edit, DEL to delete
 * Settings/Appearance - Minimum transparency set to 25
+* Profile - Multiple profiles can be deleted at once
+* Credentials - Multiple credentials can be deleted at once
 * First tab can now be dragged out 
 * Dragged out tabs now supports transparency (if enabled in Settings/Appearance)
 * Nuget packages updated - MahApps.Metro 1.6.5, MahApps.Metro.IconPacks 2.3.0, Octokit 0.30.0, SourceLink.Create.GitHub 2.8.3 (dependency Octokit), AirspaceFixer 1.0.5
