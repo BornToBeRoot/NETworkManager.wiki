@@ -29,6 +29,7 @@
 * HTTP-Headers - Add proxy
 
 # Code improvements (no bugs/features)
+* Boolean - Rename some bools and add IsXXXX
 * Rewrite the ping function?!
 
 # Documentation
