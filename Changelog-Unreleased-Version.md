@@ -12,13 +12,16 @@
 * DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT)
 * Remote Desktop - AirSpace fixer added, interface improved when dialog is open
 * Remote Desktop - Show hint if transparency is enabled
-* Remote Desktop - Added setting to enable / disable Windows key combinations in remote session (default=enabled)
+* Remote Desktop/Settings - Enable / disable Windows key combinations in remote session (default=enabled)
 * PuTTY - Border of the PuTTY window removed
 * PuTTY - AirSpace fixer added, interface improved when dialog is open
 * PuTTY - Show hint if transparency is enabled
+* PuTTY/Settings - PuTTY.exe can be dragged into the textbox to set the file path
 * Settings/Profiles - Double click or F2 to edit, DEL to delete
 * Settings/Credentials - Double click or F2 to edit, DEL to delete
 * Settings/Appearance - Minimum transparency set to 25
+* Settings/Import - Backup file can be dragged into the textbox to set the file path
+* Settings/Settings - Folder can be dragged into the textbox to set the settings location
 * Profile - Multiple profiles can be deleted at once
 * Credentials - Multiple credentials can be deleted at once
 * Application/Tool Title is hidden by default (can be enabled in settings/window)
