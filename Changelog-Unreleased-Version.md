@@ -12,6 +12,7 @@
 * DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT)
 * Remote Desktop - AirSpace fixer added, interface improved when dialog is open
 * Remote Desktop - Show hint if transparency is enabled
+* Remote Desktop - Added setting to enable / disable Windows key combinations in remote session (default=enabled)
 * PuTTY - Border of the PuTTY window removed
 * PuTTY - AirSpace fixer added, interface improved when dialog is open
 * PuTTY - Show hint if transparency is enabled
