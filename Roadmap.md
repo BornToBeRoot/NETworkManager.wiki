@@ -12,6 +12,7 @@
 # Bugs
 
 # Improvements
+* Passwords - Add strength indicator
 * Profiles/Credentials note, at hint to Settings/Credentials
 * Profile - If user types a Name -> copy it to hostname
 * ProfileSessions/Clients - Save and restore if a group is expanded
@@ -36,3 +37,4 @@
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
 * Export Reports (IP-Scanner, Port-Scanner etc.)
+* Log exceptions...
