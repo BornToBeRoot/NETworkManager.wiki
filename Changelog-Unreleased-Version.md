@@ -25,7 +25,7 @@
 * Settings/Settings - Folder can be dragged into the textbox to set the settings location
 * Settings - Reset settings if file is corrupt or incompatible with current version
 * Profile - Multiple profiles can be deleted at once
-* Groups - ComboBox with existing Groups added to edit dialog
+* Groups - ComboBox with existing groups added to edit dialog
 * Credentials - Multiple credentials can be deleted at once
 * Application/Tool Title is hidden by default (can be enabled in settings/window)
 * StatusBar removed, update notification will appear next to the documentation icon in the window title
