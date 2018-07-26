@@ -23,6 +23,7 @@
 * Settings/Appearance - Minimum transparency set to 25
 * Settings/Import - Backup file can be dragged into the textbox to set the file path
 * Settings/Settings - Folder can be dragged into the textbox to set the settings location
+* Settings - Reset settings if file is corrupt or incompatible with current version
 * Profile - Multiple profiles can be deleted at once
 * Credentials - Multiple credentials can be deleted at once
 * Application/Tool Title is hidden by default (can be enabled in settings/window)
