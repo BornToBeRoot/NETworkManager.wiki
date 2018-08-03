@@ -18,7 +18,6 @@
 * PuTTY - AirSpace fixer added, interface improved when dialog is open
 * PuTTY - Show hint if transparency is enabled
 * PuTTY/Settings - PuTTY.exe can be dragged into the textbox to set the file path
-* SNMP/Settings - Timeout is now specified in seconds (previously ms)
 * Settings/Profiles - Double click or F2 to edit, DEL to delete
 * Settings/Credentials - Double click or F2 to edit, DEL to delete
 * Settings/Appearance - Minimum transparency set to 25
