@@ -27,12 +27,11 @@
 * Profile - Multiple profiles can be deleted at once
 * Groups - ComboBox with existing groups added to edit dialog
 * Credentials - Multiple credentials can be deleted at once
-* Credentials - Iterations changed from 25k to 100k
+* Credentials - Encryption -> Iterations changed from 25k to 100k
 * Application/Tool Title is hidden by default (can be enabled in settings/window)
 * StatusBar removed, update notification will appear next to the documentation icon in the window title
 * First tab can now be dragged out 
 * Dragged out tabs now supports transparency (if enabled in Settings/Appearance)
-* Nuget packages updated - MahApps.Metro 1.6.5, MahApps.Metro.IconPacks 2.3.0, Octokit 0.30.0, SourceLink.Create.GitHub 2.8.3 (dependency Octokit), AirspaceFixer 1.0.5
 
 ## Bugfixes
 * App crash fixed - When two or more tabs are dragged out into a new window and from this window a tab is dragged out, the application crashes, because the `InterTabController.Partition` (dragablz/TabablzControl) was not set.
