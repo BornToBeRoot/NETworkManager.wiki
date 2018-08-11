@@ -1,3 +1,49 @@
+# Version 1.7.0.0
+**08.11.2018**
+
+[NETworkMananger_v1.7.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.0.0/NETworkManager_v1.7.0.0_Portable.zip)
+
+SHA256 (Portable): `5D69C0A1DE87D0868078301ADBE718B0CFE7C5B40271F722B53B971F155DD1D3`
+
+[NETworkMananger_v1.7.0.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.0.0/NETworkManager_v1.7.0.0_Setup.msi)
+
+SHA256 (MSI): `15EB077FA5C98A83DE0AA2DBEB688D481FEEB39083DBD2C6F37CD5A858D2499F`
+
+## What's new?
+* Profile manager rewritten - Profiles are now shared between the tools. You can choose where the profile should be displayed. #92
+
+**ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager is more comfortable and hosts can be shared among the different tools!_**
+* Language file es-ES (Spanish) added. Thanks to @MS-PC for the PR!
+* Language files are now in resx format (previously xaml). Transifex is now used for the translation. The application must be restarted after changing the language. #131
+* Ping - Hostname is now resolved when an IP address is entered. #105
+
+## Improvements
+* DNS Lookup - Show only most common query types (A, AAAA, ANY, CNAME, MX, NS, PTR, SOA, LOC, TXT), can be changed in the settings.
+* Remote Desktop - AirSpace fixer added, interface improved when dialog is open.
+* Remote Desktop - Show hint if transparency is enabled.
+* Remote Desktop/Settings - Enable / disable Windows key combinations in remote session (default=enabled).
+* PuTTY - Border of the PuTTY window removed.
+* PuTTY - AirSpace fixer added, interface improved when dialog is open.
+* PuTTY - Show hint if transparency is enabled.
+* PuTTY/Settings - PuTTY.exe can be dragged into the textbox to set the file path.
+* Settings/Profiles - Double click or F2 to edit, DEL to delete.
+* Settings/Credentials - Double click or F2 to edit, DEL to delete.
+* Settings/Appearance - Minimum transparency set to 25.
+* Settings/Import - Backup file can be dragged into the textbox to set the file path.
+* Settings/Settings - Folder can be dragged into the textbox to set the settings location.
+* Settings - Reset settings if file is corrupt or incompatible with current version.
+* Profile - Multiple profiles can be deleted at once.
+* Groups - ComboBox with existing groups added to edit dialog.
+* Credentials - Multiple credentials can be deleted at once.
+* Credentials - Encryption -> Iterations changed from 25k to 100k.
+* Application/Tool Title is hidden by default (can be enabled in settings/window).
+* StatusBar removed, update notification will appear next to the documentation icon in the window title.
+* First tab can now be dragged out .
+* Dragged out tabs now supports transparency (if enabled in Settings/Appearance).
+
+## Bugfixes
+* App crash fixed - When two or more tabs are dragged out into a new window and from this window a tab is dragged out, the application crashes, because the `InterTabController.Partition` (dragablz/TabablzControl) was not set.
+
 # Version 1.6.3.0
 **08.06.2018**
 
