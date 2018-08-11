@@ -27,6 +27,7 @@
 * Profile - Multiple profiles can be deleted at once
 * Groups - ComboBox with existing groups added to edit dialog
 * Credentials - Multiple credentials can be deleted at once
+* Credentials - Iterations changed from 25k to 100k
 * Application/Tool Title is hidden by default (can be enabled in settings/window)
 * StatusBar removed, update notification will appear next to the documentation icon in the window title
 * First tab can now be dragged out 
