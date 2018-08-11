@@ -8,6 +8,7 @@
 * TFTP
 * VPN
 * WHOIS/Lookup
+* Network shares
 
 # Bugs
 
@@ -15,7 +16,7 @@
 * Passwords - Add strength indicator
 * Profiles/Credentials note, at hint to Settings/Credentials
 * ProfileSessions/Clients - Save and restore if a group is expanded
-* PuTTY / Remote Desktop - Close tab on clean exit/disconnect
+* Network Interface - Add graph to show network throughput
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
 * DNS Lookup - Most common types (checkbox settings)
 * SNMP Add Trap/Inform
@@ -24,14 +25,17 @@
 * PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * DNS Lookup - Cancel
-* Subnet calculator - Subnetting, add statistics...
-* HTTP-Headers - Add proxy
+* Credential - Add group/tags
+* Subnet calculator - Subnetting - add statistics...
+* Add proxy... 
+* Show public IPv4/6?! 
+
 
 # Code improvements (no bugs/features)
-* Boolean - Rename some bools and add IsXXXX
 * Rewrite the ping function?!
 
 # Documentation
+* Write documentation
 
 # Ideas
 * Add/Delete IP-Addresses for a network interface...
