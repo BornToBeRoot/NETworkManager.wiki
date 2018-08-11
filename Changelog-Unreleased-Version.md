@@ -1,8 +1,8 @@
-# Version x.x.x.x
+# Version 1.7.x.x
 **date**
 
 ## What's new?
-* Profile Manager completely rewritten - You can now create one profil and select where it should appear. #92
+* Profile manager rewritten - Profiles are now shared between the tools. You can choose where the profile should be displayed. #92
 
 **ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager is more comfortable and hosts can be shared among the different tools!_**
 * Language file es-ES (Spanish) added. Thanks to @MS-PC for the PR!
