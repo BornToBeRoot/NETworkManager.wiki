@@ -1,5 +1,5 @@
-# Version 1.7.x.x
-**date**
+# Version 1.7.0.0
+**08.11.2018**
 
 ## What's new?
 * Profile manager rewritten - Profiles are now shared between the tools. You can choose where the profile should be displayed. #92
