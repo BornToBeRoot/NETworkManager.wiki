@@ -1,11 +1,13 @@
 # Version 1.7.0.0
 **08.11.2018**
 
+## Download
 [NETworkMananger_v1.7.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.0.0/NETworkManager_v1.7.0.0_Portable.zip)
 
-SHA256 (Portable): `5D69C0A1DE87D0868078301ADBE718B0CFE7C5B40271F722B53B971F155DD1D3`
-
 [NETworkMananger_v1.7.0.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.0.0/NETworkManager_v1.7.0.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `5D69C0A1DE87D0868078301ADBE718B0CFE7C5B40271F722B53B971F155DD1D3`
 
 SHA256 (MSI): `15EB077FA5C98A83DE0AA2DBEB688D481FEEB39083DBD2C6F37CD5A858D2499F`
 
@@ -47,11 +49,13 @@ SHA256 (MSI): `15EB077FA5C98A83DE0AA2DBEB688D481FEEB39083DBD2C6F37CD5A858D2499F`
 # Version 1.6.3.0
 **08.06.2018**
 
+## Download
 [NETworkMananger_v1.6.3.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.3.0/NETworkManager_v1.6.3.0_Portable.zip)
 
-SHA256 (Portable): `EAE9BAA6B360C5BDF22C6BB928404467D10150A0407BFDBE8DFAF292F47991C5`
-
 [NETworkMananger_v1.6.3.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.3.0/NETworkManager_v1.6.3.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `EAE9BAA6B360C5BDF22C6BB928404467D10150A0407BFDBE8DFAF292F47991C5`
 
 SHA256 (MSI): `B0F837C819AF15A0CAEF01405472B6EBE5972470F23F86437D321322A89C1352`
 
@@ -85,11 +89,13 @@ SHA256 (MSI): `B0F837C819AF15A0CAEF01405472B6EBE5972470F23F86437D321322A89C1352`
 # Version 1.6.2.0
 **13.05.2018**
 
+## Download
 [NETworkMananger_v1.6.2.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Portable.zip)
 
-SHA256 (Portable): `2DB129E28227CC83F3D7B92EBBE1CCBAB9C4B805D281CBD46C7D341E721505F7`
-
 [NETworkMananger_v1.6.2.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.6.2.0/NETworkManager_v1.6.2.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `2DB129E28227CC83F3D7B92EBBE1CCBAB9C4B805D281CBD46C7D341E721505F7`
 
 SHA256 (MSI): `9DBED1062CCC8B99E682227C31B7E272CBA126B700CE5A0095D1AAD9ABE4CDDB`
 
