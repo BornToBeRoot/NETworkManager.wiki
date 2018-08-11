@@ -6,7 +6,7 @@
 
 **ATTENTION: _This has the consequence that all profiles must be created again. However, the new profile manager is more comfortable and hosts can be shared among the different tools!_**
 * Language file es-ES (Spanish) added. Thanks to @MS-PC for the PR!
-* Language files are now in resx format (previously xaml). Transifex is now used for the translation. Application must be restarted after changing the language. #131
+* Language files are now in resx format (previously xaml). Transifex is now used for the translation. The Application must be restarted after changing the language. #131
 * Ping - Hostname is now resolved when an IP address is entered #105
 
 ## Improvements
