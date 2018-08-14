@@ -6,3 +6,6 @@
 ## Improvements
 
 ## Bugfixes
+* Network Interface - Configure - Valid subnetmask like 255.255.0.0 was not accepted as input #
+136
+* Formatting fixed on some messages...
