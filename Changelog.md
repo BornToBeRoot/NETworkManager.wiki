@@ -11,6 +11,9 @@ SHA256 (Portable): `45F7F57EB58AA7DD6BD91831FE6088BBD8412C80372057E3E573B2FFAA84
 
 SHA256 (MSI): `3382DE599621F0AFBD31002F04FFBFE36D022AC4F970848F230378C60F65D7DD`
 
+## Bugfixes
+* Network Interface - Configure - Valid subnetmask like 255.255.0.0 was not accepted as input #136
+* Formatting fixed on some messages...
 
 # Version 1.7.0.0
 **11.08.2018**
