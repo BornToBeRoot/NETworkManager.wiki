@@ -1,5 +1,19 @@
+# Version 1.7.1.0
+**14.08.2018**
+
+## Download
+[NETworkMananger_v1.7.1.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.1.0/NETworkManager_v1.7.1.0_Portable.zip)
+
+[NETworkMananger_v1.7.1.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.1.0/NETworkManager_v1.7.1.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `45F7F57EB58AA7DD6BD91831FE6088BBD8412C80372057E3E573B2FFAA84646F`
+
+SHA256 (MSI): `3382DE599621F0AFBD31002F04FFBFE36D022AC4F970848F230378C60F65D7DD`
+
+
 # Version 1.7.0.0
-**08.11.2018**
+**14.08.2018**
 
 ## Download
 [NETworkMananger_v1.7.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.7.0.0/NETworkManager_v1.7.0.0_Portable.zip)
