@@ -2,6 +2,7 @@
 **date**
 
 ## What's new?
+* Settings/General - Hide some applications from the bar in the main window #133
 
 ## Improvements
 
