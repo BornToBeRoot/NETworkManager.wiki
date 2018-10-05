@@ -4,10 +4,8 @@
 * Routing table
   * Show
   * Add/Delete?!
-* PowerShell mit Tabs
 * TFTP
 * VPN
-* WHOIS/Lookup
 * Network shares
 
 # Bugs
