@@ -11,6 +11,7 @@
 # Bugs
 
 # Improvements
+* NetworkInterface - Release/Renew
 * Passwords - Add strength indicator
 * Profiles/Credentials note, at hint to Settings/Credentials
 * ProfileSessions/Clients - Save and restore if a group is expanded
