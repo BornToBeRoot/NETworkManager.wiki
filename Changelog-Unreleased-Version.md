@@ -9,6 +9,8 @@
 
 ## Improvements
 
+* NetworkInterface - Configure - Flushdns changed from `dnsapi.dll` to `ipconfig /flushdns`
+
 ## Bugfixes
 * App crash fixed, when copying strings which are translated (e.g. ping status)
 * App crash fixed, when copying strings (`Clipboard.SetText()` replaced with `Clipboard.SetDataObject()`)
