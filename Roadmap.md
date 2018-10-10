@@ -11,7 +11,6 @@
 # Bugs
 
 # Improvements
-* Resources - Add whois server list
 * Passwords - Add strength indicator
 * Profiles/Credentials note, at hint to Settings/Credentials
 * ProfileSessions/Clients - Save and restore if a group is expanded
