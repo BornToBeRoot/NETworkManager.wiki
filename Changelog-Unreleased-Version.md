@@ -6,7 +6,7 @@
 * Settings/General - Hide some applications from the bar in the main window #133
 * NetworkInterface - Configure - `ipconfig /release` and `ipconfig /renew` added
 * DNS Lookup - Preset dns server, add/edit/delete custom dns servers, dns server can now selected in the view #130
-
+* DNS Lookup - Profile added #125
 
 ## Improvements
 
