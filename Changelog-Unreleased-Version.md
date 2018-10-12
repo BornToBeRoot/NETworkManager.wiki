@@ -8,6 +8,7 @@
 * DNS Lookup - Preset dns server, add/edit/delete custom dns servers, dns server can now selected in the view #130
 * DNS Lookup - Profiles added #125
 * HTTP Headers - Profiles added #124
+* Whois - Profiles added
 
 ## Improvements
 
