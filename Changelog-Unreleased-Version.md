@@ -9,6 +9,7 @@
 * DNS Lookup - Profiles added #125
 * HTTP Headers - Profiles added #124
 * Whois - Profiles added
+* PuTTY - Restart session (via ContextMenu in TabItem Header)
 
 ## Improvements
 
