@@ -1,8 +1,9 @@
-# Version 1.7.x.x
+# Version 1.8.0.0
 **date**
 
 ## What's new?
 * Whois - Query the whois via port 43 to get domain informations
+* TightVNC - Open multiple VNC sessions in tabs (similar to Remote Desktop or PuTTY)
 * Settings/General - Hide some applications from the bar in the main window #133
 * NetworkInterface - Configure - `ipconfig /release` and `ipconfig /renew` added
 * DNS Lookup - Preset dns server, add/edit/delete custom dns servers, dns server can now selected in the view #130
