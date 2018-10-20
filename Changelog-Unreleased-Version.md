@@ -22,4 +22,3 @@
 * App crash fixed, when copying strings which are translated (e.g. ping status)
 * App crash fixed, when copying strings (`Clipboard.SetText()` replaced with `Clipboard.SetDataObject()`)
 * App crash fixed, when closing dragged out IPScanner and SNMP tab
-* Network Interface view was selected after start
