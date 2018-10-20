@@ -19,7 +19,6 @@
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
 * SNMP - MIB Browser?!
-* PuTTY - Context menu (reconnect, etc)
 * DNS Lookup - Improve statistics/additional informations like message size
 * Credential - Add group/tags
 * Subnet calculator - Subnetting - add statistics...
