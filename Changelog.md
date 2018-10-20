@@ -1,3 +1,38 @@
+# Version 1.8.0.0
+**21.10.2018**
+
+## Download
+[NETworkMananger_v1.8.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.0.0/NETworkManager_v1.8.0.0_Portable.zip)
+
+[NETworkMananger_v1.8.0.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.0.0/NETworkManager_v1.8.0.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `254C2E57785F5B04088D1D0610881CEC12545EBCFA6E3EC4B0C662B228136CC5`
+
+SHA256 (MSI): `F3470CA8626A0E2E8A7342D7EC6E1280B7955281B49F162B63215D1FB038AD67`
+
+## What's new?
+* Whois - Query the whois via port 43 to get domain informations
+* TightVNC - Open multiple VNC sessions in tabs (similar to Remote Desktop or PuTTY)
+* Settings/General - Hide some applications from the bar in the main window #133
+* Network Interface - Configure - `ipconfig /release` and `ipconfig /renew` added
+* DNS Lookup - Preset dns server, add/edit/delete custom dns servers, dns server can now selected in the view #130
+* DNS Lookup - Profiles added #125
+* HTTP Headers - Profiles added #124
+* Whois - Profiles added
+* PuTTY - Restart session (via ContextMenu in TabItem Header)
+
+## Improvements
+
+* Network Interface - Configure - Flushdns changed from `dnsapi.dll` to `ipconfig /flushdns`
+* Remote Desktop/PuTTY - Connect / reconnect view improved
+
+## Bugfixes
+* The custom settings path is lost when updating to a newer version
+* App crash fixed, when copying strings which are translated (e.g. ping status)
+* App crash fixed, when copying strings (`Clipboard.SetText()` replaced with `Clipboard.SetDataObject()`)
+* App crash fixed, when closing dragged out IPScanner and SNMP tab
+
 # Version 1.7.1.0
 **14.08.2018**
 
