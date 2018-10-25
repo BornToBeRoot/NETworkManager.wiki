@@ -1,3 +1,22 @@
+# Version 1.8.1.0
+**25.10.2018**
+## Download
+[NETworkMananger_v1.8.1.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.1.0/NETworkManager_v1.8.1.0_Portable.zip)
+
+[NETworkMananger_v1.8.1.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.1.0/NETworkManager_v1.8.1.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `A69DAE0D2170DB5C809FB38484FC4AAA5DBE53F9DBF694BF3146D27A88574AC1`
+
+SHA256 (MSI): `CB2F9B4B1A269965AC26D3C5FE7D76D4D2B7CAED59549CF8599F83E2032CCF37`
+
+## Improvements
+* IP Scanner - Settings - "Read the MAC address from the ARP cache" renamed to "Resolve MAC address and vendor" #143
+* Language files updated
+
+## Bugfixes
+* PuTTY/TightVNC - Window design issue fixed #152
+
 # Version 1.8.0.0
 **21.10.2018**
 
