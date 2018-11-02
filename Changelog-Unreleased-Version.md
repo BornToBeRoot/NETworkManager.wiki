@@ -8,4 +8,5 @@
 
 
 ## Bugfixes
+* Settings icons fixed (Remote Desktop, PuTTY, TightVNC)
 
