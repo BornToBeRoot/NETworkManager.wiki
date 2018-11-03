@@ -27,6 +27,7 @@
 
 
 # Code improvements (no bugs/features)
+* Move TCPState translation to LocalizationManager
 
 # Documentation
 * Write documentation
