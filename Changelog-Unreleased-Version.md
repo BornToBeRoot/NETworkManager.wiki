@@ -9,4 +9,5 @@
 
 ## Bugfixes
 * Settings icons fixed (Remote Desktop, PuTTY, TightVNC)
+* IP Scanner - Sort columns fixed #155
 
