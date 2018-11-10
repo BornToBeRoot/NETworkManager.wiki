@@ -2,6 +2,7 @@
 **date**
 
 ## What's new?
+* SplashScreen added
 
 
 ## Improvements
