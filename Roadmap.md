@@ -9,6 +9,8 @@
 * Network shares
 
 # Bugs
+* Ping - Ping IP -> Hostname could not resolved
+* Profiles - Multiselect -> prevent double click
 
 # Improvements
 * Passwords - Add strength indicator
