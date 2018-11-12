@@ -7,6 +7,7 @@
 
 ## Improvements
 * Ping - Sort columns removed
+* Ping - Highlight ping timeout
 
 ## Bugfixes
 * Settings icons fixed (Remote Desktop, PuTTY, TightVNC)
