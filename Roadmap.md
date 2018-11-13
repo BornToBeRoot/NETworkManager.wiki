@@ -11,6 +11,7 @@
 # Bugs
 * Ping - Ping IP -> Hostname could not resolved
 * Profiles - Multiselect -> prevent double click
+* Remote Desktop - Resize window --> Timer bug?!
 
 # Improvements
 * Passwords - Add strength indicator
