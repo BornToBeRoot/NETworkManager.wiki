@@ -9,7 +9,6 @@
 * Network shares
 
 # Bugs
-* Profiles - Multiselect -> prevent double click
 
 # Improvements
 * Passwords - Add strength indicator
