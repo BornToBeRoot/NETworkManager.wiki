@@ -28,6 +28,7 @@
 
 # Code improvements (no bugs/features)
 * Move TCPState translation to LocalizationManager
+* Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 
 # Documentation
 * Write documentation
