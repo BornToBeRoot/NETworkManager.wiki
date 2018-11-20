@@ -8,7 +8,7 @@
 ## Improvements
 * Ping - Sort columns removed
 * Ping - Highlight timeout
-* UI improved - Vertical text improved, borders added/revised
+* UI improved (Vertical text improved, borders added/revised)
 
 ## Bugfixes
 * IP Scanner - Sort columns fixed #155
