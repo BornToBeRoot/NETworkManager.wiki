@@ -2,12 +2,27 @@
 **date**
 
 ## What's new?
-* IP Scanner, Port Scanner, Ping, Traceroute, DNS Lookup, SNMP, Connections, Listeners, ARP Table - Export result as csv, xml or json #150
+* Data can now be exported from the following features #150
+  * IP Scanner (csv, xml, json)
+  * Port Scanner (csv, xml, json)
+  * Ping (csv, xml, json)
+  * Traceroute (csv, xml, json)
+  * DNS Lookup (csv, xml, json)
+  * SNMP (csv, xml, json)
+  * HTTP Headers (txt)
+  * Whois (txt)
+  * Lookup - OUI (csv, xml, json)
+  * Lookup - Port (csv, xml, json)
+  * Connections (csv, xml, json)
+  * Listeners (csv, xml, json)
+  * ARP Table (csv, xml, json)
 * SplashScreen added
 
 ## Improvements
 * Ping - Sort columns removed
 * Ping - Highlight timeout
+* Whois - Scrollbar added to TextBox
+* HTTP Headers - Scrollbar added to TextBox
 * UI improved (Vertical text improved, borders added/revised)
 
 ## Bugfixes
