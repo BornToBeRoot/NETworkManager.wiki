@@ -16,6 +16,7 @@
   * Connections (csv, xml, json)
   * Listeners (csv, xml, json)
   * ARP Table (csv, xml, json)
+* Subnet Calculator - Supernet feature replaced with WideSubnet feature from IPNetwork #151
 * SplashScreen added
 
 ## Improvements
