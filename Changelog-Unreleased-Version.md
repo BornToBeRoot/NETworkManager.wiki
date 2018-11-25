@@ -11,6 +11,7 @@
   * SNMP (csv, xml, json)
   * HTTP Headers (txt)
   * Whois (txt)
+  * Subnet Calculator - Subnetting (csv, xml, json)
   * Lookup - OUI (csv, xml, json)
   * Lookup - Port (csv, xml, json)
   * Connections (csv, xml, json)
