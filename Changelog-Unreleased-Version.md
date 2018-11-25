@@ -25,7 +25,7 @@
 * Ping - Highlight timeout
 * Whois - Scrollbar added to TextBox
 * HTTP Headers - Scrollbar added to TextBox
-* Profile - Added note on how to start a new credential file if you forgot your password.
+* Profile - Added note on how to start a new credential file if you forgot your password
 * UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable)
 
 ## Bugfixes
