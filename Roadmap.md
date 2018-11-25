@@ -22,6 +22,7 @@
 * DNS Lookup - Improve statistics/additional informations like message size
 * Credential - Add group/tags
 * Subnet calculator - Subnetting - add statistics...
+* Subnet calculator - Wide Subnet - Add IPv6 (https://github.com/lduchosal/ipnetwork/issues/33)
 * Add proxy... 
 * Show public IPv4/6?! 
 
@@ -34,6 +35,4 @@
 * Write documentation
 
 # Ideas
-* Add/Delete IP-Addresses for a network interface...
-* Export Reports (IP-Scanner, Port-Scanner etc.)
 * Log exceptions...
