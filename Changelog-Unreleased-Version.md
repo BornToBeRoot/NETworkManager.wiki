@@ -25,7 +25,7 @@
 * Ping - Highlight timeout
 * Whois - Scrollbar added to TextBox
 * HTTP Headers - Scrollbar added to TextBox
-* UI improved (Vertical text improved, borders added/revised)
+* UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable)
 
 ## Bugfixes
 * IP Scanner - Sort columns fixed #155
