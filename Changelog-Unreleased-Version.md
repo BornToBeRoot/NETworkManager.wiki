@@ -35,6 +35,6 @@
 * Ping - Ping was canceled, when the ip-address did not resolve a hostname
 * Remote Desktop - Automatic adjustment of the screen resolution was broken
 * Settings - Applications - icons fixed (Remote Desktop, PuTTY, TightVNC)
-* Settings - Profiles- Edit disabled when multiple profiles are selected
+* Settings - Profiles - Edit disabled when multiple profiles are selected
 * Settings - Credentials - Edit disabled when multiple credentials are selected
 
