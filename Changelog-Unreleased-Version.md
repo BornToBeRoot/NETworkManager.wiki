@@ -28,8 +28,10 @@
 * Profile - Added note on how to start a new credential file if you forgot your password
 * Profiles - DataGrid rendering performance improved
 * Profiles - Search - Delay added (DataGrid reloads less often)
+* Profiles - Sort fixed
 * Credentials - DataGrid rendering performance improved
 * Credentials - Search - Delay added (DataGrid reloads less often)
+* Credentials - Sort fixed
 * UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable)
 
 ## Bugfixes
