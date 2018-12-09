@@ -17,6 +17,7 @@
   * Connections (csv, xml, json)
   * Listeners (csv, xml, json)
   * ARP Table (csv, xml, json)
+* Network Interface - Config - Add IPv4 address added (allows adding an additional ip address to the network interface)
 * Subnet Calculator - Supernet feature replaced with WideSubnet feature from IPNetwork. Currently works only with IPv4 #151
 * SplashScreen added
 
@@ -32,7 +33,7 @@
 * Credentials - DataGrid rendering performance improved
 * Credentials - Search - Delay added (DataGrid reloads less often)
 * Credentials - Sort fixed
-* UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable)
+* UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable, Tabs design changed)
 
 ## Bugfixes
 * IP Scanner - Sort columns fixed #155
