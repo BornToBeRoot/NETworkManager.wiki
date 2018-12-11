@@ -1,5 +1,5 @@
 # Version 1.8.2.0
-**date**
+**11.12.2018**
 
 ## What's new?
 * Data can now be exported from the following features #150
@@ -33,6 +33,7 @@
 * Credentials - DataGrid rendering performance improved
 * Credentials - Search - Delay added (DataGrid reloads less often)
 * Credentials - Sort fixed
+* Language files updated
 * UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable, Tabs design changed)
 
 ## Bugfixes
