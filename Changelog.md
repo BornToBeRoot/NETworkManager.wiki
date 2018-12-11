@@ -1,3 +1,59 @@
+# Version 1.8.2.0
+**11.12.2018**
+
+## Download
+[NETworkMananger_v1.8.2.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.2.0/NETworkManager_v1.8.2.0_Portable.zip)
+
+[NETworkMananger_v1.8.2.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.2.0/NETworkManager_v1.8.2.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `FE94199C7DE0510D47B5E87C8F50AEAE2E8E029D892615AA7B753D7378694069`
+
+SHA256 (MSI): `3C3A650CC0444E28670C24867026F7425D3C2C3370F62F51AFCD6AFBB0E6AF40`
+
+## What's new?
+* Data can now be exported from the following features #150
+  * IP Scanner (csv, xml, json)
+  * Port Scanner (csv, xml, json)
+  * Ping (csv, xml, json)
+  * Traceroute (csv, xml, json)
+  * DNS Lookup (csv, xml, json)
+  * SNMP (csv, xml, json)
+  * HTTP Headers (txt)
+  * Whois (txt)
+  * Subnet Calculator - Subnetting (csv, xml, json)
+  * Lookup - OUI (csv, xml, json)
+  * Lookup - Port (csv, xml, json)
+  * Connections (csv, xml, json)
+  * Listeners (csv, xml, json)
+  * ARP Table (csv, xml, json)
+* Network Interface - Config - Add IPv4 address added (allows adding an additional ip address to the network interface)
+* Subnet Calculator - Supernet feature replaced with WideSubnet feature from IPNetwork. Currently works only with IPv4 #151
+* SplashScreen added
+
+## Improvements
+* Ping - Sort columns removed
+* Ping - Highlight timeout
+* Whois - Scrollbar added to TextBox
+* HTTP Headers - Scrollbar added to TextBox
+* Profile - Added note on how to start a new credential file if you forgot your password
+* Profiles - DataGrid rendering performance improved
+* Profiles - Delay search when typing (DataGrid reloads less often)
+* Profiles - Sort fixed
+* Credentials - DataGrid rendering performance improved
+* Credentials - Delay search when typing  (DataGrid reloads less often)
+* Credentials - Sort fixed
+* Language files updated
+* UI improved (Vertical text improved, borders added/revised, Add tab message is now clickable)
+
+## Bugfixes
+* IP Scanner - Sort columns fixed #155
+* Ping - Ping was canceled, when the ip-address did not resolve a hostname
+* Remote Desktop - Automatic adjustment of the screen resolution was broken
+* Settings - Applications - icons fixed (Remote Desktop, PuTTY, TightVNC)
+* Settings - Profiles - Edit disabled when multiple profiles are selected
+* Settings - Credentials - Edit disabled when multiple credentials are selected
+
 # Version 1.8.1.0
 **25.10.2018**
 ## Download
