@@ -1,5 +1,6 @@
 # Version 1.9.0.0
 **date**
+* PowerShell with Tabs added
 
 ## What's new?
 * Port Scanner - Now accepts ranges as input für hosts (like `192.168.178.0 - 192.168.178.100` or `example.com/24`)
@@ -8,6 +9,9 @@
 * Port Scanner - Threads can now be adjusted
   * Concurrent hosts
   * Concurrent ports per hosts
+* PuTTY settings added
+  * Default username
+  * Default additional command line
 
 ## Bugfixes
 
