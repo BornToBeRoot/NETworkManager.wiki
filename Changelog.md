@@ -1,3 +1,19 @@
+# Version 1.8.3.0
+**26.12.2018**
+
+## Download
+[NETworkMananger_v1.8.3.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.3.0/NETworkManager_v1.8.3.0_Portable.zip)
+
+[NETworkMananger_v1.8.3.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.8.3.0/NETworkManager_v1.8.3.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `DD1122A0748387384893F22B52103ED80BF8591F310B22DDD62EB97EDC847A1A`
+
+SHA256 (MSI): `BB9B66D526066FCBBFE15139333C350602D7325C9D58E319E6CC91164ED93D82`
+
+## Bugfixes
+* Configure Network Interface fixed #162
+
 # Version 1.8.2.0
 **11.12.2018**
 
