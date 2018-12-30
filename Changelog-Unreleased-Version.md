@@ -1,6 +1,6 @@
 # Version 1.9.0.0
 **date**
-* PowerShell with Tabs added
+* PowerShell with tabs and profiles added
 
 ## What's new?
 * Port Scanner - Now accepts ranges as input für hosts (like `192.168.178.0 - 192.168.178.100` or `example.com/24`)
@@ -14,5 +14,6 @@
   * Default additional command line
 
 ## Bugfixes
+* Fix DataGrid sort #156
 
 
