@@ -14,6 +14,7 @@
   * Default additional command line
 
 ## Bugfixes
+* Fix DPI issues with RDP, PuTTY, TightVNC and PowerShell
 * Fix DataGrid sort #156
 
 
