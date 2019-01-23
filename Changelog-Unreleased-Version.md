@@ -17,4 +17,9 @@
 * Fix DPI issues with RDP, PuTTY, TightVNC and PowerShell
 * Fix DataGrid sort #156
 
+## Other
+* third party libraries updated
+  * IPNetwork2
+  * Newtonsoft.Json
+  * Lextm.SharpSnmpLib
 
