@@ -1,9 +1,15 @@
 # Version 1.9.0.0
 **date**
-* PowerShell with tabs and profiles added
 
 ## What's new?
+* PowerShell with tabs and profiles added
 * Port Scanner - Now accepts ranges as input für hosts (like `192.168.178.0 - 192.168.178.100` or `example.com/24`)
+* Profiles - Overwrite default settings for host
+  * Remote Desktop
+  * PowerShell 
+  * PuTTY
+  * TightVNC
+  * WakeOnLAN
 
 ## Improvements
 * Port Scanner - Threads can now be adjusted
