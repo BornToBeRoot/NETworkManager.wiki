@@ -12,7 +12,6 @@
   * WakeOnLAN
 
 ## Improvements
-* Interface improved
 * Profile - Hostnames can now be resolved to IPv4 addresses
 * Port Scanner - Threads can now be adjusted
   * Concurrent hosts
