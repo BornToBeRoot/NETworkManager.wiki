@@ -20,6 +20,9 @@
 * PuTTY settings added
   * Default username
   * Default additional command line
+* Connections - Stop refresh when view is not visible
+* Listeners - Stop refresh when view is not visible
+* ARP Table - Stop refresh when view is not visible
 
 ## Bugfixes
 * Fix DPI issues with RDP, PuTTY, TightVNC and PowerShell
