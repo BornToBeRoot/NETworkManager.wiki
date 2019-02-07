@@ -23,6 +23,7 @@
 * ARP Table - Stop refresh when view is not visible
 
 ## Bugfixes
+* Profiles - The initially selected profile could not be edited
 * Fix DPI issues with RDP, PuTTY, TightVNC and PowerShell
 * Fix DataGrid sort #156
 
