@@ -30,7 +30,6 @@
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 
 # Documentation
-* Change links to mahapps "custom themes"
 * Write documentation
 
 # Ideas
