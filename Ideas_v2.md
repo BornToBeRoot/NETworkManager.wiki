@@ -6,3 +6,4 @@ Requires Windows 10+
    * dotnet core 3 / .NET-Framework 4.8
 2. Improve update --> nUpdate?
 
+* Add Tags --> enable via checkbox in profile
