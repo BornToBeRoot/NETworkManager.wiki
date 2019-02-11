@@ -14,7 +14,6 @@
 * Passwords - Add strength indicator
 * Profiles/Credentials note, at hint to Settings/Credentials
 * ProfileSessions/Clients - Save and restore if a group is expanded
-* Network Interface - Add graph to show network throughput
 * PuTTY / Remote Desktop - Add indicator when tab is disconnected?!
 * SNMP Add Trap/Inform
 * SNMP Improve error message "error in response" (logon error/write access)
