@@ -33,6 +33,7 @@
 * Fix DataGrid sort #156
 
 ## Other
+* Language files updated
 * Third party libraries updated
   * IPNetwork2
   * Newtonsoft.Json
