@@ -4,8 +4,9 @@
 ## What's new?
 * Network Interface - Bandwidth meter added
 * PowerShell with tabs and profiles added
+* TightVNC replaced with TigerVNC #175
 * Port Scanner - Now accepts ranges as input für hosts (like `192.168.178.0 - 192.168.178.100` or `example.com/24`)
-* Profiles - Overwrite default settings for host
+* Profiles - Default settings can be overridden for following features
   * Remote Desktop
   * PowerShell 
   * PuTTY
@@ -20,18 +21,23 @@
 * PuTTY settings added
   * Default username
   * Default additional command line
+* PuTTY/TigerVNC - Window integration improved / application no longer freezes when waiting for the process
 * Connections - Stop refresh when view is not visible
 * Listeners - Stop refresh when view is not visible
 * ARP Table - Stop refresh when view is not visible
 
 ## Bugfixes
+* PuTTY/TigerVNC - Fixed an overflow exception when a connection error occurred
 * Profiles - The initially selected profile could not be edited
 * Fix DPI issues with RDP, PuTTY, TightVNC and PowerShell
 * Fix DataGrid sort #156
 
 ## Other
-* third party libraries updated
+* Third party libraries updated
   * IPNetwork2
   * Newtonsoft.Json
-  * Lextm.SharpSnmpLib
+  * Lextm.SharpSnmpLi
+* Third party libraries added
+  * LiveCharts
+  * LiveCharts.Wpf
 
