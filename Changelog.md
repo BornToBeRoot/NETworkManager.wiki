@@ -1,3 +1,60 @@
+# Version 1.9.0.0
+**17.02.2019**
+
+## Download
+[NETworkMananger_v1.9.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.9.0.0/NETworkManager_v1.9.0.0_Portable.zip)
+
+[NETworkMananger_v1.9.0.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.9.0.0/NETworkManager_v1.9.0.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `D9CE21B8C26F9DC1D43DEC9B2A4119F5A98E066C318DB018F6F4A7B43A409F3B`
+
+SHA256 (MSI): `2C01DE0C0B0F01D92062AAE9F3F3C9EB46887D5D7A9CC1E9ADBA3512C07D2EF5`
+
+## What's new?
+* Network Interface - Bandwidth meter added
+* PowerShell with tabs and profiles added
+* TightVNC replaced with TigerVNC #175
+* Port Scanner - Now accepts ranges as input für hosts (like `192.168.178.0 - 192.168.178.100` or `example.com/24`)
+* Profiles - Default settings can be overridden for following features
+  * Remote Desktop
+  * PowerShell 
+  * PuTTY
+  * TigerVNC
+  * WakeOnLAN
+
+## Improvements
+* Profile - Hostnames can now be resolved to IPv4 address
+* Port Scanner - Threads can now be adjusted
+  * Concurrent hosts
+  * Concurrent ports per hosts
+* PuTTY settings added
+  * Default username
+  * Default additional command line
+* PuTTY/TigerVNC - Window integration improved / application no longer freezes when waiting for the process
+* Connections - Stop refresh when view is not visible
+* Listeners - Stop refresh when view is not visible
+* ARP Table - Stop refresh when view is not visible
+
+## Bugfixes
+* PuTTY/TigerVNC - Fixed an overflow exception when a connection error occurred
+* Profiles - The initially selected profile could not be edited
+* Fix DPI issues with RDP, PuTTY, TigerVNC and PowerShell
+* Fix DataGrid sort #156
+
+## Other
+* Language files updated
+* MAC address and vendors updated
+* Ports and descriptions updated
+* Whois server list updated
+* Third party libraries updated
+  * IPNetwork2
+  * Newtonsoft.Json
+  * Lextm.SharpSnmpLi
+* Third party libraries added
+  * LiveCharts
+  * LiveCharts.Wpf
+
 # Version 1.8.3.0
 **26.12.2018**
 
