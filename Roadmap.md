@@ -28,6 +28,7 @@
 
 # Code improvements (no bugs/features)
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
+* Profile default values --> GlobalStaticConfig
 
 # Documentation
 * Write documentation
