@@ -1,4 +1,4 @@
-# Version 1.9.0.0
+# Version x.x.x.x
 **date**
 
 ## What's new?
@@ -7,5 +7,6 @@
 
 
 ## Bugfixes
+- Network Interface - Possible NullReferenceException fixed
 
 ## Other
