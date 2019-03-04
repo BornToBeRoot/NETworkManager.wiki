@@ -8,5 +8,7 @@
 
 ## Bugfixes
 - Network Interface - Possible NullReferenceException fixed
+- Don't accept enter key in view behind if dialog is open #122
+
 
 ## Other
