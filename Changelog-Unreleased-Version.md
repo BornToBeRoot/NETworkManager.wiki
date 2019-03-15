@@ -2,6 +2,7 @@
 **date**
 
 ## What's new?
+- Dashboard added - Check current network connection (local, gateway, public ip)
 
 ## Improvements
 - Network Interface - Detect if network (status/address) has changed and update informations #165
@@ -12,3 +13,4 @@
 
 
 ## Other
+- Update libary SharpSNMP, IPNetwork2
