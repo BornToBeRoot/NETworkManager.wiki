@@ -9,9 +9,9 @@
 
 ## Bugfixes
 - Network Interface - Possible NullReferenceException fixed
-- PuTTY - Setting SerialLine was not saved #179
+- PuTTY - Setting "Serial Line" will be saved now #179
+- PuTTY - Restart session fixed #180
 - Don't accept enter key in view behind if dialog is open #122
-
 
 ## Other
 - Update libary SharpSNMP, IPNetwork2
