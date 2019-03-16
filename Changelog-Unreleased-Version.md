@@ -9,6 +9,7 @@
 
 ## Bugfixes
 - Network Interface - Possible NullReferenceException fixed
+- PuTTY - Setting SerialLine was not saved #179
 - Don't accept enter key in view behind if dialog is open #122
 
 
