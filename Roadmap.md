@@ -23,7 +23,6 @@
 * Subnet calculator - Subnetting - add statistics...
 * Subnet calculator - Wide Subnet - Add IPv6 (https://github.com/lduchosal/ipnetwork/issues/33)
 * Add proxy... 
-* Show public IPv4/6?! 
 
 
 # Code improvements (no bugs/features)
