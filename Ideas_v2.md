@@ -7,3 +7,6 @@ Requires Windows 10+
 2. Improve update --> nUpdate?
 
 * Add Tags --> enable via checkbox in profile
+* Dashboard - Make connection test IPv6 ready...
+
+
