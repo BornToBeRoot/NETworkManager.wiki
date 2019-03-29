@@ -12,7 +12,7 @@
   - "IPv4 protocol available" [false] --> hide "IPv4 address", "Subnetmask", "IPv4-Default-Gateway" #181
   - "DHCP enabled" [false]--> hide "DHCP server", "DHCP lease obtained", "DHCP lease expires" #181
   - IPv6 protocol available [false] --> hide "Link-local IPv6 address", "IPv6 address", "IPv6-Default-Gateway" #181
-  - Button added "Network connections..." (Control Panel > Network and Internet > Network Connections)
+  - Button added "Network connections..." (Control Panel > Network and Internet > Network Connections) #169
 
 ## Bugfixes
 - Network Interface
