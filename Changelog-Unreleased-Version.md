@@ -2,16 +2,27 @@
 **date**
 
 ## What's new?
-- Dashboard added - Check current network connection (local, gateway, public ip)
+- Dashboard added
+  - Check current network connection (local, gateway, public ip)
 
 ## Improvements
-- Network Interface - Detect if network (status/address) has changed and update informations #165
+- Network Interface 
+  - Detect if network (status/address) has changed and update informations #165
+  - Detect which internet protocols (IPv4 and/or IPv6) are available #181
+  - "IPv4 protocol available" [false] --> hide "IPv4 address", "Subnetmask", "IPv4-Default-Gateway" #181
+  - "DHCP enabled" [false]--> hide "DHCP server", "DHCP lease obtained", "DHCP lease expires" #181
+  - IPv6 protocol available [false] --> hide "Link-local IPv6 address", "IPv6 address", "IPv6-Default-Gateway" #181
 
 ## Bugfixes
-- Network Interface - Possible NullReferenceException fixed
-- PuTTY - Setting "Serial Line" will be saved now #179
-- PuTTY - Restart session fixed #180
+- Network Interface
+  - App crash if internet protocol IPv4 is disabled fixed #181
+  - Possible NullReferenceException fixed
+- PuTTY 
+  - Setting "Serial Line" will be saved now #179
+  - Restart session fixed #180
 - Don't accept enter key in view behind if dialog is open #122
 
 ## Other
-- Update libary SharpSNMP, IPNetwork2
+- Update libary
+  - SharpSNMP
+  - IPNetwork2
