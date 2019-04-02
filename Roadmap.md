@@ -8,7 +8,7 @@ Requires Windows 10+
 
 * Add Tags --> enable via checkbox in profile
 * Dashboard - Make connection test IPv6 ready...
-
+* Improve EventSystem --> RedirectData...
 
 ---
 
