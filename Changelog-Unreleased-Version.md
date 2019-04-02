@@ -17,6 +17,7 @@
   - Show note if no network adapter is enabled on all tabs
 
 ## Bugfixes
+- Duplicate application icons fixed
 - Network Interface
   - App crash if internet protocol IPv4 is disabled fixed #181
   - Possible NullReferenceException fixed
