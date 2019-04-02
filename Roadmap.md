@@ -41,8 +41,10 @@ Requires Windows 10+
 
 
 # Code improvements (no bugs/features)
+* Interface/Inherit --> HostViewModel (OnClose(), OnViewVisible() ?)
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 * Profile default values --> GlobalStaticConfig
+
 
 # Documentation
 * Write documentation
