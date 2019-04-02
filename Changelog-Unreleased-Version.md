@@ -5,6 +5,8 @@
 - Dashboard added
   - Check current network connection (local, gateway, public ip)
   - Profiles with buttons to start the appropriate application
+- IP-Scanner
+  - You have to re-enter the IP range in the profile due to a change in the profile manager
 
 ## Improvements
 - Network Interface 
