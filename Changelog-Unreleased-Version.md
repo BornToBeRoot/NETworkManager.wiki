@@ -4,7 +4,6 @@
 ## What's new?
 - Dashboard added
   - Check current network connection (local, gateway, public ip)
-  - Profiles with buttons to start the appropriate application
 - IP-Scanner
   - You have to re-enter the IP range in the profile due to a change in the profile manager
 
@@ -17,6 +16,7 @@
   - IPv6 protocol available [false] --> hide "Link-local IPv6 address", "IPv6 address", "IPv6-Default-Gateway" #181
   - Button added "Network connections..." (Control Panel > Network and Internet > Network Connections) #169
   - Show note if no network adapter is enabled on all tabs
+  - Add " - Copy" to the name when copy a profile
 
 ## Bugfixes
 - Duplicate application icons fixed
