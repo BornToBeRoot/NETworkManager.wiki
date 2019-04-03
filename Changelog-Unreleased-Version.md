@@ -16,19 +16,23 @@
   - IPv6 protocol available [false] --> hide "Link-local IPv6 address", "IPv6 address", "IPv6-Default-Gateway" #181
   - Button added "Network connections..." (Control Panel > Network and Internet > Network Connections) #169
   - Show note if no network adapter is enabled on all tabs
+- Profile
   - Add " - Copy" to the name when copy a profile
+-Settings
+  - Language Official/Community note added
 
 ## Bugfixes
-- Duplicate application icons fixed
+- General
+  - Duplicate application icons fixed
+  - Don't accept enter key in view behind if dialog is open #122
 - Network Interface
   - App crash if internet protocol IPv4 is disabled fixed #181
   - Possible NullReferenceException fixed
 - PuTTY 
   - Setting "Serial Line" will be saved now #179
   - Restart session fixed #180
-- Don't accept enter key in view behind if dialog is open #122
 
 ## Other
-- Update libary
+- Libary updates
   - SharpSNMP
   - IPNetwork2
