@@ -6,6 +6,8 @@
 ## Improvements
 
 ## Bugfixes
+* Remote Desktop
+  * Printer forwarding setting was ignored
 
 ## Other
 
