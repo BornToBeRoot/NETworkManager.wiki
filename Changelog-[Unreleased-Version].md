@@ -4,6 +4,9 @@
 ## What's new?
 
 ## Improvements
+* Remote Desktop
+  * Performance settings (network connection type, desktop background, etc.) added #187
+  * Audio settings (playback, record) added
 
 ## Bugfixes
 * Remote Desktop
