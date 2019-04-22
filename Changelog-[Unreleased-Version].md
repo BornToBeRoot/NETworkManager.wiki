@@ -9,6 +9,7 @@
   * Audio settings (playback, record) added
 
 ## Bugfixes
+* First application in list was always loaded at program start
 * Remote Desktop
   * Printer forwarding setting was ignored
 
