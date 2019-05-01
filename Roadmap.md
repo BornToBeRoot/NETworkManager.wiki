@@ -24,7 +24,6 @@ Requires Windows 10+
 * Network shares
 
 # Bugs
-* First view is now loaded...
 * Upgrade profiles when settings reset... 
 
 # Improvements
