@@ -4,6 +4,8 @@
 ## What's new?
 
 ## Improvements
+* IP Scanner
+  * A Profile can be added via right-clicking (context menu) on the scanned host
 * Remote Desktop
   * Performance settings (network connection type, desktop background, etc.) added #187
   * Audio settings (playback, record) added
