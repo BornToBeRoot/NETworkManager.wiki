@@ -14,6 +14,7 @@
 * First application in list was always loaded at program start
 * IP Scanner
   * Scan won't finish when no dns server is configured
+  * App crash when copy empty hostname
 * Remote Desktop
   * Printer forwarding setting was ignored
 
