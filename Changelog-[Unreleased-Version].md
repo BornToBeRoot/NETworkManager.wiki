@@ -10,7 +10,9 @@
   * Performance settings (network connection type, desktop background, etc.) added #187
   * Audio settings (playback, record) added
 * Dashboard
+  * Refresh button added
   * Added help for some settings #190
+
 
 ## Bugfixes
 * First application in list was always loaded at program start
