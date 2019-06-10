@@ -12,7 +12,12 @@
 * Dashboard
   * Refresh button added
   * Added help for some settings #190
-
+* ARP Table
+  * Refresh with `F5` added
+* Connections
+  * Refresh with `F5` added
+* Listeners
+  * Refresh with `F5` added
 
 ## Bugfixes
 * First application in list was always loaded at program start
