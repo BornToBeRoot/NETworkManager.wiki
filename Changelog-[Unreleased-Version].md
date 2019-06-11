@@ -24,6 +24,8 @@
 * IP Scanner
   * Scan won't finish when no dns server is configured
   * App crash when copy empty hostname
+* DNS Lookup
+  * Settings - Add/Edit DNS server dialog fixed
 * Remote Desktop
   * Printer forwarding setting was ignored
 
