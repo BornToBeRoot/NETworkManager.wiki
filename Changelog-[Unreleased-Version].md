@@ -2,6 +2,8 @@
 **date**
 
 ## What's new?
+* IP Scanner
+  * Custom commands can be added in settings and used in the context menu
 
 ## Improvements
 * IP Scanner
