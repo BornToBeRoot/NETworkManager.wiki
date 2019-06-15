@@ -1,5 +1,51 @@
+# Version 1.10.1.0
+**16.06.2019**
+
+## Download
+[NETworkMananger_v1.10.1.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.10.1.0/NETworkManager_v1.10.1.0_Portable.zip)
+
+[NETworkMananger_v1.10.1.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.10.1.0/NETworkManager_v1.10.1.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `EB468C703AF35F00B43735917644DE5490F7446D7D4818B8322752B0A70AE194`
+
+SHA256 (MSI): `11A316968E4F9D10BC225E6B986A83A523C40B85E64A7A80249F44B4C40283DF`
+
+
+## What's new?
+* IP Scanner
+  * Custom commands can be added in settings and used in the context menu
+
+## Improvements
+* IP Scanner
+  * A Profile can be added via right-clicking (context menu) on the scanned host
+* Remote Desktop
+  * Performance settings (network connection type, desktop background, etc.) added #187
+  * Audio settings (playback, record) added
+* Dashboard
+  * Refresh button added
+  * Added help for some settings #190
+* ARP Table
+  * Refresh with `F5` added
+* Connections
+  * Refresh with `F5` added
+* Listeners
+  * Refresh with `F5` added
+
+## Bugfixes
+* First application in list was always loaded at program start
+* IP Scanner
+  * Scan won't finish when no dns server is configured
+  * App crash when copy empty hostname
+* DNS Lookup
+  * Settings - Add/Edit DNS server dialog fixed
+* Remote Desktop
+  * Printer forwarding setting was ignored
+
+
+
 # Version 1.10.0.0
-**04.09.2019**
+**09.04.2019**
 
 ## Download
 [NETworkMananger_v1.10.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.10.0.0/NETworkManager_v1.10.0.0_Portable.zip)
