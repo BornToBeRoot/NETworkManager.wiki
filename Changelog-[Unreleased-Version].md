@@ -2,6 +2,10 @@
 **date**
 
 ## What's new?
+
+## Improvements
+  * Dashboard
+    * Reconnect button is now enabled as soon as the check is finished 
   * PowerShell
     * "Reconnect" in tab -> context menu added
   * PuTTY
