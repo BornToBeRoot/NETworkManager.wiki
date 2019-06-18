@@ -45,7 +45,7 @@ Requires Windows 10+
 * Interface/Inherit --> HostViewModel (OnClose(), OnViewVisible() ?)
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 * Profile default values --> GlobalStaticConfig
-
+* AirspacePanel IsInVisualTree()
 
 # Documentation
 * Write documentation
