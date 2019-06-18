@@ -8,6 +8,8 @@
     * "Reconnect" in tab -> context menu added
 
 ## Bugfixes
+  * PowerShell
+    * App crash when closing a dragged out tab fixed
 
 
 ## Other
