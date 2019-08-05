@@ -1,3 +1,43 @@
+# Version 1.11.0.0
+**05.08.2019**
+
+## Download
+[NETworkMananger_v1.11.0.0_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.11.0.0/NETworkManager_v1.11.0.0_Portable.zip)
+
+[NETworkMananger_v1.11.0.0_Setup.msi](https://github.com/BornToBeRoot/NETworkManager/releases/download/v1.11.0.0/NETworkManager_v1.11.0.0_Setup.msi)
+
+## Checksum
+SHA256 (Portable): `CABBA6D26FB217F6689BF2E696594A0E2E713F18150BD59858201B43CC1DEF8D`
+
+SHA256 (MSI): `5000362E3379D40F62D71B3E1042F6B56F1FF1892D528E2E3BEF6BEF7DE86AC4`
+
+## What's new?
+  * Status window added. A pop-up window appears when the network changes (up/down/ip address change).
+  * Language
+    * Italy added
+    * Chinese added
+
+## Improvements
+  * Dashboard
+    * Reconnect button is now enabled as soon as the check is finished 
+  * PowerShell
+    * "Reconnect" -> context menu in tab header added 
+  * PuTTY
+    * "Reconnect" -> context menu in tab header added 
+  * TigerVNC
+    * "Reconnect" -> context menu in tab header added 
+
+## Bugfixes
+  * PowerShell
+    * App crash fixed when closing a dragged out tab
+  * Profiles
+    * VirtualizingStackPanel has been removed due to a possible crash of the app ... The Profiles tab may be slower
+
+## Other
+  * Library
+    * LoadingIndicators.WPF added
+    * Others updated...
+
 # Version 1.10.1.0
 **16.06.2019**
 
