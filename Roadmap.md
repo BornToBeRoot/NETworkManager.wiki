@@ -4,9 +4,16 @@ Requires Windows 10+
 
 1. WiFi (Show / Analyze / Connect) --> Access to the Windows 10 API (AKA WinRT)
    * dotnet core 3 / .NET-Framework 4.8
-2. Improve update --> nUpdate?
+2. Bandwidth / Donwload --> Timer
+3. LLDP/CDP
+
+3. Improve update --> nUpdate?
 
 * Add Tags --> enable via checkbox in profile
+* AirspacePanel is visible to user...
+* Reqwite settings upgrade routine...
+* Auto backup profiles
+* Logging
 * Dashboard - Make connection test IPv6 ready...
 * Improve EventSystem --> RedirectData...
 
@@ -14,8 +21,6 @@ Requires Windows 10+
 
 
 # Tools
-* WLAN/WiFi networks
-* WLAN Profiles
 * Routing table
   * Show
   * Add/Delete?!
@@ -38,14 +43,14 @@ Requires Windows 10+
 * Credential - Add group/tags
 * Subnet calculator - Subnetting - add statistics...
 * Subnet calculator - Wide Subnet - Add IPv6 (https://github.com/lduchosal/ipnetwork/issues/33)
-* Add proxy... 
+* Add proxy support... 
 
 
 # Code improvements (no bugs/features)
 * Interface/Inherit --> HostViewModel (OnClose(), OnViewVisible() ?)
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 * Profile default values --> GlobalStaticConfig
-* AirspacePanel IsInVisualTree()
+
 
 # Documentation
 * Write documentation
