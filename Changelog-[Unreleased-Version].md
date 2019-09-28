@@ -19,8 +19,6 @@ The latest build needs at least:
   - Measure bandwidth over time
   - TooTip improved
   - Legend added
-- IP Scanner
-  - Heijden.DNS replaced with DnsClient.NET #209
 - Remote Desktop
   - Animation when closing a dialog is now smooth
 - PowerShell
@@ -31,5 +29,6 @@ The latest build needs at least:
   - Animation when closing a dialog is now smooth
 
 ## Bugfixes
-
+- IP Scanner
+  - Heijden.DNS replaced with DnsClient.NET #209
 ## Other
