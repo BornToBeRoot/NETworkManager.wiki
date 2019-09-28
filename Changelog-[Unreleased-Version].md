@@ -21,6 +21,14 @@ The latest build needs at least:
   - Legend added
 - IP Scanner
   - Heijden.DNS replaced with DnsClient.NET #209
+- Remote Desktop
+  - Animation when closing a dialog is now smooth
+- PowerShell
+  - Animation when closing a dialog is now smooth
+- PuTTY
+  - Animation when closing a dialog is now smooth
+- TigerVNC
+  - Animation when closing a dialog is now smooth
 
 ## Bugfixes
 
