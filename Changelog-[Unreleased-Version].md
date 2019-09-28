@@ -19,6 +19,8 @@ The latest build needs at least:
   - Measure bandwidth over time
   - TooTip improved
   - Legend added
+- IP Scanner
+  - Heijden.DNS replaced with DnsClient.NET #209
 
 ## Bugfixes
 
