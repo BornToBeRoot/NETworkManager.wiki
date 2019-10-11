@@ -23,6 +23,7 @@ The latest build needs at least:
   - Heijden.DNS replaced with DnsClient.NET
 - Remote Desktop
   - Animation when closing a dialog is now smooth
+  - Settings - Display - "Use current view size as screen size" is now default
 - PowerShell
   - Animation when closing a dialog is now smooth
 - PuTTY
