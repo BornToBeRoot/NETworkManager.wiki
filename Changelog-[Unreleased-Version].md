@@ -13,6 +13,7 @@ The latest build needs at least:
 
 ## What's new?
 - WiFi (Networks, Channels)
+- Ping Monitor
 
 ## Improvements
 - Network Interface - Bandwidth
@@ -26,12 +27,23 @@ The latest build needs at least:
   - Settings - Display - "Use current view size as screen size" is now default
 - PowerShell
   - Animation when closing a dialog is now smooth
+  - DPI issues fixed
 - PuTTY
   - Animation when closing a dialog is now smooth
+  - DPI issues fixed
 - TigerVNC
   - Animation when closing a dialog is now smooth
+  - DPI issues fixed
 
 ## Bugfixes
 - IP Scanner
   - Heijden.DNS replaced with DnsClient.NET #209
+
+## Libraries
+  - Heijden.DNS removed from source
+  - Microsoft.Windows.SDK.Contracts added
+  - DnsClient.NET added
+
 ## Other
+  - Language files updated
+  - Some small bugfixes and improvements
