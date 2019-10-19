@@ -6,6 +6,8 @@
 ## Improvements
 
 ## Bugfixes
+- Ping Monitor
+  - ScrollBar fixed
 
 ## Libraries
 
