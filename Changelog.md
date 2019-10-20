@@ -5,7 +5,7 @@
 [NETworkMananger_v2.0.0-pre001_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre001/NETworkManager_v2.0.0-pre001_Portable.zip)
 
 ## Checksum
-SHA256 (Portable): `CABBA6D26FB217F6689BF2E696594A0E2E713F18150BD59858201B43CC1DEF8D`
+SHA256 (Portable): `2583BAB11C8FF3027117FBE5414475A0963DFA4B28A3770D82304BABD7C294EB`
 
 ⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
 
