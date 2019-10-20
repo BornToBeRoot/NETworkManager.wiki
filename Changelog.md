@@ -10,7 +10,7 @@ SHA256 (Portable): `2583BAB11C8FF3027117FBE5414475A0963DFA4B28A3770D82304BABD7C2
 ⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
 
 - Windows 10 Build 1809 
-- .NET-Framework 4.7.2!
+- .NET-Framework 4.7.2
 
 [Latest download for Windows 7 / Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/wiki/Changelog#version-11100)
 
