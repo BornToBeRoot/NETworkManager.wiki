@@ -17,6 +17,7 @@
 - Ping Monitor
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - Traceroute
+  - Performance improved when resolving hostnames. Default DNS replaced with DnsClient for reverse lookups.
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - DNS Lookup
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
