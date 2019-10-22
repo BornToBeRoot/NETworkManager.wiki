@@ -6,6 +6,7 @@
 ## Improvements
 - WiFi
   - Channel - Sections added
+  - Channel - Values (signal strength / channel) are visible, even if no network has been scanned yet
   - Channel - ToolTip improved
 - IP Scanner 
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
