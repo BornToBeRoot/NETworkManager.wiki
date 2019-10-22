@@ -4,6 +4,9 @@
 ## What's new?
 
 ## Improvements
+- WiFi
+  - Channel - Sections added
+  - Channel - ToolTip improved
 
 ## Bugfixes
 - Ping Monitor
