@@ -16,7 +16,7 @@ SHA256 (Portable): `16D5BE97A9BE75A4D8873772CB875E45A19AF7AC4944BB10BD5124666BE9
 
 ## Improvements
 - WiFi
-  - Channel - Sections added
+  - Channel - Signal strength sections added
   - Channel - Values (signal strength / channel) are visible, even if no network has been scanned yet
   - Channel - ToolTip improved
 - IP Scanner 
