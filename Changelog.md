@@ -1,5 +1,5 @@
-# Version 2.0.0-pre0001
-**20.10.2019**
+# Version 2.0.0-pre0002
+**03.11.2019**
 
 ## Download
 [NETworkMananger_v2.0.0-pre002_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre002/NETworkManager_v2.0.0-pre002_Portable.zip)
