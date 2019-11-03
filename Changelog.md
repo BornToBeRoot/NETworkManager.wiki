@@ -2,6 +2,62 @@
 **20.10.2019**
 
 ## Download
+[NETworkMananger_v2.0.0-pre002_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre002/NETworkManager_v2.0.0-pre002_Portable.zip)
+
+## Checksum
+SHA256 (Portable): `16D5BE97A9BE75A4D8873772CB875E45A19AF7AC4944BB10BD5124666BE91718`
+
+⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
+
+- Windows 10 Build 1809 
+- .NET-Framework 4.7.2
+
+[Latest download for Windows 7 / Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/wiki/Changelog#version-11100)
+
+## Improvements
+- WiFi
+  - Channel - Sections added
+  - Channel - Values (signal strength / channel) are visible, even if no network has been scanned yet
+  - Channel - ToolTip improved
+- IP Scanner 
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+  - Hostname lookup --> DNS replaced with DnsClient
+- Port Scanner 
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+  - Hostname lookup --> DNS replaced with DnsClient
+- Ping
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+  - Hostname lookup --> DNS replaced with DnsClient
+- Ping Monitor
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+  - Hostname lookup --> DNS replaced with DnsClient
+- Traceroute
+  - Performance improved when resolving hostnames. Default DNS replaced with DnsClient for reverse lookups.
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+  - Hostname lookup --> DNS replaced with DnsClient
+- DNS Lookup
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- Remote Desktop
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- PowerShell
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- PuTTY
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- TigerVNC
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- HTTP Headers
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- Whois
+  - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+
+## Bugfixes
+- Ping Monitor
+  - ScrollBar fixed
+
+# Version 2.0.0-pre0001
+**20.10.2019**
+
+## Download
 [NETworkMananger_v2.0.0-pre001_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre001/NETworkManager_v2.0.0-pre001_Portable.zip)
 
 ## Checksum
@@ -13,8 +69,6 @@ SHA256 (Portable): `2583BAB11C8FF3027117FBE5414475A0963DFA4B28A3770D82304BABD7C2
 - .NET-Framework 4.7.2
 
 [Latest download for Windows 7 / Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/wiki/Changelog#version-11100)
-
----
 
 ## What's new?
 - WiFi (Networks, Channels)
