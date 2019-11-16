@@ -2,6 +2,8 @@
 
 
 ## What's new?
+ * Credential feature removed
+ * Settings - Make portable feature removed
 
 ## Improvements
 
