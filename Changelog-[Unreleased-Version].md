@@ -1,4 +1,4 @@
-# Version 2019.12.xx
+# Version 2019.12
 ⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
 
 - Windows 10 x64 (Build 1809 or later)
