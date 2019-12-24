@@ -8,6 +8,7 @@
 ## What's new?
  * Profile - You can now add multiple profile files and select them in the window title bar with a drop down
    * If you want to migrate your profile file from one of the pre-releases... copy the file `%appdata%\NETworkManager\Settings\Profiles.xml` to `%appdata%\NETworkManager\Profiles\Profiles.xml` or in the portable version from the `settings` folder into the new `profiles` folder.
+ * Version number changed from `1.x.x.x` to `year.month.day`
  * Credential feature removed
  * Settings - Make portable feature removed
 
