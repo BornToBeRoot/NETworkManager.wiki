@@ -8,9 +8,9 @@
 3. Increment version number (project & setup)
 4. Build portable, archive and msi-package
   - Add "IsPortable.settings" file to portable folder 
-  - NETworkManager_2019.12.24_Portable.zip
-  - NETworkManager_2019.12.24_Setup.msi
-  - NETworkManager_2019.12.24_Archvi.zip
+  - NETworkManager_2019.12.0_Portable.zip
+  - NETworkManager_2019.12.0_Setup.exe
+  - NETworkManager_2019.12.0_Archiv.zip
 5. Draft release on GitHub
   - Changelog
   - Upload files
