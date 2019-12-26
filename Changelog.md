@@ -8,11 +8,11 @@ Date: **2019.12.25**
 |[:package:&nbsp;Archiv](https://github.com/BornToBeRoot/NETworkManager/releases/download/2019.12.0/NETworkManager_2019.12.0_Archiv.zip)| `1942EF7B3541782CB83F37ED802E8FF98DD63579F5772D792462EACF82BE7E72` |
 
 ⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
-
 - Windows 10 Build 1809 
 - .NET-Framework 4.7.2
 
 ## What's new
+
 - WiFi (Networks, Channels)
 - Ping Monitor
 - Profile - You can now add multiple profile files and select them in the window title bar with a drop down
