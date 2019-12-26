@@ -22,6 +22,8 @@ Date: **2019.12.25**
 - Settings - Make portable feature removed
 
 ## Improvements
+- Dashboard
+  - New icon
 - Network Interface - Bandwidth
   - Measure bandwidth over time
   - TooTip improved
@@ -31,6 +33,7 @@ Date: **2019.12.25**
   - Channel - Values (signal strength / channel) are visible, even if no network has been scanned yet
   - Channel - ToolTip improved
 - IP Scanner 
+  - New icon
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
   - Hostname lookup --> DNS replaced with DnsClient
 - Port Scanner 
@@ -54,10 +57,12 @@ Date: **2019.12.25**
   - Settings - Display - "Use current view size as screen size" is now default
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - PowerShell
+  - New icon
   - DPI issues fixed
   - Animation when closing a dialog is now smooth
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - PuTTY
+  - New icon
   - Animation when closing a dialog is now smooth
   - DPI issues fixed
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
@@ -69,6 +74,8 @@ Date: **2019.12.25**
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - Whois
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
+- Lookup
+  - New icon
 
 ## Bugfixes
 - IP Scanner
