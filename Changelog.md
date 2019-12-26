@@ -1,20 +1,26 @@
-# Version 2.0.0-pre0002
-**03.11.2019**
+# Version 2019.12.0
+Date: **2019.12.25**
 
-## Download
-[NETworkMananger_v2.0.0-pre002_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre002/NETworkManager_v2.0.0-pre002_Portable.zip)
-
-## Checksum
-SHA256 (Portable): `16D5BE97A9BE75A4D8873772CB875E45A19AF7AC4944BB10BD5124666BE91718`
+| File | Checksum
+|---|---|
+|[:package:&nbsp;Setup](https://github.com/BornToBeRoot/NETworkManager/releases/download/2019.12.0/NETworkManager_2019.12.0_Setup.exe)| `C615367946A818B4E67632FA99937723B4006385D86F62F52842709DC35CBA1F` |
+|[:package:&nbsp;Portable](https://github.com/BornToBeRoot/NETworkManager/releases/download/2019.12.0/NETworkManager_2019.12.0_Portable.zip)| `1A5A16A863425D827E1C58D711C337873C4C44B914D44F3FC27E327043597078` |
+|[:package:&nbsp;Archiv](https://github.com/BornToBeRoot/NETworkManager/releases/download/2019.12.0/NETworkManager_2019.12.0_Archiv.zip)| `1942EF7B3541782CB83F37ED802E8FF98DD63579F5772D792462EACF82BE7E72` |
 
 ⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
 
 - Windows 10 Build 1809 
 - .NET-Framework 4.7.2
 
-[Latest download for Windows 7 / Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/wiki/Changelog#version-11100)
+## What's new
+- WiFi (Networks, Channels)
+- Ping Monitor
 
 ## Improvements
+- Network Interface - Bandwidth
+  - Measure bandwidth over time
+  - TooTip improved
+  - Legend added
 - WiFi
   - Channel - Signal strength sections added
   - Channel - Values (signal strength / channel) are visible, even if no network has been scanned yet
@@ -36,14 +42,23 @@ SHA256 (Portable): `16D5BE97A9BE75A4D8873772CB875E45A19AF7AC4944BB10BD5124666BE9
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
   - Hostname lookup --> DNS replaced with DnsClient
 - DNS Lookup
+  - Heijden.DNS replaced with DnsClient.NET
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - Remote Desktop
+  - Animation when closing a dialog is now smooth
+  - Settings - Display - "Use current view size as screen size" is now default
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - PowerShell
+  - DPI issues fixed
+  - Animation when closing a dialog is now smooth
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - PuTTY
+  - Animation when closing a dialog is now smooth
+  - DPI issues fixed
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - TigerVNC
+  - Animation when closing a dialog is now smooth
+  - DPI issues fixed
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 - HTTP Headers
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
@@ -51,57 +66,16 @@ SHA256 (Portable): `16D5BE97A9BE75A4D8873772CB875E45A19AF7AC4944BB10BD5124666BE9
   - The selected profile can be used with the `Enter` key when the search textbox or listview is in focus
 
 ## Bugfixes
-- Ping Monitor
-  - ScrollBar fixed
-
-# Version 2.0.0-pre0001
-**20.10.2019**
-
-## Download
-[NETworkMananger_v2.0.0-pre001_Portable.zip](https://github.com/BornToBeRoot/NETworkManager/releases/download/v2.0.0-pre001/NETworkManager_v2.0.0-pre001_Portable.zip)
-
-## Checksum
-SHA256 (Portable): `2583BAB11C8FF3027117FBE5414475A0963DFA4B28A3770D82304BABD7C294EB`
-
-⚠️  **SYSTEM REQUIREMENTS** ⚠️ 
-
-- Windows 10 Build 1809 
-- .NET-Framework 4.7.2
-
-[Latest download for Windows 7 / Server 2008 R2](https://github.com/BornToBeRoot/NETworkManager/wiki/Changelog#version-11100)
-
-## What's new?
-- WiFi (Networks, Channels)
-- Ping Monitor
-
-## Improvements
-- Network Interface - Bandwidth
-  - Measure bandwidth over time
-  - TooTip improved
-  - Legend added
-- DNS Lookup
-  - Heijden.DNS replaced with DnsClient.NET
-- Remote Desktop
-  - Animation when closing a dialog is now smooth
-  - Settings - Display - "Use current view size as screen size" is now default
-- PowerShell
-  - Animation when closing a dialog is now smooth
-  - DPI issues fixed
-- PuTTY
-  - Animation when closing a dialog is now smooth
-  - DPI issues fixed
-- TigerVNC
-  - Animation when closing a dialog is now smooth
-  - DPI issues fixed
-
-## Bugfixes
 - IP Scanner
   - Heijden.DNS replaced with DnsClient.NET #209
+- Ping Monitor
+  - ScrollBar fixed
 
 ## Libraries
   - Heijden.DNS removed from source
   - Microsoft.Windows.SDK.Contracts added
   - DnsClient.NET added
+  - Others updated
 
 ## Other
   - Language files updated
