@@ -1,11 +1,8 @@
 # Version 2020.01.0
 
 ## What's new?
-
-## Improvements
+- Settings > Appearance > Transparency removed. Remote Desktop, PowerShell, PuTTY and TigerVNC don't work while transparency is enabled. #220
 
 ## Bugfixes
 
 ## Libraries
-
-## Other
