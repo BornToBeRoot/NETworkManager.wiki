@@ -7,6 +7,7 @@
 ## Improvements
 - Network Interface > Bandwidth
   - Labels / values improved in the network usage section #235
+  - ToolTip improved #219
 - Settings > Language
   - View improved #231
 
