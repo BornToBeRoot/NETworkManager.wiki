@@ -5,6 +5,7 @@
 
 ## Improvements
 - Language view improved. #231
+- Network Interface > Bandwidth - Labels / values improved in the network usage section. #235
 
 ## Bugfixes
 
