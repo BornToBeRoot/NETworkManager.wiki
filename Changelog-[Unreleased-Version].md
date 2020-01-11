@@ -9,6 +9,8 @@
 - Network Interface > Bandwidth
   - Labels / values improved in the network usage section #235
   - ToolTip improved #219
+- Command Line Parameter added
+  - `--application:[Dashboard|IPScanner|etc.]`
 - Settings > Language
   - View improved #231
 
