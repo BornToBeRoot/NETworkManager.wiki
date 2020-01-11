@@ -10,8 +10,8 @@
   - Labels / values improved in the network usage section #235
   - ToolTip improved #219
 - Command Line Parameter added
-  - `--application:[Dashboard|IPScanner|etc.]`
-- After restarting the application, the view is displayed again
+  - `--application:[Dashboard|IPScanner|etc.]` #237
+- After restarting the application, the view is displayed again #237
 - Settings > Language
   - View improved #231
 
