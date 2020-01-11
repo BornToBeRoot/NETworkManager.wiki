@@ -11,6 +11,7 @@
   - ToolTip improved #219
 - Command Line Parameter added
   - `--application:[Dashboard|IPScanner|etc.]`
+- After restarting the application, the view is displayed again
 - Settings > Language
   - View improved #231
 
