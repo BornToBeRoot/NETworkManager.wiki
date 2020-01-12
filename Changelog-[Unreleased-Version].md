@@ -2,6 +2,7 @@
 
 ## What's new?
 - Discovery Protocol - Capture LLDP and/or CDP network packages and display informations like Port, Description, VLAN, etc. #196
+- Web Console added #244
 - Settings > Appearance 
   - Transparency feature removed. Remote Desktop, PowerShell, PuTTY and TigerVNC don't work while transparency is enabled. #220
 
