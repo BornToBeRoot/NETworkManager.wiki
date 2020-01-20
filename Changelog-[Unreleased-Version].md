@@ -10,6 +10,8 @@
 - Network Interface > Bandwidth
   - Labels / values improved in the network usage section #235
   - ToolTip improved #219
+- DNS Lookup
+  - Error message now shows the ip address of the dns server 
 - Command Line Parameter added
   - `--application:[Dashboard|IPScanner|etc.]` #237
 - After restarting the application, the view is displayed again #237
