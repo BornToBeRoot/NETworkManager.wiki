@@ -1,4 +1,4 @@
-# Version 2020.01.0
+# Version 2020.1.0
 
 ## What's new?
 - Discovery Protocol - Capture LLDP and/or CDP network packages and display informations like Port, Description, VLAN, etc. #196
@@ -11,7 +11,7 @@
   - Labels / values improved in the network usage section #235
   - ToolTip improved #219
 - DNS Lookup
-  - Error message now shows the ip address of the dns server 
+  - Error message now shows the ip address of the dns server #256 
 - Command Line Parameter added
   - `--application:[Dashboard|IPScanner|etc.]` #237
 - After restarting the application, the view is displayed again #237
