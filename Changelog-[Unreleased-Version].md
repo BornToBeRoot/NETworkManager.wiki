@@ -17,5 +17,12 @@
   - View improved #231
 
 ## Bugfixes
+- IP Scanner
+  - Context menu redirect ro Ping Monitor #225 
+  - Context menu icons are now correct #257
+- Traceroute
+  - Context menu redirect ro Ping Monitor #225  
+  - Context menu icons are now correct #257
+ 
 
 ## Libraries
