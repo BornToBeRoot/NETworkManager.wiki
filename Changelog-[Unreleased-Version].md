@@ -27,6 +27,6 @@
 - Traceroute
   - Context menu redirect ro Ping Monitor #225  
   - Context menu icons are now correct #257
- 
+Some bugs in the UI fixed (label, translation, placeholder, etc.) 
 
 ## Libraries
