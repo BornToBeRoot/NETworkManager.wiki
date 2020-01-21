@@ -18,7 +18,7 @@
 - Settings > Language
   - View improved #231
 - Profiles
-  - Rows (profiles) should now load faster (tested with ~10k profiles)
+  - Rows (profiles) should now load faster (tested with ~5k profiles)
 
 ## Bugfixes
 - IP Scanner
