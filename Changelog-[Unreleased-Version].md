@@ -17,6 +17,8 @@
 - After restarting the application, the view is displayed again #237
 - Settings > Language
   - View improved #231
+- Profiles
+  - Rows (profiles) should now load faster (tested with ~10k profiles)
 
 ## Bugfixes
 - IP Scanner
