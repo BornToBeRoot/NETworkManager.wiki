@@ -14,11 +14,12 @@
   - Error message now shows the ip address of the dns server #256 
 - Command Line Parameter added
   - `--application:[Dashboard|IPScanner|etc.]` #237
-- After restarting the application, the view is displayed again #237
+- After restarting the application, the last view is displayed again #237
 - Settings > Language
   - View improved #231
 - Profiles
   - Rows (profiles) should now load faster (tested with ~5k profiles)
+  - Search improved on slow systems with many profiles #227
 
 ## Bugfixes
 - IP Scanner
