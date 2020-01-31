@@ -3,10 +3,12 @@
 ## What's new?
 
 ## Improvements
-- Documentation improved 
+- Documentation improved (see: [Documentation](https://github.com/BornToBeRoot/NETworkManager/tree/master/Documentation)) #263, #264, #265
 
 ## Bugfixes
   - Crash on Server 2019 when select WiFi fixed #267
+
 ## Libaries
 
 ## Other
+  - Code cleanup #261, #262
