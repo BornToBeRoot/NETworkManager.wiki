@@ -4,6 +4,9 @@
 
 ## Improvements
 - Documentation improved (see: [Documentation](https://github.com/BornToBeRoot/NETworkManager/tree/master/Documentation)) #263, #264, #265
+- Network Interface
+  - Button "Clear DNS cache" moved tab "Information"
+  - Button "Release & Renew" moved tab "Information"
 
 ## Bugfixes
   - Crash on Server 2019 when select WiFi fixed #267
