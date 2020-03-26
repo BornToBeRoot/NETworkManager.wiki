@@ -1,11 +1,12 @@
 # Ideas for Version 2
 
 * Add Tags --> enable via checkbox in profile
-* Reqwite settings upgrade routine...
+* Rewrite settings upgrade routine...
 * Auto backup profiles
 * Logging
 * Dashboard - Make connection test IPv6 ready...
-* Improve EventSystem --> RedirectData...
+* New event system
+* Notifications...
 
 ---
 
@@ -17,9 +18,6 @@
 * TFTP
 * VPN
 * Network shares
-
-# Bugs
-* Upgrade profiles when settings reset... 
 
 # Improvements
 * Passwords - Add strength indicator
