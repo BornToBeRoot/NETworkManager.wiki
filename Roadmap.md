@@ -38,10 +38,3 @@
 * Interface/Inherit --> HostViewModel (OnClose(), OnViewVisible() ?)
 * Rename some variables "selectedXXXResults" to "selectedXXXInfos"
 * Profile default values --> GlobalStaticConfig
-
-
-# Documentation
-* Write documentation
-
-# Ideas
-* Log exceptions...
