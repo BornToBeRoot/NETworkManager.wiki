@@ -1,1 +1,1 @@
-NETworkManager by BornToBeRoot
+This project is maintained by BornToBeRoot
