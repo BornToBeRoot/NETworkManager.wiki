@@ -1,3 +1,1 @@
-# General
-- [[Changelog|Changelog]]
-- [[Roadmap|Roadmap]]
+# Developer Wiki
