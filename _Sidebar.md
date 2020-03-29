@@ -1,3 +1,3 @@
 ## Developer
  - [Roadmap](Roadmap)
- - [Changelog [Unreleased]](Changelog-NextVersion)
+ - [Changelog Next Version](Changelog-NextVersion)
