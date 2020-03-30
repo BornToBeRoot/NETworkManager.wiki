@@ -4,4 +4,4 @@
 
 ## Documentation
 
-[:book: Documentation](https://borntoberoot.github.io/NETworkManager/Documentation/README.html)
+[:book: Documentation](https://borntoberoot.github.io/NETworkManager/Documentation/)
