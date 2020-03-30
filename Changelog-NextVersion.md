@@ -17,4 +17,7 @@
 - Crash in IP scanner when IP address could not be detected fixed #268
 
 ## Other
+  - Libraries updated
+  - Language files updated
+  - Resources (OUI, Ports, Whois) updated
   - Code cleanup #261, #262
