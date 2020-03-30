@@ -7,7 +7,7 @@
   - Button "Clear DNS cache" moved tab "Information" #248
   - Button "Release & Renew" moved tab "Information" #248
 - PuTTY
-  - PuTTY option "-sessionlog" added. Session output can now recorded and saved as file.
+  - PuTTY option to enable log added. Session output can now recorded and saved as file. #278
 
 ## Bugfixes
 - Settings
