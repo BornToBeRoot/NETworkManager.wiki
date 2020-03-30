@@ -16,7 +16,5 @@
 - Crash on Server 2019 when select WiFi fixed #267
 - Crash in IP scanner when IP address could not be detected fixed #268
 
-## Libaries
-
 ## Other
   - Code cleanup #261, #262
