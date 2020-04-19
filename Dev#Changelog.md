@@ -1,7 +1,8 @@
-# Version 2020.X.0
+# Version 2020.4.0
 
 ## What's new?
-- 
+- Code has been refactored and improved to simplify future developments.
+- New documentation at https://borntoberoot.github.io/NETworkManager/
 
 ## Improvements
 - Network Interface
