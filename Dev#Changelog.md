@@ -1,7 +1,11 @@
 # Version 2020.x.x
 
 ## What's new?
-
+- Ping view removed #272
+- Ping Monitor
+  - Latency graph added #286
+  - Export added #287
+- HTTP Headers removed #276
 
 ## Improvements
 - IP Scanner
