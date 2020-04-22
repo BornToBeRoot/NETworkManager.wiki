@@ -4,6 +4,10 @@
 
 
 ## Improvements
+- IP Scanner
+  - IPv6 support added #283
+- Port Scanner
+  - IPv6 support added #283
 
 ## Bugfixes
 
