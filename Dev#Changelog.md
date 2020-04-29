@@ -8,6 +8,10 @@
 - HTTP Headers removed #276
 
 ## Improvements
+- Network Interace
+  - Bandwidth graph animation disabled to increase performance
+- WiFi
+  - Channel graph animation disabled to increase performance
 - IP Scanner
   - IPv6 support added #283
 - Port Scanner
