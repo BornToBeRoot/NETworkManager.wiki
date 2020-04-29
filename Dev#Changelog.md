@@ -23,4 +23,4 @@
 ## Other
   - Libraries updated
   - Language files updated
-  - Resources (OUI, Ports, Whois) updatedx
+  - Resources (OUI, Ports, Whois) updated
