@@ -18,6 +18,8 @@
   - IPv6 support added #283
 
 ## Bugfixes
+- DNS Lookup
+  - View fixed
 
 
 ## Other
