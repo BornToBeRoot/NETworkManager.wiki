@@ -14,8 +14,14 @@
   - Channel graph animation disabled to increase performance
 - IP Scanner
   - IPv6 support added #283
+  - Statistik removed
 - Port Scanner
   - IPv6 support added #283
+  - Statistik removed
+- Traceroute
+  - Statistik removed
+- DNS Lookup
+  - Statistik removed
 
 ## Bugfixes
 - DNS Lookup
