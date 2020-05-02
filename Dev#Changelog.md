@@ -24,6 +24,8 @@
   - Statistik removed
 
 ## Bugfixes
+- IP Scanner, Port Scanner, Ping Monitor, Traceroute, Remote Desktop, PowerShell, PuTTY, TigerVNC, WebConsole, Whois
+  - Disable `Enter` key while searching for profiles #275
 - DNS Lookup
   - View fixed
 
