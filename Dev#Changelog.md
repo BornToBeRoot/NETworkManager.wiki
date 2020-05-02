@@ -10,8 +10,10 @@
 ## Improvements
 - Network Interace
   - Bandwidth graph animation disabled to increase performance
+  - Graph improved
 - WiFi
   - Channel graph animation disabled to increase performance
+  - Graph improved
 - IP Scanner
   - IPv6 support added #283
   - Statistik removed
