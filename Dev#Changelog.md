@@ -5,7 +5,7 @@
 - Ping Monitor
   - Latency graph added #286
   - Export added #287
-- HTTP Headers removed (REST client will be added soon) #276
+- HTTP Headers removed #276
 
 ## Improvements
 - Network Interace
