@@ -24,6 +24,8 @@
   - Statistik removed
 - DNS Lookup
   - Statistik removed
+- Command line arguments
+  - Help added
 
 ## Bugfixes
 - IP Scanner, Port Scanner, Ping Monitor, Traceroute, Remote Desktop, PowerShell, PuTTY, TigerVNC, WebConsole, Whois
