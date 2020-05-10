@@ -26,7 +26,8 @@
 - DNS Lookup
   - Statistik removed
 - PuTTY
-  - Private key option added to settings, profile and connect dialog 
+  - Private key option added to settings, profile and connect dialog #282
+  - Log path drag and drop support added #285
   - PuTTY profile can now contain spaces
 - Command line arguments
   - Help added
