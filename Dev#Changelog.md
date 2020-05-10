@@ -24,6 +24,9 @@
   - Statistik removed
 - DNS Lookup
   - Statistik removed
+- PuTTY
+  - Private key option added to settings, profile and connect dialog 
+  - Profile can now contain spaces
 - Command line arguments
   - Help added
 
