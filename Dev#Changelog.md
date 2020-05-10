@@ -35,6 +35,11 @@
   - Disable `Enter` key while searching for profiles #275
 - DNS Lookup
   - View fixed
+- Ping Montitor
+  - Searching by Host fixed
+- PuTTY
+  - Fixed some bugs with "Username" and "PuTTY Profile"
+
 
 
 ## Other
