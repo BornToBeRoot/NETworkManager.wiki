@@ -6,6 +6,7 @@
   - Latency graph added #286
   - Export added #287
 - HTTP Headers removed #276
+- View improved
 
 ## Improvements
 - Network Interace
@@ -39,8 +40,6 @@
   - Searching by Host fixed
 - PuTTY
   - Fixed some bugs with "Username" and "PuTTY Profile"
-
-
 
 ## Other
   - Libraries updated
