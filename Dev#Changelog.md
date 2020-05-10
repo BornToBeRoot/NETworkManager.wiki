@@ -26,7 +26,7 @@
   - Statistik removed
 - PuTTY
   - Private key option added to settings, profile and connect dialog 
-  - Profile can now contain spaces
+  - PuTTY profile can now contain spaces
 - Command line arguments
   - Help added
 
