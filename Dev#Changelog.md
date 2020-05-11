@@ -45,4 +45,5 @@
 ## Other
   - Libraries updated
   - Language files updated
+    - Hungarian added
   - Resources (OUI, Ports, Whois) updated
