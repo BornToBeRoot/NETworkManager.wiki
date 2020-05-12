@@ -5,10 +5,6 @@
 ## Improvements
 
 ## Bugfixes
-- Subnet Calculator
-  - Subnetting view fixed
-- Connections
-  - View fixed
 
 ## Other
   - Libraries updated
