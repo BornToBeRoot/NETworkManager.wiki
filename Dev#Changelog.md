@@ -8,6 +8,9 @@ Migration to .NET Core 3.1!!!
 
 ## Bugfixes
 
+- Subnet Calculator
+  - Subnetting - App crash fixed if subnetmask was used #319
+
 ## Other
   - Libraries updated
   - Language files updated
