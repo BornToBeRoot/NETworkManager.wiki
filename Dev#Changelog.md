@@ -3,7 +3,7 @@
 ## What's new?
 
 - Migration to ~~.NET Core 3.1~~ .NET 5.0!!!
-- Migration to WebView2 (requires Microsoft Edge Canary --> https://www.microsoftedgeinsider.com/en-us/download)
+- Migration to WebView2 (requires Microsoft Edge Canary --> https://www.microsoftedgeinsider.com/en-us/download) #252
 
 ## Improvements
 - WebConsole
