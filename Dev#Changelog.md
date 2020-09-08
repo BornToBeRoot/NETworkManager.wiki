@@ -7,7 +7,8 @@
 ## Improvements
 
 ## Bugfixes
-
+- Discovery Protocol
+  - PowerShell fixed #326
 
 ## Other
   - Libraries updated
