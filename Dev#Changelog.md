@@ -5,10 +5,12 @@
   - Port profiles added #246
 
 ## Improvements
+- SplashScreen can be disabled in the settings #331
 
 ## Bugfixes
 - Discovery Protocol
   - PowerShell fixed #326
+- Settings reset from GUI fixed #330
 
 ## Other
   - Libraries updated
