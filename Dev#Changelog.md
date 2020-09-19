@@ -3,6 +3,8 @@
 ## What's new?
 - Port Scanner
   - Port profiles added #246
+- Profiles
+  - Port Scanner - Ports are now optional #332 
 
 ## Improvements
 - SplashScreen can be disabled in the settings #331
