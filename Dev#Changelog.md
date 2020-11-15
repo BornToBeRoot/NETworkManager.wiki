@@ -13,6 +13,8 @@
 - Discovery Protocol
   - PowerShell fixed #326
 - Settings reset from GUI fixed #330
+- About page
+  - Open license folder app crash fixed #327
 
 ## Other
   - Libraries updated
