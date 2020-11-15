@@ -13,6 +13,7 @@
 - Discovery Protocol
   - PowerShell fixed #326
 - Settings reset from GUI fixed #330
+- Browse folder/file button in textbox fixed #329
 - About page
   - Open license folder app crash fixed #327
 
