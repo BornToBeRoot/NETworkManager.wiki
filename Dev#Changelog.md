@@ -13,3 +13,4 @@ DNS Lookup
  - Custom dns resolver fixed #390
 
 ## Other
+- Code refactored
