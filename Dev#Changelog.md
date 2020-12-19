@@ -8,6 +8,8 @@
   - Sort languages by [Official|Community] and Name #403
 
 ## Bugfixes
+- WebConsole
+  - Fix dependency (require Edge WebView2 runtime instead if Edge Chromium)  / prevent app crash #404
 
 ## Other
 - Language files updated
