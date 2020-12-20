@@ -13,6 +13,7 @@
 - WebConsole
   - Fix dependency (require Edge WebView2 runtime instead if Edge Chromium)  / prevent app crash #404
 - Context menu icons color fixed #391
+- Link color/size in About and Settings\Language fixed #391
 
 ## Other
 - Language files updated
