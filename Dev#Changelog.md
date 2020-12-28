@@ -4,6 +4,9 @@
 - UI reworked / tab size reduced #398
 
 ## Improvements
+- WiFi
+  - y-axis is now displayed correct / reversed (-100 to 0 dBm) #366
+  - Space between channel 64 and 100 added (they won't overlap anymore) #366
 - Add version to title bar #402
 - Settings\Language
   - Sort languages by [Official|Community] and Name #403
