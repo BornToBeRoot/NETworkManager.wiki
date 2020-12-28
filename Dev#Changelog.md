@@ -1,6 +1,7 @@
 # Version 20xx.xx.xx
 
 ## What's new?
+- UI reworked / tab size reduced #398
 
 ## Improvements
 - Add version to title bar #402
