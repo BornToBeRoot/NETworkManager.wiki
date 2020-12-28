@@ -19,6 +19,7 @@
   - Fix dependency (require Edge WebView2 runtime instead if Edge Chromium)  / prevent app crash #404
 - Context menu icons color fixed #391
 - Build script fixed if spaces in path #384
+- ToolTip background fixed for LvlCharts #414
 - Settings
   - Link color/size in About and Language fixed #391
   - Groups are now translated #279
