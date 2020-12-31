@@ -1,6 +1,8 @@
-# Version 20xx.xx.xx
+# Version 2021.1.0
 
 ## What's new?
+- WiFi
+  - View reworked
 
 ## Improvements
 
