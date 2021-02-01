@@ -1,4 +1,4 @@
-# Ideas for Version 2
+# Collection of ideas
 
 * Add Tags --> enable via checkbox in profile
 * Rewrite settings upgrade routine...
