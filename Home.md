@@ -1,2 +1,2 @@
-Info, Changelog and Documentation: https://borntoberoot.github.io/NETworkManager/
+More Infos: https://borntoberoot.net/NETworkManager/
 
